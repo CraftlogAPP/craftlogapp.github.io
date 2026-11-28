@@ -1,6 +1,6 @@
 # Dexware
 
-> Dexware ist das App-Zentrum für alles, was belegt sein muss — vom Winterdienst über Spielplätze, Bäume und Fuhrpark bis zu den Prüfpflichten im Betrieb. 16 Apps bei Google Play, 4 weitere bald, für Deutschland, Österreich und die Schweiz, Web-Dashboard inklusive. Die 9 Prüf-Apps gibt es einzeln oder zusammen im Prüf-Paket für 24,99 € im Monat oder 199,99 € im Jahr; WinterDex und alle übrigen Apps haben einen eigenen Tarif.
+> Dexware ist das App-Zentrum für alles, was belegt sein muss — vom Winterdienst über Spielplätze, Bäume und Fuhrpark bis zu den Prüfpflichten im Betrieb. 19 Apps bei Google Play, 1 weitere bald, für Deutschland, Österreich und die Schweiz, Web-Dashboard inklusive. Die 9 Prüf-Apps gibt es einzeln oder zusammen im Prüf-Paket für 24,99 € im Monat oder 199,99 € im Jahr; WinterDex und alle übrigen Apps haben einen eigenen Tarif.
 
 Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Angaben auf https://dexware.app/ und auf den Seiten der einzelnen Apps. Anbieter: Dexware, Kontakt: support@dexware.app.
 
@@ -51,10 +51,10 @@ Spielplätze, Bäume und Fahrzeuge kontrollieren — mit Nachweis.
 
 ### Haus & Wohnung
 
-Für Hausbesitzer und Mieter — bald bei Google Play.
+Für Hausbesitzer und Mieter.
 
-- [HausDex](https://hausdex.dexware.app/): Hausakte: Das Scheckheft fürs Haus — merkt sich jede Arbeit, jede Rechnung und jede Garantie und erinnert an die nächste Wartung. Für: Hausbesitzer und Eigentümer. Bald bei Google Play. Pro 4,99 € im Monat oder 39,99 € im Jahr.
-- [Mietzeuge](https://mietzeuge.dexware.app/): Wohnungsübergabe: Übergabe-Protokoll für Mieter — Fotos mit Fingerabdruck, Unterschriften und Prüfcode, damit du bei der Kaution Beweise hast. Für: Mieterinnen und Mieter bei Ein- und Auszug. Bald bei Google Play.
+- [HausDex](https://hausdex.dexware.app/): Hausakte: Das Scheckheft fürs Haus — merkt sich jede Arbeit, jede Rechnung und jede Garantie und erinnert an die nächste Wartung. Für: Hausbesitzer und Eigentümer. Bei Google Play. Pro 4,99 € im Monat oder 39,99 € im Jahr.
+- [Mietzeuge](https://mietzeuge.dexware.app/): Wohnungsübergabe: Übergabe-Protokoll für Mieter — Fotos mit Fingerabdruck, Unterschriften und Prüfcode, damit du bei der Kaution Beweise hast. Für: Mieterinnen und Mieter bei Ein- und Auszug. Bei Google Play.
 
 ### Handwerk & Büro
 
@@ -63,7 +63,7 @@ Angebote, Projekte, Fahrtenbuch und Dokumente.
 - [TourDex](https://tourdex.dexware.app/): Automatisches Fahrtenbuch mit KI-Kategorisierung und PDF fürs Finanzamt. Bei Google Play. Pro 4,99 € im Monat oder 49,99 € im Jahr.
 - [DokuDex](https://dokudex.dexware.app/): Dokumente & KI: Dokumente scannen und per KI verstehen — mit Fristen-Erinnerung. Bei Google Play. Pro 3,99 € im Monat oder 29,99 € im Jahr.
 - [CraftDex](https://craftdex.dexware.app/): Projekt-Doku: Projekt-Tagebuch für Handwerk und Hobby — Schritte, Fotos, Stunden, Kosten. Bei Google Play. Pro 4,99 € im Monat oder 49,99 € im Jahr.
-- [AngebotDex](https://installateurdex.dexware.app/): KI-Angebote: Angebot einsprechen – mit deinen Preisen und deinem Logo. Dazu Wartungsprotokoll per Diktat und QR-Anlagenpass. Bald bei Google Play. Pro 29,99 € im Monat oder 299 € im Jahr.
+- [AngebotDex](https://installateurdex.dexware.app/): KI-Angebote: Angebot einsprechen – mit deinen Preisen und deinem Logo. Dazu Wartungsprotokoll per Diktat und QR-Anlagenpass. Bei Google Play. Pro 29,99 € im Monat oder 299 € im Jahr.
 
 ## Die Dexware-App
 
