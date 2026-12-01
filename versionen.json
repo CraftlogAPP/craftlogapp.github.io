@@ -1,9 +1,9 @@
 {
  "com.winterdex.app": {
   "android": {
-   "code": 51,
-   "name": "0.7.19",
-   "ab": "2026-12-01"
+   "code": 52,
+   "name": "0.7.20",
+   "ab": "2026-12-04"
   }
  },
  "com.leiterdex.app": {
