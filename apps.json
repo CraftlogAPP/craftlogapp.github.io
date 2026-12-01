@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "apps": [
   {
    "id": "gurtdex",
@@ -212,6 +212,17 @@
    "play": true,
    "de": "Übergabe-Protokoll mit Beweisfotos für Mieter",
    "en": "Move-in and move-out records with evidence photos for tenants"
+  },
+  {
+   "id": "laufzettel",
+   "name": "Laufzettel",
+   "pkg": "com.laufzettel.app",
+   "icon": "https://dexware.app/assets/laufzettel-icon-512.png",
+   "color": "#F5B544",
+   "url": "https://laufzettel.dexware.app",
+   "play": true,
+   "de": "Aufträge verteilen, Status live sehen",
+   "en": "Assign jobs, see status live"
   }
  ]
 }
