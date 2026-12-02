@@ -71,9 +71,9 @@
  },
  "com.safedex.app": {
   "android": {
-   "code": 43,
-   "name": "1.0.17",
-   "ab": "2026-12-04"
+   "code": 44,
+   "name": "1.0.18",
+   "ab": "2026-12-05"
   }
  },
  "com.craftlog.app": {
@@ -92,9 +92,9 @@
  },
  "com.routelog.app": {
   "android": {
-   "code": 61,
-   "name": "1.1.15",
-   "ab": "2026-12-04"
+   "code": 62,
+   "name": "1.1.16",
+   "ab": "2026-12-05"
   }
  },
  "com.hebedex.app": {
@@ -106,23 +106,23 @@
  },
  "com.installateurdex.app": {
   "android": {
-   "code": 23,
-   "name": "1.0.22",
-   "ab": "2026-12-04"
+   "code": 24,
+   "name": "1.0.23",
+   "ab": "2026-12-05"
   }
  },
  "com.mietzeuge.app": {
   "android": {
-   "code": 17,
-   "name": "1.0.14",
-   "ab": "2026-12-04"
+   "code": 18,
+   "name": "1.0.15",
+   "ab": "2026-12-05"
   }
  },
  "com.hausdex.app": {
   "android": {
-   "code": 14,
-   "name": "1.0.13",
-   "ab": "2026-12-04"
+   "code": 15,
+   "name": "1.0.14",
+   "ab": "2026-12-05"
   }
  },
  "com.objektdex.app": {
@@ -141,9 +141,9 @@
  },
  "com.wechselzeit.app": {
   "android": {
-   "code": 12,
-   "name": "1.0.11",
-   "ab": "2026-12-04"
+   "code": 13,
+   "name": "1.0.12",
+   "ab": "2026-12-05"
   }
  }
 }
