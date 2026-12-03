@@ -434,30 +434,36 @@
     .trail .tc { left: var(--xb); } .trail .td { left: var(--xb); top: 62%; }
     .trail .tt img { display: block; width: 100%; height: 100%; border-radius: inherit;
       box-shadow: 0 0 0 1px rgba(255,255,255,.14), 0 0 22px 2px color-mix(in oklab, var(--c) 55%, transparent), 0 10px 24px -8px rgba(0,0,0,.8); }
-    .trail .th { right: 100%; bottom: 100%; width: 100%; height: 100%; opacity: 0; clip-path: inset(calc(100% - 64px) -64px -64px calc(100% - 64px)); }
-    .trail .th::after { content: ''; position: absolute; right: -5px; bottom: -5px; width: 10px; height: 10px; border-radius: 50%; background: #fff;
+    .trail .th { right: 100%; bottom: 100%; width: 100%; height: 100%; opacity: 0; }
+    .trail .th i { left: 0; top: 0; width: 100%; height: 100%; }
+    .trail .hy { clip-path: inset(calc(100% - 64px) -64px -64px calc(100% - 64px)); }
+    .trail .hy::after { content: ''; position: absolute; right: -5px; bottom: -5px; width: 10px; height: 10px; border-radius: 50%; background: #fff;
       box-shadow: 0 0 8px 3px rgba(190,205,255,.85), 0 0 28px 9px rgba(120,140,255,.45); }
     @media (max-width: 1279px) { .trail .tt { display: none; } }
     @media (max-width: 720px) { .trail { --lw: 1.5px; } .trail .tl { opacity: .38; } }
+    .trail { --q: min(25vh, 50vw, 18% - 18vh); --a0: cover 50vh; --a1: cover calc(50vh + var(--ty)); --a2: cover calc(50vh + var(--ty) + var(--q)); --a3: cover calc(100% - 50vh); }
     @supports (animation-timeline: view()) {
       @media (prefers-reduced-motion: no-preference) {
-        .trail .tl, .trail .th, .trail .tt { animation-timeline: --sec; animation-range: cover 50vh cover calc(100% - 50vh); animation-fill-mode: both; animation-timing-function: linear; animation-duration: auto; }
+        .trail .tl, .trail .th, .trail .th i, .trail .tt { animation-timeline: --sec; animation-fill-mode: both; animation-timing-function: linear; animation-duration: auto; }
         .trail .tl { opacity: .8; will-change: transform; } .trail .l2 { opacity: .62; }
-        .trail .l1 { transform-origin: 50% 0; animation-name: tr-v1; }
-        .trail .l2 { transform-origin: 0 50%; animation-name: tr-h; } .trail.rl .l2 { transform-origin: 100% 50%; }
-        .trail .l3 { transform-origin: 50% 0; animation-name: tr-v3; }
-        .trail .th { animation-name: tr-head; }
-        .trail .ta { animation-name: tr-ta; } .trail .tc { animation-name: tr-tc; } .trail .td { animation-name: tr-td; }
+        .trail .l1 { transform-origin: 50% 0; animation-name: tr-v; animation-range: var(--a0) var(--a1); }
+        .trail .l2 { transform-origin: 0 50%; animation-name: tr-h; animation-range: var(--a1) var(--a2); } .trail.rl .l2 { transform-origin: 100% 50%; }
+        .trail .l3 { transform-origin: 50% 0; animation-name: tr-v; animation-range: var(--a2) var(--a3); }
+        .trail .th { animation-name: tr-hy0; animation-range: var(--a0) var(--a1); }
+        .trail .hx { animation-name: tr-hx; animation-range: var(--a1) var(--a2); }
+        .trail .hy { animation-name: tr-hy1; animation-range: var(--a2) var(--a3); }
+        .trail .ta { animation-name: tr-tile; animation-range: cover calc(50vh + var(--ty) - 10px) cover calc(50vh + var(--ty) + 45px); }
+        .trail .tc { animation-name: tr-tile; animation-range: cover calc(50vh + var(--ty) + var(--q) - 10px) cover calc(50vh + var(--ty) + var(--q) + 45px); }
+        .trail .td { animation-name: tr-td; animation-range: var(--a2) var(--a3); }
       }
     }
-    @keyframes tr-v1 { 0% { transform: scaleY(0); } 6%, 100% { transform: scaleY(1); } }
-    @keyframes tr-h { 0%, 6% { transform: scaleX(0); } 24%, 100% { transform: scaleX(1); } }
-    @keyframes tr-v3 { 0%, 24% { transform: scaleY(0); } 100% { transform: scaleY(1); } }
-    @keyframes tr-head { 0% { transform: translate(var(--xa), 0); opacity: 0; } 1% { opacity: 1; } 6% { transform: translate(var(--xa), var(--ty)); } 24% { transform: translate(var(--xb), var(--ty)); }
-      99% { opacity: 1; } 100% { transform: translate(var(--xb), 100%); opacity: 0; } }
-    @keyframes tr-ta { 0%, 5% { opacity: .14; scale: .9; } 7.5% { opacity: 1; scale: 1.14; } 11%, 100% { opacity: .82; scale: 1; } }
-    @keyframes tr-tc { 0%, 23% { opacity: .14; scale: .9; } 25.5% { opacity: 1; scale: 1.14; } 29%, 100% { opacity: .82; scale: 1; } }
-    @keyframes tr-td { 0%, 70% { opacity: .14; scale: .9; } 72.5% { opacity: 1; scale: 1.14; } 76%, 100% { opacity: .82; scale: 1; } }
+    @keyframes tr-v { 0% { transform: scaleY(0); } 100% { transform: scaleY(1); } }
+    @keyframes tr-h { 0% { transform: scaleX(0); } 100% { transform: scaleX(1); } }
+    @keyframes tr-hy0 { 0% { transform: translateY(0); opacity: 0; } 30% { opacity: 1; } 100% { transform: translateY(var(--ty)); opacity: 1; } }
+    @keyframes tr-hx { 0% { transform: translateX(var(--xa)); } 100% { transform: translateX(var(--xb)); } }
+    @keyframes tr-hy1 { 0% { transform: translateY(0); opacity: 1; } 99% { opacity: 1; } 100% { transform: translateY(calc(100% - var(--ty))); opacity: 0; } }
+    @keyframes tr-tile { 0% { opacity: .14; scale: .9; } 40% { opacity: 1; scale: 1.14; } 100% { opacity: .82; scale: 1; } }
+    @keyframes tr-td { 0%, 57% { opacity: .14; scale: .9; } 60% { opacity: 1; scale: 1.14; } 64.5%, 100% { opacity: .82; scale: 1; } }
     @media (max-width: 1600px) { .board { left: calc(50% + 23vw); } .bstage .board.bd { --bc: 100px; --gap: 46px; --lw: 5px; } }
     @media (max-width: 1320px) { .board { left: calc(50% + 300px); } .bstage .board.bd { --bc: 88px; --gap: 40px; } .hero .wrap > div { max-width: 480px; } }
     @media (max-width: 1040px) { .board { left: calc(50% + 270px); } .bstage .board.bd { --bc: 78px; --gap: 36px; --lw: 4px; } .hero .wrap > div { max-width: 430px; } }
@@ -1026,7 +1032,7 @@
       </div>
     </div>
 
-    <section class="soft lights" id="apps"><div class="trail rl" aria-hidden="true" style="--xa:var(--tr);--xb:var(--tl)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#0EA5E9"><img src="assets/hub/winterdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#2F6BF2"><img src="assets/hub/pruefdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#EA5A47"><img src="assets/hub/spieldex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"></i></div>
+    <section class="soft lights" id="apps"><div class="trail rl" aria-hidden="true" style="--xa:var(--tr);--xb:var(--tl)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#0EA5E9"><img src="assets/hub/winterdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#2F6BF2"><img src="assets/hub/pruefdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#EA5A47"><img src="assets/hub/spieldex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"><i class="hx"><i class="hy"></i></i></i></div>
       <div class="wrap">
         <div class="head rv">
           <p class="eyebrow"><span data-l="de">Unsere Apps</span><span data-l="en">Our apps</span></p>
@@ -1177,7 +1183,7 @@
       </div>
     </section>
 
-    <section class="lights" id="ganzjahr"><div class="trail" aria-hidden="true" style="--xa:var(--tl);--xb:var(--tr)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#2563EB"><img src="assets/hub/leiterdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#4ADE80"><img src="assets/hub/baumdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#DC2626"><img src="assets/hub/feuerdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"></i></div>
+    <section class="lights" id="ganzjahr"><div class="trail" aria-hidden="true" style="--xa:var(--tl);--xb:var(--tr)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#2563EB"><img src="assets/hub/leiterdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#4ADE80"><img src="assets/hub/baumdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#DC2626"><img src="assets/hub/feuerdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"><i class="hx"><i class="hy"></i></i></i></div>
       <div class="wrap">
           <div class="gjp bald rv">
             <div class="gjp-txt">
@@ -1198,7 +1204,7 @@
       </div>
     </section>
 
-    <section class="lights" id="aussenanlagen"><div class="trail rl" aria-hidden="true" style="--xa:var(--tr);--xb:var(--tl)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#F97316"><img src="assets/hub/kfzdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#7C3AED"><img src="assets/hub/toredex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#3B82F6"><img src="assets/hub/tourdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"></i></div>
+    <section class="lights" id="aussenanlagen"><div class="trail rl" aria-hidden="true" style="--xa:var(--tr);--xb:var(--tl)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#F97316"><img src="assets/hub/kfzdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#7C3AED"><img src="assets/hub/toredex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#3B82F6"><img src="assets/hub/tourdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"><i class="hx"><i class="hy"></i></i></i></div>
       <div class="wrap">
           <div class="gjp aap bald rv">
             <div class="gjp-txt">
@@ -1220,7 +1226,7 @@
       </div>
     </section>
 
-    <section class="lights" id="suite"><div class="trail" aria-hidden="true" style="--xa:var(--tl);--xb:var(--tr)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#F59E0B"><img src="assets/hub/regaldex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#E8C97A"><img src="assets/hub/craftdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#DB2777"><img src="assets/hub/gurtdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"></i></div>
+    <section class="lights" id="suite"><div class="trail" aria-hidden="true" style="--xa:var(--tl);--xb:var(--tr)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#F59E0B"><img src="assets/hub/regaldex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#E8C97A"><img src="assets/hub/craftdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#DB2777"><img src="assets/hub/gurtdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"><i class="hx"><i class="hy"></i></i></i></div>
       <div class="wrap split">
         <div class="rv">
           <p class="eyebrow"><span data-l="de"><span class="nw">Prüf-Paket</span></span><span data-l="en">Inspection package</span></p>
@@ -1293,7 +1299,7 @@
       </div>
     </section>
 
-    <section class="lights" id="paket"><div class="trail rl" aria-hidden="true" style="--xa:var(--tr);--xb:var(--tl)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#4F9EF8"><img src="assets/hub/dokudex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#14B8A6"><img src="assets/hub/geruestdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#84CC16"><img src="assets/hub/hebedex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"></i></div>
+    <section class="lights" id="paket"><div class="trail rl" aria-hidden="true" style="--xa:var(--tr);--xb:var(--tl)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#4F9EF8"><img src="assets/hub/dokudex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#14B8A6"><img src="assets/hub/geruestdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#84CC16"><img src="assets/hub/hebedex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"><i class="hx"><i class="hy"></i></i></i></div>
       <div class="wrap">
         <div class="head rv">
           <p class="eyebrow"><span data-l="de">Eigenes Paket</span><span data-l="en">Your own package</span></p>
@@ -1391,7 +1397,7 @@
       </div>
     </section>
 
-    <section class="soft lights" id="dexware-app"><div class="trail" aria-hidden="true" style="--xa:var(--tl);--xb:var(--tr)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#3B82F6"><img src="assets/hub/schutzdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#818CF8"><img src="assets/hub/hausdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#E39A54"><img src="assets/hub/installateurdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"></i></div>
+    <section class="soft lights" id="dexware-app"><div class="trail" aria-hidden="true" style="--xa:var(--tl);--xb:var(--tr)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#3B82F6"><img src="assets/hub/schutzdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#818CF8"><img src="assets/hub/hausdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#E39A54"><img src="assets/hub/installateurdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"><i class="hx"><i class="hy"></i></i></i></div>
       <div class="wrap">
         <div class="dxa rv">
           <div class="dxa-text">
@@ -1416,7 +1422,7 @@
       </div>
     </section>
 
-    <section class="lights" id="iphone"><div class="trail rl" aria-hidden="true" style="--xa:var(--tr);--xb:var(--tl)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#2DD4BF"><img src="assets/hub/mietzeuge.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#F5B544"><img src="assets/hub/laufzettel.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#0EA5E9"><img src="assets/hub/winterdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"></i></div>
+    <section class="lights" id="iphone"><div class="trail rl" aria-hidden="true" style="--xa:var(--tr);--xb:var(--tl)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#2DD4BF"><img src="assets/hub/mietzeuge.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#F5B544"><img src="assets/hub/laufzettel.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#0EA5E9"><img src="assets/hub/winterdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"><i class="hx"><i class="hy"></i></i></i></div>
       <div class="wrap">
         <div class="head rv">
           <p class="eyebrow">iPhone &amp; iPad</p>
@@ -1446,7 +1452,7 @@
       </div>
     </section>
 
-    <section class="soft lights" id="dashboard"><div class="trail" aria-hidden="true" style="--xa:var(--tl);--xb:var(--tr)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#2F6BF2"><img src="assets/hub/pruefdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#EA5A47"><img src="assets/hub/spieldex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#2563EB"><img src="assets/hub/leiterdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"></i></div>
+    <section class="soft lights" id="dashboard"><div class="trail" aria-hidden="true" style="--xa:var(--tl);--xb:var(--tr)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#2F6BF2"><img src="assets/hub/pruefdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#EA5A47"><img src="assets/hub/spieldex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#2563EB"><img src="assets/hub/leiterdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"><i class="hx"><i class="hy"></i></i></i></div>
       <div class="wrap dash">
         <div class="rv">
           <p class="eyebrow">Web-Dashboard</p>
@@ -1472,7 +1478,7 @@
     </section>
 
 
-    <section class="lights" id="warum"><div class="trail rl" aria-hidden="true" style="--xa:var(--tr);--xb:var(--tl)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#4ADE80"><img src="assets/hub/baumdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#DC2626"><img src="assets/hub/feuerdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#F97316"><img src="assets/hub/kfzdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"></i></div>
+    <section class="lights" id="warum"><div class="trail rl" aria-hidden="true" style="--xa:var(--tr);--xb:var(--tl)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#4ADE80"><img src="assets/hub/baumdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#DC2626"><img src="assets/hub/feuerdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#F97316"><img src="assets/hub/kfzdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"><i class="hx"><i class="hy"></i></i></i></div>
       <div class="wrap">
         <div class="head rv">
           <p class="eyebrow"><span data-l="de">Warum Dexware</span><span data-l="en">Why Dexware</span></p>
@@ -1487,7 +1493,7 @@
       </div>
     </section>
 
-    <section id="kontakt"><div class="trail" aria-hidden="true" style="--xa:var(--tl);--xb:var(--tr)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#7C3AED"><img src="assets/hub/toredex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#3B82F6"><img src="assets/hub/tourdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#F59E0B"><img src="assets/hub/regaldex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"></i></div>
+    <section id="kontakt"><div class="trail" aria-hidden="true" style="--xa:var(--tl);--xb:var(--tr)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#7C3AED"><img src="assets/hub/toredex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#3B82F6"><img src="assets/hub/tourdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#F59E0B"><img src="assets/hub/regaldex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"><i class="hx"><i class="hy"></i></i></i></div>
       <div class="wrap">
         <div class="band rv">
           <div>
