@@ -906,6 +906,69 @@
     #ganzjahr + #suite { padding-top: 0; }
     #ganzjahr::before { background: radial-gradient(40% 55% at 15% 40%, rgba(14,165,233,.13), transparent 70%), radial-gradient(40% 55% at 85% 60%, rgba(52,216,166,.11), transparent 70%); }
     #ganzjahr .gjp { margin-top: 0; }
+    #paket::before { background: radial-gradient(40% 50% at 86% 18%, rgba(52,211,153,.10), transparent 70%), radial-gradient(42% 52% at 8% 72%, rgba(79,124,255,.11), transparent 70%); }
+    .pk-pts { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 28px; max-width: 920px; }
+    .pk-pts li { display: flex; gap: 10px; font-size: 15px; line-height: 1.5; color: var(--muted); }
+    .pk-pts b { color: var(--ink); font-weight: 650; }
+    .pk-pts .i { flex: none; width: 19px; height: 19px; margin-top: 2px; color: #6ee7b7; }
+    .pk-wer { margin-top: 14px; font-size: 13.5px; line-height: 1.5; color: var(--muted); }
+    .pk { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 0; margin-top: 30px; border-radius: 24px; overflow: hidden;
+      border: 1px solid color-mix(in oklab, #6ee7b7 22%, var(--border));
+      background: radial-gradient(90% 120% at 0% 0%, rgba(52,211,153,.07), transparent 60%), color-mix(in oklab, var(--ink) 2.5%, transparent); }
+    .pk-l { min-width: 0; margin: 0; padding: 24px; border: 0; }
+    .pk-l legend { float: left; width: 100%; margin-bottom: 14px; font-size: 17px; font-weight: 700; letter-spacing: -.01em; color: var(--ink); }
+    .pk-grp { clear: both; }
+    .pk-grp + .pk-grp { margin-top: 16px; }
+    .pk-gh { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; margin-bottom: 8px; font-size: 13px; font-weight: 650; color: var(--muted); }
+    .pk-alle { font: inherit; font-size: 12.5px; font-weight: 650; color: var(--accent-text); background: none; border: 1px solid var(--border); border-radius: 99px; padding: 3px 10px; cursor: pointer; }
+    .pk-alle:hover { border-color: color-mix(in oklab, var(--accent-text) 50%, transparent); }
+    .pk-alle[aria-pressed="true"] { color: #6ee7b7; border-color: rgba(52,211,153,.45); background: rgba(52,211,153,.10); }
+    .pk-opts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+    .pk-app { --c: #4F7CFF; position: relative; display: flex; align-items: center; gap: 9px; min-width: 0; min-height: 52px; padding: 8px 10px; border-radius: 13px; cursor: pointer;
+      color: var(--ink); border: 1px solid var(--border); background: color-mix(in oklab, var(--ink) 3%, transparent); transition: border-color .15s, background .15s; }
+    .pk-app:hover { border-color: color-mix(in oklab, var(--c) 55%, transparent); }
+    .pk-app input { flex: none; width: 17px; height: 17px; margin: 0; accent-color: #34d399; cursor: pointer; }
+    .pk-app input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .pk-app img { flex: none; width: 28px; height: 28px; border-radius: 8px; }
+    .pk-app span { flex: 1; min-width: 0; }
+    .pk-app b { display: block; font-size: 14px; font-weight: 650; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .pk-app small { display: block; font-size: 12px; line-height: 1.3; color: var(--muted); overflow-wrap: anywhere; }
+    .pk-app:has(input:checked) { border-color: rgba(52,211,153,.6); background: rgba(52,211,153,.10); }
+    .pk-r { display: flex; flex-direction: column; min-width: 0; padding: 24px; border-left: 1px solid var(--border); background: color-mix(in oklab, var(--ink) 2%, transparent); }
+    .pk-f + .pk-f { margin-top: 14px; }
+    .pk-f label { display: block; margin-bottom: 6px; font-size: 14px; font-weight: 650; color: var(--ink); }
+    .pk-f label small { font-weight: 500; font-size: 12.5px; color: var(--muted); }
+    .pk-f input, .pk-f textarea, .pk-alt textarea { display: block; width: 100%; padding: 10px 12px; border-radius: 11px; font: inherit; font-size: 15px; color: var(--ink);
+      background: color-mix(in oklab, var(--bg) 70%, transparent); border: 1px solid color-mix(in oklab, var(--ink) 18%, transparent); }
+    .pk-f input { height: 44px; }
+    .pk-f #pk-nutzer { max-width: 160px; }
+    .pk-f textarea, .pk-alt textarea { resize: vertical; min-height: 96px; line-height: 1.5; }
+    .pk-f input:focus, .pk-f textarea:focus, .pk-alt textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
+    .pk-n { margin-top: 18px; font-size: 14px; color: var(--muted); }
+    .pk-n b { color: var(--ink); font-size: 16px; font-variant-numeric: tabular-nums; }
+    .pk-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+    .pk-cta .btn { cursor: pointer; border: 0; font: inherit; font-weight: 600; font-size: 15px; }
+    .pk-cta .btn:not(.ghost) { flex: 1 1 auto; justify-content: center; }
+    .pk-copy { display: none; }
+    .js .pk-copy { display: inline-flex; }
+    .pk-status { margin-top: 10px; font-size: 13.5px; line-height: 1.5; color: var(--ink); }
+    .pk-status:empty { display: none; }
+    .pk-alt { margin-top: 12px; padding: 14px; border-radius: 14px; border: 1px dashed color-mix(in oklab, var(--ink) 24%, transparent); }
+    .pk-alt[hidden] { display: none; }
+    .pk-alt p { font-size: 13.5px; line-height: 1.5; color: var(--muted); margin-bottom: 10px; }
+    .pk-alt textarea { font-size: 13px; }
+    .pk-fine { margin-top: auto; padding-top: 16px; font-size: 12.5px; line-height: 1.5; color: var(--muted); }
+    @media (max-width: 1079px) { .pk-opts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 899px) { .pk { grid-template-columns: minmax(0, 1fr); } .pk-r { border-left: 0; border-top: 1px solid var(--border); } .pk-opts { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 719px) { .pk-pts { grid-template-columns: minmax(0, 1fr); } .pk-opts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; } }
+    @media (max-width: 480px) { .pk { border-radius: 20px; } .pk-l, .pk-r { padding: 16px 14px; } .pk-app { gap: 7px; padding: 8px; } .pk-app img { width: 24px; height: 24px; border-radius: 7px; }
+      .pk-app b { font-size: 13.5px; } .pk-cta .btn { width: 100%; justify-content: center; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .js .rv.in .pk-app { animation: tile-in .45s cubic-bezier(.2,.7,.2,1) calc(var(--i, 0) * 22ms + 120ms) backwards; }
+      .js .rv.in :is(.pk-pts > li, .pk-wer) { animation: tx-in .55s cubic-bezier(.2,.7,.2,1) calc(var(--td, 0) * 70ms + 60ms) backwards; }
+      .pk-pts > li + li { --td: 1; } .pk-pts > li + li + li { --td: 2; } .pk-pts > li + li + li + li { --td: 3; } .pk-wer { --td: 4; }
+      .pk-app:active { transform: scale(.98); }
+    }
 </style>
   <script>document.documentElement.classList.add('js');(function(){var l;try{l=localStorage.getItem('dexware-lang')}catch(e){}if(l!=='de'&&l!=='en')l=(navigator.language||'de').toLowerCase().indexOf('de')===0?'de':'en';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})()</script>
 </head>
@@ -1160,7 +1223,7 @@
           <div class="pp-rech">
             <p class="pp-rech-h"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z" /><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8" /><path d="M12 17.5v-11" /></svg><b><span data-l="de">Für Betriebe und Gemeinden: auf Rechnung</span><span data-l="en">For businesses and municipalities: by invoice</span></b></p>
             <p class="pp-rech-t"><span data-l="de">Jahresrechnung direkt von Dexware (199,99 € Endbetrag – als Kleinunternehmer gem. § 6 Abs. 1 Z 27 UStG berechnen wir keine Umsatzsteuer; für Kunden in Deutschland und der Schweiz nennen wir die steuerliche Behandlung im Angebot).</span><span data-l="en">Annual invoice directly from Dexware (€199.99 total – small business, no Austrian VAT charged; for customers in Germany and Switzerland we state the tax treatment in the quote).</span></p>
-            <p class="pp-rech-l"><a class="btn sm ghost" href="mailto:support@dexware.app?subject=Pr%C3%BCf-Paket%20(Dexware%20Suite)%20auf%20Jahresrechnung"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg><span data-l="de">Angebot auf Rechnung anfordern</span><span data-l="en">Request an invoice quote</span></a><a class="pp-rech-k" href="/kommunal/"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" x2="21" y1="22" y2="22" /><line x1="6" x2="6" y1="18" y2="11" /><line x1="10" x2="10" y1="18" y2="11" /><line x1="14" x2="14" y1="18" y2="11" /><line x1="18" x2="18" y1="18" y2="11" /><polygon points="12 2 20 7 4 7" /></svg><span data-l="de">Dexware für Gemeinden</span><span data-l="en">Dexware for municipalities (German)</span></a></p>
+            <p class="pp-rech-l"><a class="btn sm ghost" href="mailto:support@dexware.app?subject=Pr%C3%BCf-Paket%20(Dexware%20Suite)%20auf%20Jahresrechnung"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg><span data-l="de">Angebot auf Rechnung anfordern</span><span data-l="en">Request an invoice quote</span></a><a class="pp-rech-k" href="/kommunal/"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" x2="21" y1="22" y2="22" /><line x1="6" x2="6" y1="18" y2="11" /><line x1="10" x2="10" y1="18" y2="11" /><line x1="14" x2="14" y1="18" y2="11" /><line x1="18" x2="18" y1="18" y2="11" /><polygon points="12 2 20 7 4 7" /></svg><span data-l="de">Dexware für Gemeinden</span><span data-l="en">Dexware for municipalities (German)</span></a><a class="pp-rech-k" href="#paket"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z" /><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65" /><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65" /></svg><span data-l="de">Eigenes Paket schnüren</span><span data-l="en">Build your own package</span></a></p>
           </div>
         </div>
       </div>
@@ -1199,7 +1262,105 @@
       </div>
     </section>
 
-    <section class="soft lights" id="dexware-app"><div class="trail" aria-hidden="true" style="--xa:var(--tl);--xb:var(--tr)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#F59E0B"><img src="assets/hub/regaldex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#E8C97A"><img src="assets/hub/craftdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#DB2777"><img src="assets/hub/gurtdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"></i></div>
+    <section class="lights" id="paket"><div class="trail" aria-hidden="true" style="--xa:var(--tl);--xb:var(--tr)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#F59E0B"><img src="assets/hub/regaldex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#E8C97A"><img src="assets/hub/craftdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#DB2777"><img src="assets/hub/gurtdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"></i></div>
+      <div class="wrap">
+        <div class="head rv">
+          <p class="eyebrow"><span data-l="de">Eigenes Paket</span><span data-l="en">Your own package</span></p>
+          <h2><span data-l="de">Dein eigenes Paket: <span class="grad">du wählst die Apps, wir machen den Preis.</span></span><span data-l="en">Your own package: <span class="grad">you pick the apps, we set the price.</span></span></h2>
+          <p class="lead"><span data-l="de">Du brauchst WinterDex und dazu ein paar <span class="nw">Prüf-Apps</span> – oder ihr seid viele Mitarbeiter? Dafür schnüren wir kein weiteres festes Paket, sondern machen dir einen individuellen Preis. Kreuz an, was du brauchst, und schick uns die Anfrage.</span><span data-l="en">Need WinterDex plus a few inspection apps – or a large team? Instead of another fixed package, we’ll make you an individual price. Tick what you need and send us your request.</span></p>
+        </div>
+        <ul class="pk-pts rv">
+          <li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z" /><circle cx="7.5" cy="7.5" r=".5" fill="currentColor" /></svg><span><span data-l="de"><b>Individueller Preis</b> nach Zahl der Apps und Nutzer</span><span data-l="en"><b>Individual price</b> based on the number of apps and users</span></span></li>
+          <li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg><span><span data-l="de"><b>Nie mehr als selbst gebucht</b> – weder als die Apps einzeln noch als <span class="nw">Prüf-Paket</span> plus die übrigen Apps</span><span data-l="en"><b>Never more than booking it yourself</b> – neither the apps individually nor the inspection package plus the rest</span></span></li>
+          <li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z" /><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8" /><path d="M12 17.5v-11" /></svg><span><span data-l="de"><b>Auf Rechnung</b> als Jahreslizenz direkt von Dexware – nicht über Google Play oder den App Store</span><span data-l="en"><b>By invoice</b> as an annual licence directly from Dexware – not via Google Play or the App Store</span></span></li>
+          <li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg><span><span data-l="de"><b>Antwort meist innerhalb eines Werktags</b></span><span data-l="en"><b>We usually reply within one business day</b></span></span></li>
+        </ul>
+        <p class="pk-wer rv"><span data-l="de">Kauf auf Rechnung für Betriebe, Hausverwaltungen und Gemeinden. Feste Preise für Gemeinden, z. B. die WinterDex-Pauschale: <a href="/kommunal/">Dexware für Gemeinden</a>.</span><span data-l="en">Invoicing is available to businesses, property managers and municipalities. Fixed prices for municipalities, e.g. the WinterDex flat rate: <a href="/kommunal/">Dexware for municipalities</a> (German).</span></p>
+        <form class="pk rv" id="pk-form" action="mailto:support@dexware.app?subject=Paket-Anfrage" method="post" enctype="text/plain">
+          <fieldset class="pk-l">
+            <legend><span data-l="de">Welche Apps brauchst du?</span><span data-l="en">Which apps do you need?</span></legend>
+            <div class="pk-grp" role="group" aria-labelledby="pk-g-winterdienst" data-de="Winterdienst &amp; Hausbetreuung" data-en="Winter service &amp; caretaking">
+              <div class="pk-gh"><span id="pk-g-winterdienst"><span data-l="de">Winterdienst &amp; Hausbetreuung</span><span data-l="en">Winter service &amp; caretaking</span></span></div>
+              <div class="pk-opts">
+                <label class="pk-app" style="--c:#0EA5E9;--i:0"><input type="checkbox" name="App" value="WinterDex" /><img src="assets/hub/winterdex.webp" alt="" width="28" height="28" loading="lazy" decoding="async" /><span><b>WinterDex</b><small><span data-l="de">Winterdienst</span><span data-l="en">Winter service</span></small></span></label>
+                <label class="pk-app" style="--c:#34D8A6;--i:1"><input type="checkbox" name="App" value="ObjektDex" data-bald /><img src="assets/hub/objektdex.webp" alt="" width="28" height="28" loading="lazy" decoding="async" /><span><b>ObjektDex</b><small><span data-l="de">Haus&shy;betreuung</span><span data-l="en">Property services</span> · <span data-l="de">bald</span><span data-l="en">soon</span></small></span></label>
+              </div>
+            </div>
+            <div class="pk-grp" role="group" aria-labelledby="pk-g-gemeinde" data-de="Gemeinde &amp; Bauhof" data-en="Municipality &amp; depot">
+              <div class="pk-gh"><span id="pk-g-gemeinde"><span data-l="de">Gemeinde &amp; Bauhof</span><span data-l="en">Municipality &amp; depot</span></span></div>
+              <div class="pk-opts">
+                <label class="pk-app" style="--c:#EA5A47;--i:2"><input type="checkbox" name="App" value="SpielDex" /><img src="assets/hub/spieldex.webp" alt="" width="28" height="28" loading="lazy" decoding="async" /><span><b>SpielDex</b><small><span data-l="de">Spielplatz&shy;kontrolle</span><span data-l="en">Playgrounds</span></small></span></label>
+                <label class="pk-app" style="--c:#4ADE80;--i:3"><input type="checkbox" name="App" value="BaumDex" /><img src="assets/hub/baumdex.webp" alt="" width="28" height="28" loading="lazy" decoding="async" /><span><b>BaumDex</b><small><span data-l="de">Baumkataster</span><span data-l="en">Tree register</span></small></span></label>
+                <label class="pk-app" style="--c:#F97316;--i:4"><input type="checkbox" name="App" value="KfzDex" /><img src="assets/hub/kfzdex.webp" alt="" width="28" height="28" loading="lazy" decoding="async" /><span><b>KfzDex</b><small><span data-l="de">Fuhrpark & UVV</span><span data-l="en">Fleet & vehicle checks</span></small></span></label>
+              </div>
+            </div>
+            <div class="pk-grp" role="group" aria-labelledby="pk-g-pruefen" data-de="Prüfpflichten im Betrieb" data-en="Workplace inspections" data-paket>
+              <div class="pk-gh"><span id="pk-g-pruefen"><span data-l="de">Prüfpflichten im Betrieb</span><span data-l="en">Workplace inspections</span></span><button type="button" class="pk-alle" aria-pressed="false"><span data-l="de">Alle 9 <span class="nw">Prüf-Apps</span></span><span data-l="en">All 9 inspection apps</span></button></div>
+              <div class="pk-opts">
+                <label class="pk-app" style="--c:#2F6BF2;--i:5"><input type="checkbox" name="App" value="PrüfDex" /><img src="assets/hub/pruefdex.webp" alt="" width="28" height="28" loading="lazy" decoding="async" /><span><b>PrüfDex</b><small><span data-l="de">DGUV V3</span><span data-l="en">Electrical testing</span></small></span></label>
+                <label class="pk-app" style="--c:#2563EB;--i:6"><input type="checkbox" name="App" value="LeiterDex" /><img src="assets/hub/leiterdex.webp" alt="" width="28" height="28" loading="lazy" decoding="async" /><span><b>LeiterDex</b><small><span data-l="de">Leitern</span><span data-l="en">Ladders</span></small></span></label>
+                <label class="pk-app" style="--c:#DC2626;--i:7"><input type="checkbox" name="App" value="FeuerDex" /><img src="assets/hub/feuerdex.webp" alt="" width="28" height="28" loading="lazy" decoding="async" /><span><b>FeuerDex</b><small><span data-l="de">Feuerlöscher</span><span data-l="en">Fire extinguishers</span></small></span></label>
+                <label class="pk-app" style="--c:#F59E0B;--i:8"><input type="checkbox" name="App" value="RegalDex" /><img src="assets/hub/regaldex.webp" alt="" width="28" height="28" loading="lazy" decoding="async" /><span><b>RegalDex</b><small><span data-l="de">Regal&shy;inspektion</span><span data-l="en">Racking</span></small></span></label>
+                <label class="pk-app" style="--c:#7C3AED;--i:9"><input type="checkbox" name="App" value="ToreDex" /><img src="assets/hub/toredex.webp" alt="" width="28" height="28" loading="lazy" decoding="async" /><span><b>ToreDex</b><small><span data-l="de">Tore & Türen</span><span data-l="en">Doors & gates</span></small></span></label>
+                <label class="pk-app" style="--c:#3B82F6;--i:10"><input type="checkbox" name="App" value="SchutzDex" /><img src="assets/hub/schutzdex.webp" alt="" width="28" height="28" loading="lazy" decoding="async" /><span><b>SchutzDex</b><small><span data-l="de">Unter&shy;weisungen</span><span data-l="en">Safety briefings</span></small></span></label>
+                <label class="pk-app" style="--c:#DB2777;--i:11"><input type="checkbox" name="App" value="GurtDex" /><img src="assets/hub/gurtdex.webp" alt="" width="28" height="28" loading="lazy" decoding="async" /><span><b>GurtDex</b><small><span data-l="de">PSA gegen Absturz</span><span data-l="en">Fall protection</span></small></span></label>
+                <label class="pk-app" style="--c:#14B8A6;--i:12"><input type="checkbox" name="App" value="GerüstDex" /><img src="assets/hub/geruestdex.webp" alt="" width="28" height="28" loading="lazy" decoding="async" /><span><b>GerüstDex</b><small><span data-l="de">Gerüst&shy;prüfung</span><span data-l="en">Scaffolding</span></small></span></label>
+                <label class="pk-app" style="--c:#84CC16;--i:13"><input type="checkbox" name="App" value="HebeDex" /><img src="assets/hub/hebedex.webp" alt="" width="28" height="28" loading="lazy" decoding="async" /><span><b>HebeDex</b><small><span data-l="de">Anschlag- & Zurrmittel</span><span data-l="en">Lifting & lashing gear</span></small></span></label>
+              </div>
+            </div>
+            <div class="pk-grp" role="group" aria-labelledby="pk-g-zuhause" data-de="Haus &amp; Wohnung" data-en="Home &amp; flat">
+              <div class="pk-gh"><span id="pk-g-zuhause"><span data-l="de">Haus &amp; Wohnung</span><span data-l="en">Home &amp; flat</span></span></div>
+              <div class="pk-opts">
+                <label class="pk-app" style="--c:#818CF8;--i:14"><input type="checkbox" name="App" value="HausDex" /><img src="assets/hub/hausdex.webp" alt="" width="28" height="28" loading="lazy" decoding="async" /><span><b>HausDex</b><small><span data-l="de">Hausakte</span><span data-l="en">Home logbook</span></small></span></label>
+                <label class="pk-app" style="--c:#2DD4BF;--i:15"><input type="checkbox" name="App" value="Mietzeuge" /><img src="assets/hub/mietzeuge.webp" alt="" width="28" height="28" loading="lazy" decoding="async" /><span><b>Mietzeuge</b><small><span data-l="de">Wohnungs&shy;übergabe</span><span data-l="en">Move-in & move-out</span></small></span></label>
+              </div>
+            </div>
+            <div class="pk-grp" role="group" aria-labelledby="pk-g-buero" data-de="Handwerk &amp; Büro" data-en="Trades &amp; office">
+              <div class="pk-gh"><span id="pk-g-buero"><span data-l="de">Handwerk &amp; Büro</span><span data-l="en">Trades &amp; office</span></span></div>
+              <div class="pk-opts">
+                <label class="pk-app" style="--c:#3B82F6;--i:16"><input type="checkbox" name="App" value="TourDex" /><img src="assets/hub/tourdex.webp" alt="" width="28" height="28" loading="lazy" decoding="async" /><span><b>TourDex</b><small><span data-l="de">Fahrtenbuch</span><span data-l="en">Mileage log</span></small></span></label>
+                <label class="pk-app" style="--c:#4F9EF8;--i:17"><input type="checkbox" name="App" value="DokuDex" /><img src="assets/hub/dokudex.webp" alt="" width="28" height="28" loading="lazy" decoding="async" /><span><b>DokuDex</b><small><span data-l="de">Dokumente & KI</span><span data-l="en">Documents & AI</span></small></span></label>
+                <label class="pk-app" style="--c:#E8C97A;--i:18"><input type="checkbox" name="App" value="CraftDex" /><img src="assets/hub/craftdex.webp" alt="" width="28" height="28" loading="lazy" decoding="async" /><span><b>CraftDex</b><small><span data-l="de">Projekt-Doku</span><span data-l="en">Project log</span></small></span></label>
+                <label class="pk-app" style="--c:#E39A54;--i:19"><input type="checkbox" name="App" value="AngebotDex" /><img src="assets/hub/installateurdex.webp" alt="" width="28" height="28" loading="lazy" decoding="async" /><span><b>AngebotDex</b><small><span data-l="de">KI-Angebote</span><span data-l="en">AI quotes</span></small></span></label>
+                <label class="pk-app" style="--c:#F5B544;--i:20"><input type="checkbox" name="App" value="Laufzettel" /><img src="assets/hub/laufzettel.webp" alt="" width="28" height="28" loading="lazy" decoding="async" /><span><b>Laufzettel</b><small><span data-l="de">Aufträge im Team</span><span data-l="en">Team job board</span></small></span></label>
+              </div>
+            </div>
+          </fieldset>
+          <div class="pk-r">
+            <div class="pk-f">
+              <label for="pk-nutzer"><span data-l="de">Wie viele Nutzer, ungefähr?</span><span data-l="en">Roughly how many users?</span> <small id="pk-nutzer-h"><span data-l="de">Mitarbeiter, die mit den Apps arbeiten</span><span data-l="en">Staff who will work with the apps</span></small></label>
+              <input id="pk-nutzer" name="Nutzer" type="number" min="1" max="100000" step="1" inputmode="numeric" aria-describedby="pk-nutzer-h" />
+            </div>
+            <div class="pk-f">
+              <label for="pk-betrieb"><span data-l="de">Betrieb oder Gemeinde</span><span data-l="en">Business or municipality</span> <small id="pk-betrieb-h"><span data-l="de">optional</span><span data-l="en">optional</span></small></label>
+              <input id="pk-betrieb" name="Betrieb" type="text" maxlength="120" autocomplete="organization" aria-describedby="pk-betrieb-h" />
+            </div>
+            <div class="pk-f">
+              <label for="pk-mail"><span data-l="de">E-Mail für das Angebot</span><span data-l="en">Email for the quote</span> <small id="pk-mail-h"><span data-l="de">optional – falls anders als dein Absender</span><span data-l="en">optional – if different from your sender address</span></small></label>
+              <input id="pk-mail" name="E-Mail" type="email" maxlength="160" autocomplete="email" aria-describedby="pk-mail-h" />
+            </div>
+            <div class="pk-f">
+              <label for="pk-text"><span data-l="de">Nachricht</span><span data-l="en">Message</span> <small id="pk-text-h"><span data-l="de">optional – z. B. Standorte, Wunschstart, Fragen</span><span data-l="en">optional – e.g. sites, preferred start, questions</span></small></label>
+              <textarea id="pk-text" name="Nachricht" rows="4" maxlength="1200" aria-describedby="pk-text-h"></textarea>
+            </div>
+            <p class="pk-n"><span data-l="de">Gewählt:</span><span data-l="en">Selected:</span> <b data-pk="n">0</b></p>
+            <div class="pk-cta">
+              <button type="submit" class="btn"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg><span data-l="de">Anfrage per E-Mail senden</span><span data-l="en">Send request by email</span></button>
+              <button type="button" class="btn ghost pk-copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><path d="m9 14 2 2 4-4" /></svg><span data-l="de">Anfrage kopieren</span><span data-l="en">Copy request</span></button>
+            </div>
+            <p class="pk-status" role="status" aria-live="polite"></p>
+            <div class="pk-alt" hidden>
+              <p><span data-l="de">Kein E-Mail-Programm geöffnet? Dann kopiere die Anfrage und schick sie an <a href="mailto:support@dexware.app?subject=Paket-Anfrage">support@dexware.app</a>, Betreff „Paket-Anfrage“.</span><span data-l="en">No email program opened? Copy the request and send it to <a href="mailto:support@dexware.app?subject=Paket-Anfrage">support@dexware.app</a>, subject “Paket-Anfrage”.</span></p>
+              <label class="vh" for="pk-alt-text"><span data-l="de">Text der Anfrage</span><span data-l="en">Text of the request</span></label>
+              <textarea id="pk-alt-text" rows="8" readonly></textarea>
+            </div>
+            <p class="pk-fine"><span data-l="de">Die Anfrage geht über dein eigenes E-Mail-Programm an support@dexware.app. Diese Seite speichert nichts und schickt nichts an Dritte – <a href="datenschutz.html">Datenschutz</a>.</span><span data-l="en">The request goes to support@dexware.app via your own email program. This page stores nothing and sends nothing to third parties – <a href="datenschutz.html">Privacy</a>.</span></p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="soft lights" id="dexware-app"><div class="trail rl" aria-hidden="true" style="--xa:var(--tr);--xb:var(--tl)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#4F9EF8"><img src="assets/hub/dokudex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#14B8A6"><img src="assets/hub/geruestdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#84CC16"><img src="assets/hub/hebedex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"></i></div>
       <div class="wrap">
         <div class="dxa rv">
           <div class="dxa-text">
@@ -1224,7 +1385,7 @@
       </div>
     </section>
 
-    <section class="lights" id="iphone"><div class="trail rl" aria-hidden="true" style="--xa:var(--tr);--xb:var(--tl)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#4F9EF8"><img src="assets/hub/dokudex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#14B8A6"><img src="assets/hub/geruestdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#84CC16"><img src="assets/hub/hebedex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"></i></div>
+    <section class="lights" id="iphone"><div class="trail" aria-hidden="true" style="--xa:var(--tl);--xb:var(--tr)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#3B82F6"><img src="assets/hub/schutzdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#818CF8"><img src="assets/hub/hausdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#E39A54"><img src="assets/hub/installateurdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"></i></div>
       <div class="wrap">
         <div class="head rv">
           <p class="eyebrow">iPhone &amp; iPad</p>
@@ -1254,7 +1415,7 @@
       </div>
     </section>
 
-    <section class="soft lights" id="dashboard"><div class="trail" aria-hidden="true" style="--xa:var(--tl);--xb:var(--tr)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#3B82F6"><img src="assets/hub/schutzdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#818CF8"><img src="assets/hub/hausdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#E39A54"><img src="assets/hub/installateurdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"></i></div>
+    <section class="soft lights" id="dashboard"><div class="trail rl" aria-hidden="true" style="--xa:var(--tr);--xb:var(--tl)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#2DD4BF"><img src="assets/hub/mietzeuge.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#F5B544"><img src="assets/hub/laufzettel.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#0EA5E9"><img src="assets/hub/winterdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"></i></div>
       <div class="wrap dash">
         <div class="rv">
           <p class="eyebrow">Web-Dashboard</p>
@@ -1280,7 +1441,7 @@
     </section>
 
 
-    <section class="lights" id="warum"><div class="trail rl" aria-hidden="true" style="--xa:var(--tr);--xb:var(--tl)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#2DD4BF"><img src="assets/hub/mietzeuge.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#F5B544"><img src="assets/hub/laufzettel.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#0EA5E9"><img src="assets/hub/winterdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"></i></div>
+    <section class="lights" id="warum"><div class="trail" aria-hidden="true" style="--xa:var(--tl);--xb:var(--tr)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#2F6BF2"><img src="assets/hub/pruefdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#EA5A47"><img src="assets/hub/spieldex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#2563EB"><img src="assets/hub/leiterdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"></i></div>
       <div class="wrap">
         <div class="head rv">
           <p class="eyebrow"><span data-l="de">Warum Dexware</span><span data-l="en">Why Dexware</span></p>
@@ -1295,7 +1456,7 @@
       </div>
     </section>
 
-    <section id="kontakt"><div class="trail" aria-hidden="true" style="--xa:var(--tl);--xb:var(--tr)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#2F6BF2"><img src="assets/hub/pruefdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#EA5A47"><img src="assets/hub/spieldex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#2563EB"><img src="assets/hub/leiterdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"></i></div>
+    <section id="kontakt"><div class="trail rl" aria-hidden="true" style="--xa:var(--tr);--xb:var(--tl)"><i class="tb b1"></i><i class="tb b2"></i><i class="tb b3"></i><i class="tl l1"></i><i class="tl l2"></i><i class="tl l3"></i><i class="tt ta" style="--c:#4ADE80"><img src="assets/hub/baumdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt tc" style="--c:#DC2626"><img src="assets/hub/feuerdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="tt td" style="--c:#F97316"><img src="assets/hub/kfzdex.webp" alt="" width="40" height="40" loading="lazy" decoding="async" /></i><i class="th"></i></div>
       <div class="wrap">
         <div class="band rv">
           <div>
@@ -1427,6 +1588,66 @@
       document.querySelectorAll('.fd-opt').forEach(function (b) {
         b.addEventListener('click', function () { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); update(); });
       });
+    })();
+  </script>
+  <script>
+    (function () {
+      var f = document.getElementById('pk-form'); if (!f) return;
+      var T = {"de":{"intro":"Hallo Dexware-Team,\r\n\r\nich möchte ein eigenes Paket anfragen.","apps":"Apps ({n}):","allePruef":"alle {n} Prüf-Apps (Prüf-Paket)","bald":"bald","nutzer":"Nutzer (ca.)","betrieb":"Betrieb/Gemeinde","mail":"E-Mail für das Angebot","nachricht":"Nachricht","schluss":"Bitte um ein individuelles Angebot auf Rechnung.","leer":"Bitte wähle mindestens eine App.","offen":"Dein E-Mail-Programm sollte sich jetzt öffnen. Falls nicht: Anfrage kopieren und an support@dexware.app schicken.","kopiert":"Kopiert – jetzt in eine E-Mail an support@dexware.app einfügen.","markiert":"Der Text ist markiert – bitte mit Strg+C (Mac: Cmd+C) kopieren."},"en":{"intro":"Hello Dexware team,\r\n\r\nI would like to request my own package.","apps":"Apps ({n}):","allePruef":"all {n} inspection apps (inspection package)","bald":"soon","nutzer":"Users (approx.)","betrieb":"Business/municipality","mail":"Email for the quote","nachricht":"Message","schluss":"Please send me an individual quote, paid by invoice.","leer":"Please choose at least one app.","offen":"Your email program should open now. If not: copy the request and send it to support@dexware.app.","kopiert":"Copied – now paste it into an email to support@dexware.app.","markiert":"The text is selected – please copy it with Ctrl+C (Mac: Cmd+C)."}};
+      var MAIL = 'support@dexware.app', BETREFF = 'Paket-Anfrage';
+      var sprache = function () { return document.documentElement.getAttribute('data-lang') === 'en' ? 'en' : 'de'; };
+      var alle = function (root, sel) { return [].slice.call(root.querySelectorAll(sel)); };
+      var boxen = alle(f, 'input[name=App]');
+      var st = f.querySelector('.pk-status'), alt = f.querySelector('.pk-alt'), ta = document.getElementById('pk-alt-text'), zahl = f.querySelector('[data-pk=n]');
+      var sag = function (k) { st.textContent = T[sprache()][k]; };
+      var neu = function () {
+        zahl.textContent = boxen.filter(function (b) { return b.checked; }).length;
+        alle(f, '.pk-alle').forEach(function (k) {
+          var bs = alle(k.closest('.pk-grp'), 'input[name=App]');
+          k.setAttribute('aria-pressed', bs.every(function (b) { return b.checked; }) ? 'true' : 'false');
+        });
+      };
+      f.addEventListener('change', neu);
+      alle(f, '.pk-alle').forEach(function (k) {
+        k.addEventListener('click', function () {
+          var bs = alle(k.closest('.pk-grp'), 'input[name=App]'), an = !bs.every(function (b) { return b.checked; });
+          bs.forEach(function (b) { b.checked = an; }); neu();
+        });
+      });
+      var wert = function (name) { var e = f.elements[name]; return e ? String(e.value || '').replace(/^\s+|\s+$/g, '') : ''; };
+      var anfrage = function () {
+        var x = T[sprache()], l = sprache(), n = 0, zeilen = [];
+        alle(f, '.pk-grp').forEach(function (g) {
+          var an = alle(g, 'input[name=App]:checked'), k = g.querySelectorAll('input[name=App]').length;
+          if (!an.length) return; n += an.length;
+          var namen = g.hasAttribute('data-paket') && an.length === k && k > 1 ? x.allePruef.replace('{n}', k)
+            : an.map(function (b) { return b.value + (b.hasAttribute('data-bald') ? ' (' + x.bald + ')' : ''); }).join(', ');
+          zeilen.push('- ' + g.getAttribute('data-' + l) + ': ' + namen);
+        });
+        var z = [x.intro, '', x.apps.replace('{n}', n)].concat(zeilen, ['']);
+        if (wert('Nutzer')) z.push(x.nutzer + ': ' + wert('Nutzer'));
+        if (wert('Betrieb')) z.push(x.betrieb + ': ' + wert('Betrieb'));
+        if (wert('E-Mail')) z.push(x.mail + ': ' + wert('E-Mail'));
+        if (wert('Nachricht')) z.push('', x.nachricht + ':', wert('Nachricht'));
+        z.push('', x.schluss);
+        return { n: n, text: z.join('\r\n'), betreff: BETREFF + (wert('Betrieb') ? ' – ' + wert('Betrieb') : '') };
+      };
+      var zeige = function (a) { ta.value = a.text; alt.hidden = false; };
+      var keine = function () { sag('leer'); boxen[0].focus(); };
+      f.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var a = anfrage(); if (!a.n) { keine(); return; }
+        zeige(a); sag('offen');
+        window.location.href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent(a.betreff) + '&body=' + encodeURIComponent(a.text);
+      });
+      f.querySelector('.pk-copy').addEventListener('click', function () {
+        var a = anfrage(); if (!a.n) { keine(); return; }
+        zeige(a);
+        var haendisch = function () { ta.focus(); ta.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} sag(ok ? 'kopiert' : 'markiert'); };
+        if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(a.text).then(function () { sag('kopiert'); }, haendisch);
+        else haendisch();
+      });
+      neu();
     })();
   </script>
 </body>

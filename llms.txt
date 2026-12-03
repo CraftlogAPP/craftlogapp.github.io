@@ -32,6 +32,10 @@ Jede Prüf-App gibt es einzeln — oder alle 9 zusammen im Prüf-Paket, mit eine
 - Preise für Neukunden inkl. MwSt., Abo jederzeit kündbar: Gratis 2 Objekte, Einsätze unbegrenzt sowie 1 Strecke mit GPS-Nachweis; Pro (bis 20 Mitarbeiter) 19,99 € im Monat oder 69,99 € im Jahr; Team (bis 50 Mitarbeiter) 29,99 € im Monat oder 99,99 € im Jahr; Team XL (bis 100 Mitarbeiter) 39,99 € im Monat oder 129,99 € im Jahr.
 - [WinterDex-Pauschale für Gemeinden](https://dexware.app/kommunal/#winterdex-pauschale): 149 € je Saison für die Leitung und beliebig viele Mitarbeiter, mit Angebot, Rechnung und Auftragsverarbeitungsvertrag.
 
+## Eigenes Paket auf Anfrage
+
+Für Betriebe, Hausverwaltungen und Gemeinden, die mehrere Apps oder viele Nutzer brauchen: individueller Preis nach Zahl der Apps und Nutzer, auf Rechnung als Jahreslizenz direkt von Dexware (nicht über Google Play oder den App Store), nie mehr als selbst gebucht (Apps einzeln bzw. Prüf-Paket plus übrige Apps einzeln). Anfrage über das Formular auf https://dexware.app/#paket oder per E-Mail an support@dexware.app (Betreff „Paket-Anfrage“).
+
 ## Weitere Apps von Dexware (eigener Tarif, nicht im Prüf-Paket)
 
 ### Winterdienst & Hausbetreuung
@@ -82,6 +86,7 @@ Die iPhone-Apps sind noch in Arbeit. Bis dahin laufen diese Apps am iPhone und i
 
 - [Startseite](https://dexware.app/): alle Apps, Prüf-Paket, Dexware-App, Dashboard
 - [Prüf-Paket](https://dexware.app/#suite): Preis und Prüfhelfer (welche Prüf-Apps passen, einzeln und im Paket)
+- [Eigenes Paket](https://dexware.app/#paket): Apps wählen und Paket-Anfrage senden, individueller Preis auf Rechnung
 - [Dexware für Gemeinden](https://dexware.app/kommunal/): Winterdienst, Spielplätze, Bäume, Fahrzeuge und Prüfpflichten, jede App mit eigenem Preis, auch auf Rechnung
 - [Ratgeber](https://dexware.app/ratgeber.html): Prüfpflichten und Fristen im Betrieb
 - [Prüffristen im Betrieb: Tabelle für DE und AT](https://dexware.app/ratgeber-prueffristen.html): Prüffristen im Betrieb auf einen Blick: Elektrogeräte, Feuerlöscher, Leitern, Regale, Tore, Anschlagmittel, PSA, Fahrzeuge, Spielplätze – mit Österreich.
