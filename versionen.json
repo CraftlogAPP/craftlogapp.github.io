@@ -3,7 +3,7 @@
   "android": {
    "code": 60,
    "name": "0.7.27",
-   "ab": "2026-12-07"
+   "ab": "2026-12-06"
   }
  },
  "com.leiterdex.app": {
@@ -96,7 +96,7 @@
   "android": {
    "code": 64,
    "name": "1.1.18",
-   "ab": "2026-12-07"
+   "ab": "2026-12-06"
   }
  },
  "com.hebedex.app": {
