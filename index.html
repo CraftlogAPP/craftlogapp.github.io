@@ -462,12 +462,12 @@
     @media (max-width: 1320px) { .board { left: calc(50% + 300px); } .bstage .board.bd { --bc: 88px; --gap: 40px; } .hero .wrap > div { max-width: 480px; } }
     @media (max-width: 1040px) { .board { left: calc(50% + 270px); } .bstage .board.bd { --bc: 78px; --gap: 36px; --lw: 4px; } .hero .wrap > div { max-width: 430px; } }
     @media (max-width: 900px) {
-      .hero { position: relative; z-index: 1; overflow: clip visible; min-height: 0; display: block; background: radial-gradient(84% 30% at 50% 62%, rgba(79,124,255,.18), transparent 70%), linear-gradient(180deg, #0a1022, #070b16 86%); }
+      .hero { min-height: 0; display: block; background: radial-gradient(84% 30% at 50% 62%, rgba(79,124,255,.18), transparent 70%), linear-gradient(180deg, #0a1022, #070b16 86%); }
       .hero::after { display: none; }
       .hero .wrap { grid-template-columns: 1fr; gap: 0; padding-top: 40px; padding-bottom: 0; }
       .hero .wrap > div { max-width: none; }
       .hero .ticks { border-top: 0; padding-top: 0; }
-      .bstage { --ext: 48px; position: relative; inset: auto; z-index: 0; height: calc(480px + var(--ext)); margin: -6px 0 calc(var(--ext) * -1); perspective: 1500px; perspective-origin: 50% 30%; pointer-events: none;
+      .bstage { --ext: 48px; position: relative; inset: auto; z-index: 0; height: calc(480px + var(--ext)); margin-top: -6px; perspective: 1500px; perspective-origin: 50% 30%; pointer-events: none;
         --bmask: linear-gradient(180deg, #000 calc(100% - var(--ext) - 64px), rgba(0,0,0,.7) calc(100% - var(--ext) - 22px), rgba(0,0,0,.34) calc(100% - var(--ext) * .45), rgba(0,0,0,.1) calc(100% - var(--ext) * .15), transparent);
         -webkit-mask-image: var(--bmask); mask-image: var(--bmask); }
       .bstage .bt { pointer-events: auto; }
