@@ -1,9 +1,9 @@
 {
  "com.winterdex.app": {
   "android": {
-   "code": 59,
-   "name": "0.7.26",
-   "ab": "2026-12-06"
+   "code": 60,
+   "name": "0.7.27",
+   "ab": "2026-12-07"
   }
  },
  "com.leiterdex.app": {
@@ -94,9 +94,9 @@
  },
  "com.routelog.app": {
   "android": {
-   "code": 63,
-   "name": "1.1.17",
-   "ab": "2026-12-06"
+   "code": 64,
+   "name": "1.1.18",
+   "ab": "2026-12-07"
   }
  },
  "com.hebedex.app": {
