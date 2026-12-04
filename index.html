@@ -1680,6 +1680,26 @@
           }));
         });
         Promise.all(warten).then(los); setTimeout(los, 2500);
+        var LEER = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
+        var retten = function (im, wieder) {
+          var n = 0, src0 = im.getAttribute('src');
+          var neu = function () {
+            if (im.src === LEER) return;
+            if (n >= 2) { im.src = LEER; return; }
+            n++;
+            setTimeout(function () { im.src = src0 + (src0.indexOf('?') < 0 ? '?' : '&') + 'n=' + n + '-' + Date.now(); }, 600 * n);
+          };
+          im.addEventListener('error', neu);
+          if (wieder) im.addEventListener('load', function () { if (n > 0 && im.src !== LEER && im.naturalWidth > 1) wieder(im); });
+          if (im.complete && im.naturalWidth === 0) neu();
+        };
+        [].forEach.call(bst.querySelectorAll('.bt img'), function (im) { retten(im); });
+        [].forEach.call(bst.querySelectorAll('.spc img'), function (im) {
+          retten(im, function () {
+            var k = im.parentNode;
+            if (fertig) { if (fertig.indexOf(k) < 0) fertig.push(k); } else if (!k.classList.contains('ok')) { k.classList.add('ok'); nachziehen(); }
+          });
+        });
         var takt = function () {
           if (!bst.getAnimations || !bst.classList.contains('go') || bst.classList.contains('paused') || document.hidden) return;
           var an = bst.getAnimations({ subtree: true }), m = null;
