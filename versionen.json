@@ -1,9 +1,11 @@
 {
  "com.winterdex.app": {
   "android": {
-   "code": 61,
-   "name": "0.7.28",
-   "ab": "2026-12-07"
+   "code": 62,
+   "name": "0.7.29",
+   "ab": "2026-12-09",
+   "wichtig": true,
+   "text": "Neu: Einsatz-Anweisung mit „Gesehen“ und Objekte je Mitarbeiter – bitte aktualisieren, damit du Anweisungen deines Teams bestätigen kannst."
   }
  },
  "com.leiterdex.app": {
@@ -71,9 +73,9 @@
  },
  "com.safedex.app": {
   "android": {
-   "code": 46,
-   "name": "1.0.20",
-   "ab": "2026-12-06"
+   "code": 47,
+   "name": "1.0.21",
+   "ab": "2026-12-09"
   }
  },
  "com.craftlog.app": {
