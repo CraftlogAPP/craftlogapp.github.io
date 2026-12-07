@@ -46,17 +46,10 @@ function sparkle(cx, cy, r, fill) {
   return `<path d="${d}" fill="${fill}"/>`;
 }
 
-/** Dexware-Markenzeichen als Kachel-SVG (viewBox 0 0 100 100). */
+/** Dexware-Markenzeichen (Stil 12/2026) aus der Sammel-App: dexware-app/assets/brand/dexware-mark.svg (viewBox 0 0 100 100). */
 function markSvg(px) {
-  return `<svg width="${px}" height="${px}" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-    <defs>${DEFS}</defs>
-    <rect width="100" height="100" rx="22" fill="url(#tile)"/>
-    <rect width="100" height="100" rx="22" fill="url(#sheen)"/>
-    <path d="M37,72 L37,28 C63,28 71,39 71,50 C71,61 63,72 37,72 Z"
-      fill="none" stroke="url(#dwhite)" stroke-width="10.5"
-      stroke-linecap="round" stroke-linejoin="round"/>
-    ${sparkle(55.5, 41.5, 7.2, 'url(#spark)')}
-  </svg>`;
+  const quelle = fs.readFileSync('C:/Users/2easy/Desktop/dexware-app/assets/brand/dexware-mark.svg', 'utf8');
+  return quelle.replace(/<!--[^]*?-->\s*/, '').replace('<svg ', `<svg width="${px}" height="${px}" `);
 }
 
 /** Schwach angedeutete App-Kachel als Hintergrund-Textur. */
