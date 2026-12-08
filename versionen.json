@@ -1,11 +1,11 @@
 {
  "com.winterdex.app": {
   "android": {
-   "code": 62,
-   "name": "0.7.29",
-   "ab": "2026-12-09",
+   "code": 63,
+   "name": "1.0.0",
+   "ab": "2026-12-11",
    "wichtig": true,
-   "text": "Neu: Einsatz-Anweisung mit „Gesehen“ und Objekte je Mitarbeiter – bitte aktualisieren, damit du Anweisungen deines Teams bestätigen kannst."
+   "text": "Neu: Die Wetter-Karte zeigt klar, ob Glätte heute kommt oder erst in der kommenden Nacht – bitte aktualisieren."
   }
  },
  "com.leiterdex.app": {
