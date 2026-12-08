@@ -156,11 +156,9 @@
  },
  "com.baumdex.app": {
   "android": {
-   "code": 37,
-   "name": "1.2.0",
-   "ab": "2026-12-05",
-   "wichtig": true,
-   "text": "Behebt einen Absturz, z. B. nach einem Foto – bitte aktualisieren. Neu: BaumDex Pro direkt in der App abschließen."
+   "code": 38,
+   "name": "1.2.1",
+   "ab": "2026-12-11"
   }
  }
 }
