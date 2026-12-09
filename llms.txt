@@ -17,14 +17,14 @@ Jede Prüf-App gibt es einzeln — oder alle 9 zusammen im Prüf-Paket, mit eine
 ### Die 9 Prüf-Apps
 
 - [PrüfDex](https://pruefdex.dexware.app/): DGUV V3: DGUV-V3-Geräteprüfung per QR — Protokoll und Prüfplakette automatisch. Bei Google Play, am iPhone im Browser. Pro einzeln 14,99 € im Monat oder 119,99 € im Jahr.
-- [LeiterDex](https://leiterdex.dexware.app/): Leitern und Tritte nach BetrSichV und DGUV 208-016 prüfen und belegen. Bei Google Play, am iPhone im Browser. Pro einzeln 9,99 € im Monat oder 79,99 € im Jahr.
-- [FeuerDex](https://feuerdex.dexware.app/): Feuerlöscher nach ASR A2.2 und DIN 14406-4 — Inventar, Fristen, Bericht. Bei Google Play, am iPhone im Browser. Pro einzeln 9,99 € im Monat oder 79,99 € im Jahr.
-- [RegalDex](https://regaldex.dexware.app/): Regalinspektion nach DIN EN 15635 — Schäden einstufen, Felder sperren. Bei Google Play, am iPhone im Browser. Pro einzeln 9,99 € im Monat oder 79,99 € im Jahr.
-- [ToreDex](https://toredex.dexware.app/): Tore & Türen: Kraftbetätigte Tore und Türen nach ASR A1.7 prüfen, Stilllegungen belegen. Bei Google Play, am iPhone im Browser. Pro einzeln 9,99 € im Monat oder 79,99 € im Jahr.
+- [LeiterDex](https://leiterdex.dexware.app/): Leitern und Tritte prüfen und belegen, angelehnt an DGUV Information 208-016. Bei Google Play, am iPhone im Browser. Pro einzeln 9,99 € im Monat oder 79,99 € im Jahr.
+- [FeuerDex](https://feuerdex.dexware.app/): Feuerlöscher prüfen, angelehnt an ASR A2.2 und DIN 14406-4 — Inventar, Fristen, Bericht. Bei Google Play, am iPhone im Browser. Pro einzeln 9,99 € im Monat oder 79,99 € im Jahr.
+- [RegalDex](https://regaldex.dexware.app/): Regalinspektion mit Checkliste angelehnt an DIN EN 15635 — Schäden einstufen, Felder sperren. Bei Google Play, am iPhone im Browser. Pro einzeln 9,99 € im Monat oder 79,99 € im Jahr.
+- [ToreDex](https://toredex.dexware.app/): Tore & Türen: Kraftbetätigte Tore und Türen prüfen, Checkliste angelehnt an ASR A1.7, Stilllegungen belegen. Bei Google Play, am iPhone im Browser. Pro einzeln 9,99 € im Monat oder 79,99 € im Jahr.
 - [SchutzDex](https://schutzdex.dexware.app/): KI-Unterweisungen mit Verständnis-Check und Gefährdungsbeurteilung. Bei Google Play, am iPhone im Browser. Pro einzeln 14,99 € im Monat oder 119,99 € im Jahr.
-- [GurtDex](https://gurtdex.dexware.app/): PSA gegen Absturz nach DGUV 312-906 und EN 365 — mit Ablegereife-Wächter. Bei Google Play, am iPhone im Browser. Pro einzeln 9,99 € im Monat oder 79,99 € im Jahr.
-- [GerüstDex](https://geruestdex.dexware.app/): Gerüstprüfung nach TRBS 2121-1 mit Sperr-Dokumentation per Ampel. Bei Google Play, am iPhone im Browser. Pro einzeln 9,99 € im Monat oder 79,99 € im Jahr.
-- [HebeDex](https://hebedex.dexware.app/): Anschlag- & Zurrmittel: Anschlag-, Hebe- und Zurrmittel nach DGUV Regel 109-017 — QR-Etiketten und Ablegereife-Rechner. Bei Google Play, am iPhone im Browser. Pro einzeln 9,99 € im Monat oder 79,99 € im Jahr.
+- [GurtDex](https://gurtdex.dexware.app/): PSA gegen Absturz prüfen, angelehnt an DGUV Regel 112-198 und EN 365 — mit Ablegereife-Wächter. Bei Google Play, am iPhone im Browser. Pro einzeln 9,99 € im Monat oder 79,99 € im Jahr.
+- [GerüstDex](https://geruestdex.dexware.app/): Gerüstprüfung angelehnt an TRBS 2121-1 mit Sperr-Dokumentation per Ampel. Bei Google Play, am iPhone im Browser. Pro einzeln 9,99 € im Monat oder 79,99 € im Jahr.
+- [HebeDex](https://hebedex.dexware.app/): Anschlag- & Zurrmittel: Anschlag-, Hebe- und Zurrmittel prüfen, angelehnt an DGUV Regel 109-017 — QR-Etiketten und Ablegereife-Rechner. Bei Google Play, am iPhone im Browser. Pro einzeln 9,99 € im Monat oder 79,99 € im Jahr.
 
 ## WinterDex: Winterdienst (eigener Tarif, nicht im Prüf-Paket)
 
@@ -48,7 +48,7 @@ Räumen, streuen, Objekte betreuen — jeder Einsatz belegt.
 
 Spielplätze, Bäume und Fahrzeuge kontrollieren — mit Nachweis.
 
-- [SpielDex](https://spieldex.dexware.app/): Spielplatzkontrolle nach DIN EN 1176 mit PDF-Kontrollbuch. Bei Google Play, am iPhone im Browser. Pro 9,99 € im Monat oder 79,99 € im Jahr.
+- [SpielDex](https://spieldex.dexware.app/): Spielplatzkontrolle angelehnt an DIN EN 1176 mit PDF-Kontrollbuch. Bei Google Play, am iPhone im Browser. Pro 9,99 € im Monat oder 79,99 € im Jahr.
 - [BaumDex](https://baumdex.dexware.app/): Baumkataster und Verkehrssicherung — Kontrollen nachvollziehbar belegt. Bei Google Play.
 - [KfzDex](https://kfzdex.dexware.app/): Fuhrpark & UVV: UVV-Prüfung und Führerscheinkontrolle mit Fristen-Ampel. Bei Google Play, am iPhone im Browser. Pro 9,99 € im Monat oder 79,99 € im Jahr.
 - [Dexware für Gemeinden](https://dexware.app/kommunal/)
