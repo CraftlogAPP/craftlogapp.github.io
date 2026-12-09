@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vertrag widerrufen – Dexware</title>
+  <meta name="description" content="Einen im Browser gekauften Vertrag über eine Dexware-App oder ein Dexware-Paket widerrufen: ohne Anmeldung, die Eingangsbestätigung kommt sofort per E-Mail." />
+  <meta name="robots" content="all" />
+  <meta name="theme-color" content="#0A1020" />
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
+  <link rel="canonical" href="https://dexware.app/widerrufen.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Dexware" />
+  <meta property="og:title" content="Vertrag widerrufen – Dexware" />
+  <meta property="og:description" content="Einen im Browser gekauften Vertrag über eine Dexware-App oder ein Dexware-Paket widerrufen: ohne Anmeldung, die Eingangsbestätigung kommt sofort per E-Mail." />
+  <meta property="og:url" content="https://dexware.app/widerrufen.html" />
+  <meta property="og:image" content="https://dexware.app/assets/og-hub.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://dexware.app/widerrufen.html#webpage","url":"https://dexware.app/widerrufen.html","name":"Vertrag widerrufen","description":"Einen im Browser gekauften Vertrag über eine Dexware-App oder ein Dexware-Paket widerrufen: ohne Anmeldung, die Eingangsbestätigung kommt sofort per E-Mail.","inLanguage":"de","isPartOf":{"@type":"WebSite","url":"https://dexware.app/","name":"Dexware"},"publisher":{"@type":"Organization","@id":"https://dexware.app/#organization","name":"Dexware","url":"https://dexware.app/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Dexware","item":"https://dexware.app/"},{"@type":"ListItem","position":2,"name":"Vertrag widerrufen","item":"https://dexware.app/widerrufen.html"}]}]}</script>
+  <style>
+    :root { color-scheme: dark; }
+    body { background:#0A1020; color:#EAF0FA; font-family: system-ui, -apple-system, sans-serif; line-height:1.6; max-width:760px; margin:0 auto; padding:40px 24px 32px; }
+    h1 { font-size:32px; margin:0 0 8px; }
+    h2 { font-size:22px; margin:0 0 8px; }
+    h3 { font-size:18px; margin:24px 0 6px; color:#5B8DF7; }
+    p, li, dd { color:#9DABC6; font-size:16px; }
+    a { color:#5B8DF7; }
+    .back { display:inline-flex; align-items:center; gap:8px; color:#8A98B4; font-size:14px; margin-bottom:32px; text-decoration:none; }
+    .back:hover { color:#5B8DF7; }
+    .back svg { width:16px; height:16px; }
+    .kf, .ergebnis { display:grid; gap:20px; background:#111A2E; border:1px solid #24314F; border-radius:16px; padding:22px; margin:20px 0; }
+    .kf fieldset { border:0; margin:0; padding:0; display:grid; gap:8px; min-width:0; }
+    .kf legend, .kf .feld > label { font-weight:600; font-size:16px; color:#EAF0FA; margin-bottom:6px; padding:0; }
+    .kf .feld { display:grid; gap:6px; }
+    .kf input[type="email"], .kf input[type="text"], .kf input[type="date"], .kf textarea { font:inherit; width:100%; max-width:32em; box-sizing:border-box; padding:10px 12px; border-radius:10px; border:1px solid #24314F; background:#0A1020; color:#EAF0FA; }
+    .kf textarea { min-height:5.5em; resize:vertical; }
+    .kf input:focus-visible, .kf textarea:focus-visible, .knopf:focus-visible, a:focus-visible { outline:3px solid #5B8DF7; outline-offset:2px; }
+    .kf input[aria-invalid="true"], .kf textarea[aria-invalid="true"] { border:2px solid #F2B8B5; }
+    .kf .wahl { display:flex; gap:10px; align-items:flex-start; font-size:16px; color:#9DABC6; cursor:pointer; }
+    .kf .wahl input { margin-top:5px; width:18px; height:18px; flex:none; accent-color:#5B8DF7; }
+    .kf .unter { margin:2px 0 0 28px; }
+    .kf small, .hilfe { color:#8A98B4; font-size:14.5px; font-weight:400; margin:0; }
+    .fehler { color:#F2B8B5; font-size:15px; font-weight:600; margin:0; }
+    .hp { position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
+    .knopf { justify-self:start; font:inherit; font-weight:700; font-size:17px; background:#5B8DF7; color:#0A1020; border:0; border-radius:12px; padding:13px 24px; cursor:pointer; }
+    a.knopf { display:inline-block; text-decoration:none; }
+    .knopf[disabled] { opacity:.6; cursor:progress; }
+    .knopf.leise { background:#24314F; color:#EAF0FA; font-size:15.5px; padding:10px 16px; }
+    [hidden] { display:none !important; }
+    .ergebnis { display:block; }
+    .ergebnis dl { display:grid; grid-template-columns:minmax(9em, max-content) 1fr; gap:6px 16px; margin:12px 0; font-size:16px; }
+    .ergebnis dt { color:#8A98B4; }
+    .ergebnis dd { margin:0; white-space:pre-wrap; overflow-wrap:anywhere; }
+    .ergebnis .knoepfe { display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 6px; }
+    footer { border-top:1px solid #24314F; margin-top:40px; padding-top:20px; font-size:14px; }
+    footer nav { display:flex; flex-wrap:wrap; gap:8px 18px; }
+    footer a { color:#8A98B4; }
+    footer a[aria-current] { color:#EAF0FA; }
+    footer p { color:#8A98B4; font-size:14px; margin:12px 0 0; }
+    @media (max-width:520px) { .ergebnis dl { grid-template-columns:1fr; gap:2px; } .ergebnis dd { margin-bottom:8px; } h1 { font-size:28px; } }
+    @media print { .back, footer, .knoepfe, noscript { display:none !important; } body { background:#fff; color:#000; } .ergebnis { border:0; padding:0; background:#fff; } p, dd, dt, h2, h3 { color:#000 !important; } }
+    .kf select { font:inherit; width:100%; max-width:32em; box-sizing:border-box; padding:10px 12px; border-radius:10px; border:1px solid #24314F; background:#0A1020; color:#EAF0FA; }
+    .kf select:focus-visible { outline:3px solid #5B8DF7; outline-offset:2px; }
+    .kf select[aria-invalid="true"] { border:2px solid #F2B8B5; }
+    .kf fieldset fieldset { margin-top:8px; }
+  </style>
+</head>
+<body>
+<a class="back" href="index.html">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+  Zurück zur Startseite
+</a>
+<main id="inhalt">
+
+  <h1 id="titel" tabindex="-1">Vertrag widerrufen</h1>
+
+  <noscript><p>Dieses Formular braucht JavaScript. Ohne JavaScript schick deinen Widerruf bitte formlos an <a href="mailto:support@dexware.app">support@dexware.app</a>.</p></noscript>
+
+  <form class="kf" id="kf" novalidate aria-describedby="kfPflicht">
+    <p class="hilfe" id="kfPflicht">Pflichtangaben sind mit * markiert.</p>
+
+    <fieldset id="fsVertrag">
+      <legend>Vertrag *</legend>
+      <div class="feld">
+        <label for="kfApp">App bzw. Paket, im Browser gekauft</label>
+        <select id="kfApp" name="app" required aria-describedby="kfAppFehler">
+        <option value="">Bitte auswählen</option>
+        <option value="dexware">Dexware Prüf-Paket</option>
+        <option value="installateurdex">AngebotDex Pro oder Team</option>
+        <option value="baumdex">BaumDex Pro</option>
+        <option value="craftdex">CraftDex Pro</option>
+        <option value="dokudex">DokuDex Pro</option>
+        <option value="feuerdex">FeuerDex Pro oder Team</option>
+        <option value="geruestdex">GerüstDex Pro oder Team</option>
+        <option value="gurtdex">GurtDex Pro oder Team</option>
+        <option value="hebedex">HebeDex Pro oder Team</option>
+        <option value="kfzdex">KfzDex Pro oder Team</option>
+        <option value="laufzettel">Laufzettel Team</option>
+        <option value="leiterdex">LeiterDex Pro oder Team</option>
+        <option value="pruefdex">PrüfDex Pro oder Team</option>
+        <option value="regaldex">RegalDex Pro oder Team</option>
+        <option value="schutzdex">SchutzDex Pro</option>
+        <option value="spieldex">SpielDex Pro oder Team</option>
+        <option value="toredex">ToreDex Pro oder Team</option>
+        <option value="tourdex">TourDex Pro</option>
+        <option value="wechselzeit">Wechselzeit Familie Pro</option>
+        <option value="winterdex">WinterDex Pro oder Team</option>
+        </select>
+        <p class="fehler" id="kfAppFehler" hidden>Bitte die App bzw. das Paket auswählen.</p>
+      </div>
+      <fieldset id="fsLaufzeit">
+        <legend>Laufzeit</legend>
+        <label class="wahl"><input type="radio" name="laufzeit" value="jahr" /> <span>Jahresabo</span></label>
+        <label class="wahl"><input type="radio" name="laufzeit" value="monat" /> <span>Monatsabo</span></label>
+        <label class="wahl"><input type="radio" name="laufzeit" value="offen" checked /> <span>Laufzeit weiß ich nicht</span></label>
+      </fieldset>
+    </fieldset>
+
+    <div class="feld">
+      <label for="kfName">Vor- und Nachname *</label>
+      <input type="text" id="kfName" name="name" autocomplete="name" maxlength="100" required aria-describedby="kfNameFehler" />
+      <p class="fehler" id="kfNameFehler" hidden>Bitte deinen Namen eintragen (ohne Links, ohne E-Mail-Adresse).</p>
+    </div>
+
+    <div class="feld">
+      <label for="kfMail">E-Mail-Adresse, mit der du gekauft hast *</label>
+      <input type="email" id="kfMail" name="email" autocomplete="email" inputmode="email" required maxlength="254" aria-describedby="kfMailHilfe kfMailFehler" />
+      <p class="hilfe" id="kfMailHilfe">An diese Adresse schicken wir sofort die Eingangsbestätigung deines Widerrufs.</p>
+      <p class="fehler" id="kfMailFehler" hidden>Bitte eine gültige E-Mail-Adresse angeben.</p>
+    </div>
+
+    <div class="hp" aria-hidden="true"><label for="kfWeb">Bitte leer lassen</label><input type="text" id="kfWeb" name="webseite" tabindex="-1" autocomplete="off" /></div>
+
+    <button class="knopf" type="submit" id="kfKnopf">Widerruf bestätigen</button>
+    <p id="kfStatus" class="fehler" role="alert" hidden></p>
+  </form>
+
+  <section class="ergebnis" id="ergebnis" aria-labelledby="ergTitel" hidden>
+    <h2 id="ergTitel" tabindex="-1">Dein Widerruf ist eingegangen</h2>
+    <p id="ergAbgabe"></p>
+    <dl id="ergInhalt"></dl>
+    <p id="ergMail"></p>
+    <div class="knoepfe">
+      <button class="knopf leise" type="button" id="ergDrucken">Drucken oder als PDF speichern</button>
+      <button class="knopf leise" type="button" id="ergDatei">Als Textdatei speichern</button>
+    </div>
+    <h3>Wie geht es weiter?</h3>
+    <p>Wir geben deinen Widerruf an Paddle weiter, unseren Vertriebspartner und Verkäufer im Browser. Paddle beendet das Abo und erstattet dir die Zahlung auf demselben Zahlungsweg; dazu bekommst du von Paddle eine eigene Bestätigung. Hattest du ausdrücklich verlangt, dass das Abo schon während der Widerrufsfrist beginnt, wird für die Zeit bis zum Widerruf ein anteiliger Betrag einbehalten. Hast du für einen Betrieb, eine Hausverwaltung oder eine Gemeinde gekauft, besteht kein gesetzliches Widerrufsrecht – dann melden wir uns bei dir. Einzelheiten: <a href="erstattung.html">Widerruf &amp; Erstattung</a>.</p>
+    <p>Hast du in der App über Google Play oder Apple gekauft? Dann läuft der Kauf über den Store; eine Erstattung beantragst du dort (Google Play: Zahlungen &amp; Abos, Apple: reportaproblem.apple.com). Fragen: <a href="mailto:support@dexware.app">support@dexware.app</a>.</p>
+  </section>
+
+  <section class="ergebnis" id="ausweich" aria-labelledby="ausTitel" hidden>
+    <h2 id="ausTitel" tabindex="-1">Bitte schick deinen Widerruf per E-Mail</h2>
+    <p id="ausGrund">Wir konnten deinen Widerruf gerade nicht entgegennehmen.</p>
+    <p>Mit dem Knopf öffnet sich dein E-Mail-Programm mit dem fertigen Text an <a href="mailto:support@dexware.app">support@dexware.app</a>. Öffnet sich keins, kopiere den Text unten in eine E-Mail an diese Adresse.</p>
+    <div class="knoepfe">
+      <a class="knopf" id="ausMail" href="mailto:support@dexware.app">E-Mail mit dem Widerruf öffnen</a>
+      <button class="knopf leise" type="button" id="ausDatei">Als Textdatei speichern</button>
+      <button class="knopf leise" type="button" id="ausZurueck">Zurück zum Formular</button>
+    </div>
+    <dl id="ausInhalt"></dl>
+  </section>
+
+</main>
+<footer>
+  <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a><a href="erstattung.html">Widerruf &amp; Erstattung</a><a href="konto-loeschen.html">Konto löschen</a><a href="kuendigen.html">Verträge hier kündigen</a><a href="widerrufen.html" aria-current="page">Vertrag widerrufen</a></nav>
+  <p>Dexware · <a href="mailto:support@dexware.app">support@dexware.app</a></p>
+</footer>
+<script>(function () {
+  // Widerruf nach § 356a BGB / § 13a FAGG: Erklärung geht an den Dexware-Server, der sie ablegt und sofort die
+  // Eingangsbestätigung per E-Mail schickt. Fällt der Server aus, bietet die Seite den Weg per E-Mail an (nichts geht verloren).
+  var ART = "widerruf", SEITE = "https://dexware.app/widerrufen.html", KNOPF = "Widerruf bestätigen";
+  var ZIEL = "https://jsrfxentjqfmpusaubyw.supabase.co/functions/v1/vertrag-kuendigen";
+  try {
+    var q = new URLSearchParams(location.search).get('ziel');
+    if (q && /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) ZIEL = q; // nur zum lokalen Testen
+  } catch (e) {}
+  var START = Date.now();
+  var PRODUKT = {
+    dexware: ["Dexware Prüf-Paket", "pro"],
+    installateurdex: ["AngebotDex Pro oder Team", "pro"],
+    baumdex: ["BaumDex Pro", "pro"],
+    craftdex: ["CraftDex Pro", "pro"],
+    dokudex: ["DokuDex Pro", "pro"],
+    feuerdex: ["FeuerDex Pro oder Team", "pro"],
+    geruestdex: ["GerüstDex Pro oder Team", "pro"],
+    gurtdex: ["GurtDex Pro oder Team", "pro"],
+    hebedex: ["HebeDex Pro oder Team", "pro"],
+    kfzdex: ["KfzDex Pro oder Team", "pro"],
+    laufzettel: ["Laufzettel Team", "pro"],
+    leiterdex: ["LeiterDex Pro oder Team", "pro"],
+    pruefdex: ["PrüfDex Pro oder Team", "pro"],
+    regaldex: ["RegalDex Pro oder Team", "pro"],
+    schutzdex: ["SchutzDex Pro", "pro"],
+    spieldex: ["SpielDex Pro oder Team", "pro"],
+    toredex: ["ToreDex Pro oder Team", "pro"],
+    tourdex: ["TourDex Pro", "pro"],
+    wechselzeit: ["Wechselzeit Familie Pro", "familie_pro"],
+    winterdex: ["WinterDex Pro oder Team", "pro"]
+  };
+  var LAUFZEIT = { jahr: ' – Jahresabo, im Browser gekauft', monat: ' – Monatsabo, im Browser gekauft', offen: ', im Browser gekauft (Laufzeit nicht angegeben)' };
+  var LINK = /(https?:|www\.|:\/\/|\b[a-z0-9-]+\.(com|net|org|info|biz|ru|cn|xyz|top|io|link|click|online|site|shop|app)\b)/i;
+  var ADRESSE = /^[^@\s<>",;()\[\]\\]{1,64}@[^@\s<>",;()\[\]\\]+\.[^@\s<>",;()\[\]\\.]{2,}$/;
+  var $ = function (id) { return document.getElementById(id); };
+  var f = $('kf'), knopf = $('kfKnopf'), status = $('kfStatus');
+  if (!f) return;
+  try {
+    var vor = new URLSearchParams(location.search).get('app');
+    if (vor && Object.prototype.hasOwnProperty.call(PRODUKT, vor)) $('kfApp').value = vor;
+  } catch (e) {}
+
+  function heute(plusJahre) {
+    var d = new Date();
+    var t = new Date(d.getFullYear() + (plusJahre || 0), d.getMonth(), d.getDate());
+    return t.getFullYear() + '-' + ('0' + (t.getMonth() + 1)).slice(-2) + '-' + ('0' + t.getDate()).slice(-2);
+  }
+  if ($('kfDatum')) { $('kfDatum').min = heute(0); $('kfDatum').max = heute(3); }
+
+  function wert(name) { var x = f.querySelector('input[name="' + name + '"]:checked'); return x ? x.value : ''; }
+  function sichtbar() {
+    if (ART !== 'kuendigung') return;
+    $('kfGrundBox').hidden = wert('art') !== 'ausserordentlich';
+    $('kfDatumBox').hidden = wert('wann') !== 'datum';
+  }
+  f.addEventListener('change', sichtbar);
+  sichtbar();
+
+  function markiere(feld, fehlerId, falsch) {
+    feld.setAttribute('aria-invalid', falsch ? 'true' : 'false');
+    $(fehlerId).hidden = !falsch;
+    return falsch;
+  }
+
+  function vertrag(app) {
+    var p = PRODUKT[app], l = wert('laufzeit') || 'offen';
+    return p ? (l === 'offen' ? p[1] : p[1] + '_' + l) : '';
+  }
+  function angaben() {
+    var app = $('kfApp').value;
+    var kd = ART === 'kuendigung';
+    var art = kd ? wert('art') : 'widerruf';
+    var ende = kd && wert('wann') === 'datum' ? $('kfDatum').value : '';
+    return {
+      app: app,
+      vertrag: vertrag(app),
+      email: $('kfMail').value.trim(),
+      name: $('kfName').value.trim(),
+      art: art,
+      grund: art === 'ausserordentlich' ? $('kfGrund').value.trim() : '',
+      ende: ende || null,
+      hp: $('kfWeb').value
+    };
+  }
+
+  function pruefe(a) {
+    var erstes = null;
+    var merk = function (feld, fehlerId, falsch) { if (markiere(feld, fehlerId, falsch) && !erstes) erstes = feld; };
+    merk($('kfApp'), 'kfAppFehler', !PRODUKT[a.app]);
+    merk($('kfName'), 'kfNameFehler', (ART === 'widerruf' && a.name.length < 2) || a.name.length > 100 || LINK.test(a.name) || /[@<>]/.test(a.name));
+    merk($('kfMail'), 'kfMailFehler', !ADRESSE.test(a.email) || a.email.length > 254);
+    if (ART === 'kuendigung') {
+      merk($('kfGrund'), 'kfGrundFehler', a.art === 'ausserordentlich' && (a.grund.length > 500 || LINK.test(a.grund) || /[<>]/.test(a.grund)));
+      var d = wert('wann') === 'datum' ? $('kfDatum').value : '';
+      merk($('kfDatum'), 'kfDatumFehler', wert('wann') === 'datum' && (!/^\d{4}-\d{2}-\d{2}$/.test(d) || d < heute(0) || d > heute(3)));
+    }
+    return erstes;
+  }
+
+  function datumDe(iso) { return iso.split('-').reverse().join('.'); }
+  function zeitDe(d) {
+    try {
+      return d.toLocaleString('de-AT', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit' }).replace(', ', ' um ') + ' Uhr';
+    } catch (e) { return d.toString(); }
+  }
+  function vertragText(a) { var p = PRODUKT[a.app]; return p[0] + LAUFZEIT[wert('laufzeit') || 'offen']; }
+  function inhaltLokal(a) {
+    if (ART === 'widerruf') {
+      return [['Erklärung', 'Hiermit widerrufe ich den von mir abgeschlossenen Vertrag.'], ['Vertrag', vertragText(a)], ['Name', a.name], ['E-Mail-Adresse', a.email]];
+    }
+    var z = [['Erklärung', 'Hiermit kündige ich den folgenden Vertrag.'], ['Vertrag', vertragText(a)],
+      ['Art der Kündigung', a.art === 'ordentlich' ? 'ordentliche Kündigung' : 'außerordentliche Kündigung (aus wichtigem Grund)']];
+    if (a.art === 'ausserordentlich') z.push(['Kündigungsgrund', a.grund || '(nicht angegeben)']);
+    z.push(['Vertragsende gewünscht', a.ende ? 'zum ' + datumDe(a.ende) : (a.art === 'ordentlich' ? 'zum frühestmöglichen Zeitpunkt (Ende der laufenden Abrechnungsperiode)' : 'zum frühestmöglichen Zeitpunkt')]);
+    if (a.name) z.push(['Name', a.name]);
+    z.push(['E-Mail-Adresse', a.email]);
+    return z;
+  }
+  function fuelle(dl, zeilen) {
+    dl.textContent = '';
+    zeilen.forEach(function (z) {
+      var dt = document.createElement('dt'); dt.textContent = z[0];
+      var dd = document.createElement('dd'); dd.textContent = z[1];
+      dl.appendChild(dt); dl.appendChild(dd);
+    });
+  }
+  function alsText(titel, kopf, zeilen) {
+    return titel + '\n\n' + kopf.join('\n') + '\n\n' + zeilen.map(function (z) { return z[0] + ': ' + z[1]; }).join('\n') + '\n';
+  }
+  function speichere(name, text) {
+    var blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob); a.download = name;
+    document.body.appendChild(a); a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+  }
+
+  var WORT = ART === 'widerruf' ? 'Widerruf' : 'Kündigung';
+  var DEIN = ART === 'widerruf' ? 'Dein Widerruf ist' : 'Deine Kündigung ist';
+  var letzterText = '', titel = '', datei = '';
+  function zeigeErgebnis(j, a, abgabe) {
+    titel = WORT + ' – ' + PRODUKT[a.app][0];
+    datei = (ART === 'widerruf' ? 'widerruf-' : 'kuendigung-') + a.app + '.txt';
+    var kopf = [
+      'Abgegeben durch Betätigen der Schaltfläche „' + KNOPF + '“ auf ' + j.seite + ' am ' + zeitDe(abgabe) + ' (Uhrzeit deines Geräts).',
+      'Eingang bei Dexware: ' + j.eingangText + '.',
+      'Vorgangsnummer: ' + j.vorgang + '.'
+    ];
+    $('ergAbgabe').textContent = kopf.join(' ');
+    fuelle($('ergInhalt'), j.inhalt);
+    var mail = (j.inhalt.filter(function (z) { return z[0] === 'E-Mail-Adresse'; })[0] || [0, ''])[1];
+    var m = {
+      gesendet: 'Die Eingangsbestätigung ist per E-Mail an ' + mail + ' unterwegs. Bitte sieh auch im Spam-Ordner nach.',
+      warteschlange: 'Die Bestätigungs-E-Mail an ' + mail + ' kommt verzögert (spätestens morgen). ' + DEIN + ' trotzdem eingegangen – bitte speichere diese Seite.',
+      gedrosselt: 'An ' + mail + ' haben wir heute schon Bestätigungen geschickt; deshalb kommt keine weitere E-Mail. ' + DEIN + ' trotzdem eingegangen – bitte speichere diese Seite.'
+    }[j.mail] || 'Die Bestätigungs-E-Mail an ' + mail + ' konnte nicht zugestellt werden. ' + DEIN + ' trotzdem eingegangen – bitte speichere oder drucke diese Seite. Fragen: support@dexware.app.';
+    $('ergMail').textContent = m;
+    letzterText = alsText(titel, kopf, j.inhalt);
+    f.hidden = true; $('ausweich').hidden = true; $('ergebnis').hidden = false;
+    $('ergTitel').focus();
+    window.scrollTo(0, 0);
+  }
+
+  function zeigeAusweich(grund, a, abgabe) {
+    titel = WORT + ' – ' + PRODUKT[a.app][0];
+    datei = (ART === 'widerruf' ? 'widerruf-' : 'kuendigung-') + a.app + '.txt';
+    var zeilen = inhaltLokal(a);
+    var kopf = ['Abgegeben am ' + zeitDe(abgabe) + ' (Uhrzeit meines Geräts) über die Schaltfläche „' + KNOPF + '“ auf ' + SEITE + '.'];
+    $('ausGrund').textContent = grund;
+    fuelle($('ausInhalt'), zeilen);
+    letzterText = alsText(titel, kopf, zeilen);
+    var body = letzterText + '\nBitte bestätigt mir den Eingang ' + (ART === 'widerruf' ? 'des Widerrufs' : 'der Kündigung') + ' per E-Mail.';
+    $('ausMail').href = 'mailto:support@dexware.app?subject=' + encodeURIComponent(titel) + '&body=' + encodeURIComponent(body);
+    f.hidden = true; $('ergebnis').hidden = true; $('ausweich').hidden = false;
+    $('ausTitel').focus();
+  }
+
+  $('ergDrucken').addEventListener('click', function () { window.print(); });
+  $('ergDatei').addEventListener('click', function () { speichere(datei, letzterText); });
+  $('ausDatei').addEventListener('click', function () { speichere(datei, letzterText); });
+  $('ausZurueck').addEventListener('click', function () { $('ausweich').hidden = true; f.hidden = false; knopf.focus(); });
+
+  var laeuft = false;
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (laeuft) return;
+    status.hidden = true;
+    var a = angaben();
+    var erstes = pruefe(a);
+    if (erstes) { erstes.focus(); return; }
+    var abgabe = new Date();
+    laeuft = true; knopf.disabled = true; knopf.textContent = 'Wird gesendet …';
+    var warte = Math.max(0, 1600 - (Date.now() - START));
+    setTimeout(function () {
+      a.dauer = Date.now() - START;
+      var fertig = function () { laeuft = false; knopf.disabled = false; knopf.textContent = KNOPF; };
+      var ctrl = typeof AbortController === 'function' ? new AbortController() : null;
+      var uhr = setTimeout(function () { if (ctrl) ctrl.abort(); }, 20000);
+      fetch(ZIEL, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(a), signal: ctrl ? ctrl.signal : undefined })
+        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { s: r.status, j: j }; }); })
+        .then(function (x) {
+          clearTimeout(uhr); fertig();
+          if (x.s === 200 && x.j && x.j.ok) return zeigeErgebnis(x.j, a, abgabe);
+          if (x.s === 400 && x.j && x.j.error === 'angaben') {
+            var fe = x.j.felder || [];
+            if (fe.indexOf('app') >= 0 || fe.indexOf('vertrag') >= 0) markiere($('kfApp'), 'kfAppFehler', true);
+            if (fe.indexOf('email') >= 0) markiere($('kfMail'), 'kfMailFehler', true);
+            if (fe.indexOf('name') >= 0) markiere($('kfName'), 'kfNameFehler', true);
+            if (fe.indexOf('grund') >= 0 && $('kfGrund')) markiere($('kfGrund'), 'kfGrundFehler', true);
+            if (fe.indexOf('ende') >= 0 && $('kfDatum')) markiere($('kfDatum'), 'kfDatumFehler', true);
+            status.textContent = 'Bitte prüfe die markierten Angaben.'; status.hidden = false;
+            var erst = f.querySelector('[aria-invalid="true"]'); if (erst) erst.focus();
+            return;
+          }
+          if (x.s === 429) return zeigeAusweich('Von deinem Internetanschluss kamen in der letzten Stunde schon mehrere Erklärungen. Bitte versuch es später noch einmal – oder schick sie gleich per E-Mail.', a, abgabe);
+          zeigeAusweich('Wir konnten ' + (ART === 'widerruf' ? 'deinen Widerruf' : 'deine Kündigung') + ' gerade nicht entgegennehmen (Fehler ' + x.s + ').', a, abgabe);
+        })
+        .catch(function () { clearTimeout(uhr); fertig(); zeigeAusweich('Wir konnten ' + (ART === 'widerruf' ? 'deinen Widerruf' : 'deine Kündigung') + ' gerade nicht entgegennehmen (keine Verbindung).', a, abgabe); });
+    }, warte);
+  });
+})();</script>
+</body>
+</html>
