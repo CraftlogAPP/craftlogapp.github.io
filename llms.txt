@@ -58,13 +58,13 @@ Spielplätze, Bäume und Fahrzeuge kontrollieren — mit Nachweis.
 Für Hausbesitzer und Mieter.
 
 - [HausDex](https://hausdex.dexware.app/): Hausakte: Das Scheckheft fürs Haus — merkt sich jede Arbeit, jede Rechnung und jede Garantie und erinnert an die nächste Wartung. Für: Hausbesitzer und Eigentümer. Bei Google Play. Pro 4,99 € im Monat oder 39,99 € im Jahr.
-- [Mietzeuge](https://mietzeuge.dexware.app/): Wohnungsübergabe: Übergabe-Protokoll für Mieter — Fotos mit Fingerabdruck, Unterschriften und Prüfcode, damit du bei der Kaution Beweise hast. Für: Mieterinnen und Mieter bei Ein- und Auszug. Bei Google Play.
+- [Mietzeuge](https://mietzeuge.dexware.app/): Wohnungsübergabe: Übergabe-Protokoll für Mieter — Fotos mit Fingerabdruck, Unterschriften und Prüfcode, damit du bei der Kaution etwas in der Hand hast. Für: Mieterinnen und Mieter bei Ein- und Auszug. Bei Google Play.
 
 ### Handwerk & Büro
 
 Angebote, Aufträge im Team, Projekte, Fahrtenbuch und Dokumente.
 
-- [TourDex](https://tourdex.dexware.app/): Automatisches Fahrtenbuch mit KI-Kategorisierung und PDF fürs Finanzamt. Bei Google Play. Pro 4,99 € im Monat oder 49,99 € im Jahr.
+- [TourDex](https://tourdex.dexware.app/): Automatisches Fahrtenbuch mit KI-Kategorisierung und PDF für deine Steuerunterlagen. Bei Google Play. Pro 4,99 € im Monat oder 49,99 € im Jahr.
 - [DokuDex](https://dokudex.dexware.app/): Dokumente & KI: Dokumente scannen und per KI verstehen — mit Fristen-Erinnerung. Bei Google Play. Pro 3,99 € im Monat oder 29,99 € im Jahr.
 - [CraftDex](https://craftdex.dexware.app/): Projekt-Doku: Projekt-Tagebuch für Handwerk und Hobby — Schritte, Fotos, Stunden, Kosten. Bei Google Play. Pro 4,99 € im Monat oder 49,99 € im Jahr.
 - [AngebotDex](https://installateurdex.dexware.app/): KI-Angebote: Angebot einsprechen – mit deinen Preisen und deinem Logo. Dazu Wartungsprotokoll per Diktat und QR-Anlagenpass. Bei Google Play. Pro 29,99 € im Monat oder 299 € im Jahr.
