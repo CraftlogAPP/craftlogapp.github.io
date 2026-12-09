@@ -12,105 +12,120 @@
   "android": {
    "code": 33,
    "name": "1.3.20",
-   "ab": "2026-12-11"
+   "ab": "2026-12-11",
+   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“."
   }
  },
  "com.feuerdex.app": {
   "android": {
    "code": 31,
    "name": "1.3.19",
-   "ab": "2026-12-11"
+   "ab": "2026-12-11",
+   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“."
   }
  },
  "com.geruestdex.app": {
   "android": {
    "code": 31,
    "name": "1.3.19",
-   "ab": "2026-12-11"
+   "ab": "2026-12-11",
+   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“."
   }
  },
  "com.toredex.app": {
   "android": {
    "code": 34,
    "name": "1.3.19",
-   "ab": "2026-12-11"
+   "ab": "2026-12-11",
+   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“."
   }
  },
  "com.gurtdex.app": {
   "android": {
    "code": 32,
    "name": "1.3.19",
-   "ab": "2026-12-11"
+   "ab": "2026-12-11",
+   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“."
   }
  },
  "com.regaldex.app": {
   "android": {
    "code": 32,
    "name": "1.3.19",
-   "ab": "2026-12-11"
+   "ab": "2026-12-11",
+   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“."
   }
  },
  "com.spieldex.app": {
   "android": {
    "code": 32,
    "name": "1.3.20",
-   "ab": "2026-12-11"
+   "ab": "2026-12-11",
+   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“."
   }
  },
  "de.pruefdex.app": {
   "android": {
    "code": 51,
    "name": "1.3.18",
-   "ab": "2026-12-11"
+   "ab": "2026-12-11",
+   "text": "Neues Goldsiegel-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“."
   }
  },
  "com.kfzdex.app": {
   "android": {
    "code": 40,
    "name": "1.1.19",
-   "ab": "2026-12-11"
+   "ab": "2026-12-11",
+   "text": "Neues App-Symbol, ruhigere Hinweise und Spar-Pakete mit Preis unter „Mehr von Dexware“."
   }
  },
  "com.safedex.app": {
   "android": {
    "code": 48,
    "name": "1.0.22",
-   "ab": "2026-12-11"
+   "ab": "2026-12-11",
+   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“."
   }
  },
  "com.craftlog.app": {
   "android": {
    "code": 49,
    "name": "1.1.20",
-   "ab": "2026-12-11"
+   "ab": "2026-12-11",
+   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“."
   }
  },
  "com.archio.app": {
   "android": {
    "code": 51,
    "name": "1.0.19",
-   "ab": "2026-12-11"
+   "ab": "2026-12-11",
+   "text": "Neues App-Symbol, Einführung mit Logo und Spar-Pakete mit Preis unter „Mehr von Dexware“."
   }
  },
  "com.routelog.app": {
   "android": {
    "code": 65,
    "name": "1.1.19",
-   "ab": "2026-12-11"
+   "ab": "2026-12-11",
+   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“."
   }
  },
  "com.hebedex.app": {
   "android": {
    "code": 27,
    "name": "1.0.19",
-   "ab": "2026-12-11"
+   "ab": "2026-12-11",
+   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“."
   }
  },
  "com.installateurdex.app": {
   "android": {
    "code": 27,
    "name": "1.0.26",
-   "ab": "2026-12-11"
+   "ab": "2026-12-11",
+   "text": "Neues App-Symbol, neue Start-Animation und Spar-Pakete mit Preis unter „Mehr von Dexware“."
   }
  },
  "com.mietzeuge.app": {
@@ -126,7 +141,8 @@
   "android": {
    "code": 18,
    "name": "1.0.17",
-   "ab": "2026-12-11"
+   "ab": "2026-12-11",
+   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“."
   }
  },
  "com.objektdex.app": {
@@ -149,14 +165,16 @@
   "android": {
    "code": 17,
    "name": "1.0.16",
-   "ab": "2026-12-11"
+   "ab": "2026-12-11",
+   "text": "Neues App-Symbol – auf dem Startbildschirm, beim Start und in der App."
   }
  },
  "com.baumdex.app": {
   "android": {
    "code": 38,
    "name": "1.2.1",
-   "ab": "2026-12-11"
+   "ab": "2026-12-11",
+   "text": "Neues App-Symbol und Spar-Pakete mit Preis unter „Mehr von Dexware“."
   }
  }
 }
