@@ -10,7 +10,7 @@
    "color": "#DB2777",
    "url": "https://gurtdex.dexware.app",
    "play": false,
-   "de": "PSA gegen Absturz prüfen (DGUV 312-906, EN 365)",
+   "de": "PSA gegen Absturz prüfen & dokumentieren",
    "en": "Fall-protection PPE inspections"
   },
   {
@@ -21,7 +21,7 @@
    "color": "#7C3AED",
    "url": "https://toredex.dexware.app",
    "play": false,
-   "de": "Tor- & Türprüfung nach ASR A1.7",
+   "de": "Tor- & Türprüfung dokumentieren",
    "en": "Powered door & gate inspections"
   },
   {
@@ -32,7 +32,7 @@
    "color": "#14B8A6",
    "url": "https://geruestdex.dexware.app",
    "play": false,
-   "de": "Gerüstprüfung nach TRBS 2121-1",
+   "de": "Gerüstprüfung dokumentieren",
    "en": "Scaffolding inspections"
   },
   {
@@ -43,7 +43,7 @@
    "color": "#DC2626",
    "url": "https://feuerdex.dexware.app",
    "play": false,
-   "de": "Feuerlöscher-Prüfung nach ASR A2.2",
+   "de": "Feuerlöscher-Prüfung dokumentieren",
    "en": "Fire extinguisher inspections"
   },
   {
@@ -54,7 +54,7 @@
    "color": "#2563EB",
    "url": "https://leiterdex.dexware.app",
    "play": false,
-   "de": "Leitern prüfen (DGUV 208-016)",
+   "de": "Leiterprüfung dokumentieren",
    "en": "Ladder & step inspections"
   },
   {
@@ -65,7 +65,7 @@
    "color": "#F59E0B",
    "url": "https://regaldex.dexware.app",
    "play": false,
-   "de": "Regalinspektion nach DIN EN 15635",
+   "de": "Regalinspektion dokumentieren",
    "en": "Racking inspections"
   },
   {
@@ -76,7 +76,7 @@
    "color": "#2F6BF2",
    "url": "https://pruefdex.dexware.app",
    "play": false,
-   "de": "DGUV-V3-Prüfung mit QR & Protokoll",
+   "de": "DGUV-V3-Prüfung (DE) mit QR & Protokoll",
    "en": "Electrical testing with QR & report"
   },
   {
@@ -122,7 +122,7 @@
    "color": "#EA5A47",
    "url": "https://spieldex.dexware.app",
    "play": false,
-   "de": "Spielplatzkontrolle nach DIN EN 1176",
+   "de": "Spielplatzkontrolle dokumentieren",
    "en": "Playground inspections"
   },
   {
