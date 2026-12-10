@@ -19,6 +19,13 @@
      "ab": "2026-12-13",
      "wichtig": true,
      "text": "Neu: „Wecken bei“ für die Leitung und der Einsatz-Wecker – das Handy klingelt zur Einsatzzeit."
+    },
+    {
+     "code": 66,
+     "name": "1.0.3",
+     "ab": "2026-12-13",
+     "wichtig": true,
+     "text": "Neu: „Wecken bei“ für die Leitung (geweckt wird nur bei klarer Lage) und der Einsatz-Wecker – das Handy klingelt zur Einsatzzeit."
     }
    ]
   }
