@@ -12,6 +12,13 @@
      "name": "1.0.1",
      "ab": "2026-12-13",
      "text": "Neu: PDF-Nachweis mit Überblick oben, Regeln und Quellen je Land, aufgeräumter Look – bitte aktualisieren."
+    },
+    {
+     "code": 65,
+     "name": "1.0.2",
+     "ab": "2026-12-13",
+     "wichtig": true,
+     "text": "Neu: „Wecken bei“ für die Leitung und der Einsatz-Wecker – das Handy klingelt zur Einsatzzeit."
     }
    ]
   }
