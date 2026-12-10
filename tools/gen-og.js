@@ -46,9 +46,10 @@ function sparkle(cx, cy, r, fill) {
   return `<path d="${d}" fill="${fill}"/>`;
 }
 
-/** Dexware-Markenzeichen (Stil 12/2026) aus der Sammel-App: dexware-app/assets/brand/dexware-mark.svg (viewBox 0 0 100 100). */
+/** Dexware-Markenzeichen „Aufbruch“ (Stil 12/2026) aus der Sammel-App: dexware-app/assets/brand/dexware-mark.svg (viewBox 0 0 100 100). */
 function markSvg(px) {
-  const quelle = fs.readFileSync('C:/Users/2easy/Desktop/dexware-app/assets/brand/dexware-mark.svg', 'utf8');
+  // DEXWARE_MARK=<svg> ueberschreibt die Quelle (z. B. Worktree der Sammel-App vor dem Zusammenfuehren)
+  const quelle = fs.readFileSync(process.env.DEXWARE_MARK || 'C:/Users/2easy/Desktop/dexware-app/assets/brand/dexware-mark.svg', 'utf8');
   return quelle.replace(/<!--[^]*?-->\s*/, '').replace('<svg ', `<svg width="${px}" height="${px}" `);
 }
 
