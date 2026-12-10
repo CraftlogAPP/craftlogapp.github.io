@@ -360,7 +360,7 @@
     .hero .sub { color: #b9b5c6; max-width: 476px; }
     .happs { display: none; }
     @media (max-width: 900px) {
-      .happs { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; height: 34px; margin-top: 20px; overflow: hidden; }
+      .happs { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; height: 36px; padding: 1px; margin: 19px -1px 0; overflow: hidden; }
       .happs img { flex: none; width: 34px; height: 34px; border-radius: 9px; box-shadow: 0 0 0 1px rgba(255,255,255,.12); }
     }
     .bstage { position: absolute; inset: 0; z-index: -2; overflow: hidden; perspective: 2000px; perspective-origin: 66% 38%;
@@ -473,7 +473,7 @@
     .trail .tb { background: rgba(150,170,255,.075); border-radius: 99px; }
     .trail .tl { border-radius: 99px; opacity: .5; background: linear-gradient(180deg, #7aa2ff, #a78bfa); box-shadow: 0 0 12px 1px rgba(122,140,255,.38); }
     .trail .l2 { background: linear-gradient(90deg, #7aa2ff, #a78bfa, #7aa2ff); }
-    .trail .tt { left: var(--xa); top: var(--ty); width: 40px; height: 40px; margin: -20px 0 0 -20px; border-radius: 11px; opacity: .3; }
+    .trail .tt { left: var(--xa); top: var(--ty); width: 40px; height: 40px; margin: -20px 0 0 -20px; border-radius: 11px; opacity: .82; }
     .trail .tc { left: var(--xb); } .trail .td { left: var(--xb); top: 62%; }
     .trail .tt img { display: block; width: 100%; height: 100%; border-radius: inherit;
       box-shadow: 0 0 0 1px rgba(255,255,255,.14), 0 0 22px 2px color-mix(in oklab, var(--c) 55%, transparent), 0 10px 24px -8px rgba(0,0,0,.8); }
@@ -507,6 +507,7 @@
     @keyframes tr-hy1 { 0% { transform: translateY(0); opacity: 1; } 99% { opacity: 1; } 100% { transform: translateY(calc(100% - var(--ty))); opacity: 0; } }
     @keyframes tr-tile { 0% { opacity: .14; scale: .9; } 40% { opacity: 1; scale: 1.14; } 100% { opacity: .82; scale: 1; } }
     @keyframes tr-td { 0%, 57% { opacity: .14; scale: .9; } 60% { opacity: 1; scale: 1.14; } 64.5%, 100% { opacity: .82; scale: 1; } }
+    html.am-ende .trail .tt { animation: none; opacity: .82; scale: 1; transition: opacity .5s ease, scale .5s ease; }
     @media (max-width: 1600px) { .board { left: calc(50% + 23vw); } .bstage .board.bd { --bc: 100px; --gap: 46px; --lw: 5px; } }
     @media (max-width: 1320px) { .board { left: calc(50% + 300px); } .bstage .board.bd { --bc: 88px; --gap: 40px; } .hero .wrap > div { max-width: 480px; } }
     @media (max-width: 1040px) { .board { left: calc(50% + 270px); } .bstage .board.bd { --bc: 78px; --gap: 36px; --lw: 4px; } .hero .wrap > div { max-width: 430px; } }
@@ -1677,6 +1678,12 @@
       el.forEach(function (x) { x.classList.add('ruht'); io.observe(x); });
     })();
     (function () {
+      (function () {
+        var de = document.documentElement, rf = 0;
+        var pruef = function () { rf = 0; de.classList.toggle('am-ende', window.scrollY + window.innerHeight >= de.scrollHeight - 4); };
+        var plan = function () { if (!rf) rf = requestAnimationFrame(pruef); };
+        window.addEventListener('scroll', plan, { passive: true }); window.addEventListener('resize', plan); window.addEventListener('load', plan); pruef();
+      })();
       var top = document.querySelector('.top');
       var onScroll = function () { top.classList.toggle('scrolled', window.scrollY > 8); };
       onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
