@@ -5,7 +5,15 @@
    "name": "1.0.0",
    "ab": "2026-12-11",
    "wichtig": true,
-   "text": "Neu: Die Wetter-Karte zeigt klar, ob Glätte heute kommt oder erst in der kommenden Nacht – bitte aktualisieren."
+   "text": "Neu: Die Wetter-Karte zeigt klar, ob Glätte heute kommt oder erst in der kommenden Nacht – bitte aktualisieren.",
+   "kommt": [
+    {
+     "code": 64,
+     "name": "1.0.1",
+     "ab": "2026-12-13",
+     "text": "Neu: PDF-Nachweis mit Überblick oben, Regeln und Quellen je Land, aufgeräumter Look – bitte aktualisieren."
+    }
+   ]
   }
  },
  "com.leiterdex.app": {
