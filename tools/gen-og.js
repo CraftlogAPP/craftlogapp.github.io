@@ -112,7 +112,7 @@ function ogHtml() {
       <div class="tile">${markSvg(180)}</div>
       <div class="copy">
         <div class="word">Dex<span>ware</span></div>
-        <div class="tag">Software f&uuml;rs Handwerk &middot; Compliance aus einer Hand</div>
+        <div class="tag">Eine App f&uuml;r jede Aufgabe &middot; Alles unter einem Dach</div>
         <div><span class="pill">dexware.app</span></div>
       </div>
     </div>
