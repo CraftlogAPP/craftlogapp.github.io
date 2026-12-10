@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-01",
+ "updated": "2026-12-10",
  "apps": [
   {
    "id": "gurtdex",
@@ -115,6 +115,17 @@
    "en": "Winter service records"
   },
   {
+   "id": "objektdex",
+   "name": "ObjektDex",
+   "pkg": "com.objektdex.app",
+   "icon": "https://dexware.app/assets/objektdex-icon.png",
+   "color": "#34D8A6",
+   "url": "https://objektdex.dexware.app",
+   "play": false,
+   "de": "Hausbetreuung, Grünpflege & Reinigung belegen",
+   "en": "Proof of work for caretaking, grounds & cleaning"
+  },
+  {
    "id": "spieldex",
    "name": "SpielDex",
    "pkg": "com.spieldex.app",
@@ -223,6 +234,190 @@
    "play": true,
    "de": "Aufträge verteilen, Status live sehen",
    "en": "Assign jobs, see status live"
+  }
+ ],
+ "pakete": [
+  {
+   "id": "pruefpaket",
+   "name": "Prüf-Paket",
+   "nameEn": "Inspection package",
+   "de": "Alle 9 Prüf-Apps mit einem Abo",
+   "en": "All 9 inspection apps, one subscription",
+   "jahr": "199,99 €",
+   "jahrEn": "€199.99",
+   "monat": "24,99 €",
+   "monatEn": "€24.99",
+   "einzeln": "799,91 €",
+   "einzelnEn": "€799.91",
+   "einzelnDe": "alle 9 einzeln",
+   "einzelnEnText": "all 9 individually",
+   "spart": "599,92 €",
+   "spartEn": "€599.92",
+   "bisZu": true,
+   "hinweis": "Lohnt sich schon ab 3 Prüf-Apps.",
+   "hinweisEn": "Pays off from 3 inspection apps.",
+   "status": "live",
+   "kauf": "play",
+   "kaufDe": "Prüf-App laden, anmelden und unter „Pro“ das Prüf-Paket wählen – es gilt dann in allen Prüf-Apps.",
+   "kaufEn": "Get an inspection app, sign in and choose the inspection package under “Pro” – it then applies in all inspection apps.",
+   "apps": [
+    {
+     "id": "pruefdex",
+     "name": "PrüfDex",
+     "pkg": "de.pruefdex.app",
+     "icon": "https://dexware.app/assets/pruefdex-icon.png",
+     "color": "#2F6BF2",
+     "soon": false
+    },
+    {
+     "id": "gurtdex",
+     "name": "GurtDex",
+     "pkg": "com.gurtdex.app",
+     "icon": "https://dexware.app/assets/gurtdex-icon.png",
+     "color": "#DB2777",
+     "soon": false
+    },
+    {
+     "id": "toredex",
+     "name": "ToreDex",
+     "pkg": "com.toredex.app",
+     "icon": "https://dexware.app/assets/toredex-icon.png",
+     "color": "#7C3AED",
+     "soon": false
+    },
+    {
+     "id": "geruestdex",
+     "name": "GerüstDex",
+     "pkg": "com.geruestdex.app",
+     "icon": "https://dexware.app/assets/geruestdex-icon.png",
+     "color": "#14B8A6",
+     "soon": false
+    },
+    {
+     "id": "feuerdex",
+     "name": "FeuerDex",
+     "pkg": "com.feuerdex.app",
+     "icon": "https://dexware.app/assets/feuerdex-icon.png",
+     "color": "#DC2626",
+     "soon": false
+    },
+    {
+     "id": "leiterdex",
+     "name": "LeiterDex",
+     "pkg": "com.leiterdex.app",
+     "icon": "https://dexware.app/assets/leiterdex-icon.png",
+     "color": "#2563EB",
+     "soon": false
+    },
+    {
+     "id": "regaldex",
+     "name": "RegalDex",
+     "pkg": "com.regaldex.app",
+     "icon": "https://dexware.app/assets/regaldex-icon.png",
+     "color": "#F59E0B",
+     "soon": false
+    },
+    {
+     "id": "schutzdex",
+     "name": "SchutzDex",
+     "pkg": "com.safedex.app",
+     "icon": "https://dexware.app/assets/schutzheld-icon.png",
+     "color": "#3B82F6",
+     "soon": false
+    },
+    {
+     "id": "hebedex",
+     "name": "HebeDex",
+     "pkg": "com.hebedex.app",
+     "icon": "https://dexware.app/assets/hebedex-icon.png",
+     "color": "#84CC16",
+     "soon": false
+    }
+   ]
+  },
+  {
+   "id": "aussenanlagen",
+   "name": "Außenanlagen-Paket",
+   "nameEn": "Outdoor package",
+   "de": "Spielplätze und Bäume mit einem Abo",
+   "en": "Playgrounds and trees, one subscription",
+   "jahr": "119,99 €",
+   "jahrEn": "€119.99",
+   "monat": "19,99 €",
+   "monatEn": "€19.99",
+   "einzeln": "169,98 €",
+   "einzelnEn": "€169.98",
+   "einzelnDe": "einzeln zusammen",
+   "einzelnEnText": "together individually",
+   "spart": "49,99 €",
+   "spartEn": "€49.99",
+   "bisZu": false,
+   "hinweis": "",
+   "hinweisEn": "",
+   "status": "live",
+   "kauf": "bald",
+   "kaufDe": "Abschluss über Google Play folgt.",
+   "kaufEn": "Google Play subscription coming soon.",
+   "apps": [
+    {
+     "id": "spieldex",
+     "name": "SpielDex",
+     "pkg": "com.spieldex.app",
+     "icon": "https://dexware.app/assets/spieldex-icon.png",
+     "color": "#EA5A47",
+     "soon": false
+    },
+    {
+     "id": "baumdex",
+     "name": "BaumDex",
+     "pkg": "com.baumdex.app",
+     "icon": "https://dexware.app/assets/baumdex-icon.png",
+     "color": "#4ADE80",
+     "soon": false
+    }
+   ]
+  },
+  {
+   "id": "ganzjahr",
+   "name": "Ganzjahres-Paket",
+   "nameEn": "Year-round package",
+   "de": "Winterdienst und Sommer-Betreuung mit einem Abo",
+   "en": "Winter service and summer caretaking, one subscription",
+   "jahr": "119,99 €",
+   "jahrEn": "€119.99",
+   "monat": "27,99 €",
+   "monatEn": "€27.99",
+   "einzeln": "149,98 €",
+   "einzelnEn": "€149.98",
+   "einzelnDe": "einzeln zusammen",
+   "einzelnEnText": "together individually",
+   "spart": "29,99 €",
+   "spartEn": "€29.99",
+   "bisZu": false,
+   "hinweis": "Startet bald · Preise ab dem Start.",
+   "hinweisEn": "Starting soon · prices from the start.",
+   "status": "bald",
+   "kauf": "bald",
+   "kaufDe": "In WinterDex oder ObjektDex unter „Pro“ das Ganzjahres-Paket wählen.",
+   "kaufEn": "Choose the year-round package under “Pro” in WinterDex or ObjektDex.",
+   "apps": [
+    {
+     "id": "winterdex",
+     "name": "WinterDex",
+     "pkg": "com.winterdex.app",
+     "icon": "https://dexware.app/assets/winterdex-icon.png",
+     "color": "#0EA5E9",
+     "soon": false
+    },
+    {
+     "id": "objektdex",
+     "name": "ObjektDex",
+     "pkg": "com.objektdex.app",
+     "icon": "https://dexware.app/assets/objektdex-icon.png",
+     "color": "#34D8A6",
+     "soon": false
+    }
+   ]
   }
  ]
 }

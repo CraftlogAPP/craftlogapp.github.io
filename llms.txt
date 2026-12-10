@@ -1,6 +1,6 @@
 # Dexware
 
-> Dexware ist das App-Zentrum für alles, was belegt sein muss — vom Winterdienst über Spielplätze, Bäume und Fuhrpark bis zu den Prüfpflichten im Betrieb. 20 Apps bei Google Play, 1 weitere bald, für Deutschland, Österreich und die Schweiz, Web-Dashboard inklusive. Die 9 Prüf-Apps gibt es einzeln oder zusammen im Prüf-Paket für 24,99 € im Monat oder 199,99 € im Jahr; WinterDex und alle übrigen Apps haben einen eigenen Tarif.
+> Dexware ist das App-Zentrum für alles, was belegt sein muss — vom Winterdienst über Spielplätze, Bäume und Fuhrpark bis zu den Prüfpflichten im Betrieb. 21 Apps bei Google Play, für Deutschland, Österreich und die Schweiz, Web-Dashboard inklusive. Die 9 Prüf-Apps gibt es einzeln oder zusammen im Prüf-Paket für 24,99 € im Monat oder 199,99 € im Jahr; WinterDex und alle übrigen Apps haben einen eigenen Tarif.
 
 Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Angaben auf https://dexware.app/ und auf den Seiten der einzelnen Apps. Anbieter: Dexware, Kontakt: support@dexware.app.
 
@@ -42,7 +42,7 @@ Für Betriebe, Hausverwaltungen und Gemeinden, die mehrere Apps oder viele Nutze
 
 Räumen, streuen, Objekte betreuen — jeder Einsatz belegt.
 
-- [ObjektDex](https://objektdex.dexware.app/): Hausbetreuung, Grünpflege und Reinigung belegen — Einsatz mit Zeit, Ort und Fotos, PDF mit Soll/Ist für die Hausverwaltung. Für: Hausbetreuung, Hausmeisterdienste, Reinigung und Grünpflege — das ganze Jahr. Bald bei Google Play.
+- [ObjektDex](https://objektdex.dexware.app/): Hausbetreuung, Grünpflege und Reinigung belegen — Einsatz mit Zeit, Ort und Fotos, PDF mit Soll/Ist für die Hausverwaltung. Für: Hausbetreuung, Hausmeisterdienste, Reinigung und Grünpflege — das ganze Jahr. Bei Google Play. Pro 14,99 € im Monat oder 79,99 € im Jahr.
 
 ### Gemeinde & Bauhof
 
