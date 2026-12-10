@@ -1,6 +1,6 @@
 /* Dexware - Generator fuer das OG-/Social-Bild (1200x630).
- * Farbwelt „Aufbruch“ wie dexware.app (seit 10.12.2026): Nachtviolett-Grund, Sonnenverlauf
- * Gold -> Orange -> Rosa, Umlaufbahn mit App-Kugeln, Planet und Sterne; Schrift Inter (assets/).
+ * Blaue Farbwelt wie dexware.app und das Zeichen „Eis & Indigo“ (seit 10.12.2026): Navy-Grund,
+ * Wortmarke Eisblau -> Indigo, Umlaufbahn mit App-Kugeln, blauer Planet und Sterne; Schrift Inter (assets/).
  * Rendert via Edge headless (gleiche Technik wie PruefDex/dexware/gen-brand.js).
  *
  *   node tools/gen-og.js [ziel.png]
@@ -46,16 +46,16 @@ function sparkle(cx, cy, r, fill) {
   return `<path d="${d}" fill="${fill}"/>`;
 }
 
-/** Dexware-Markenzeichen „Aufbruch“ (Stil 12/2026) aus der Sammel-App: dexware-app/assets/brand/dexware-mark.svg (viewBox 0 0 100 100). */
+/** Dexware-Markenzeichen „Aufbruch“ in Blau (Stil 12/2026) aus der Sammel-App: dexware-app/assets/brand/dexware-mark.svg (viewBox 0 0 100 100). */
 function markSvg(px) {
   // DEXWARE_MARK=<svg> ueberschreibt die Quelle (z. B. Worktree der Sammel-App vor dem Zusammenfuehren)
   const quelle = fs.readFileSync(process.env.DEXWARE_MARK || 'C:/Users/2easy/Desktop/dexware-app/assets/brand/dexware-mark.svg', 'utf8');
   return quelle.replace(/<!--[^]*?-->\s*/, '').replace('<svg ', `<svg width="${px}" height="${px}" `);
 }
 
-/** Deko wie dexware.app: gekippte Umlaufbahn mit den vier App-Kugeln des Zeichens, Planet im Sonnenverlauf, Sterne. */
+/** Deko wie dexware.app: gekippte Umlaufbahn mit den App-Kugeln des Zeichens, blauer Planet, Sterne. */
 function deko() {
-  const kugel = { blau: ['#7DD3FC', '#2563EB'], violett: ['#C4B5FD', '#7C3AED'], gruen: ['#6EE7B7', '#059669'], gelb: ['#FFE08A', '#F59E0B'] };
+  const kugel = { blau: ['#93C5FD', '#2563EB'], violett: ['#DDD6FE', '#8B5CF6'], eis: ['#A5F3FC', '#06B6D4'], gelb: ['#FFE08A', '#F59E0B'] };
   const bahn = (cx, cy, rx, ry, rot, w, op, kugeln) => {
     const a = (rot * Math.PI) / 180;
     const auf = (t) => { const x = rx * Math.cos(t), y = ry * Math.sin(t); return [cx + x * Math.cos(a) - y * Math.sin(a), cy + x * Math.sin(a) + y * Math.cos(a)]; };
@@ -64,17 +64,17 @@ function deko() {
   };
   const sterne = [[60, 70, 9, 0.6], [470, 60, 6, 0.5], [880, 560, 7, 0.5], [1150, 330, 6, 0.45], [70, 560, 7, 0.55], [700, 120, 5, 0.4]];
   return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" style="position:absolute;inset:0"><defs>
-    <linearGradient id="bahn" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="${W}" y2="0"><stop offset="0" stop-color="#FFE6CC" stop-opacity=".1"/><stop offset=".6" stop-color="#FFE9D4" stop-opacity=".6"/><stop offset="1" stop-color="#FFE9D4" stop-opacity=".2"/></linearGradient>
-    <radialGradient id="pl" cx="34%" cy="30%" r="74%"><stop offset="0" stop-color="#FFF1C2"/><stop offset=".16" stop-color="#FFD27A"/><stop offset=".48" stop-color="#FF9A55"/><stop offset=".8" stop-color="#F2668A"/><stop offset="1" stop-color="#8A2457"/></radialGradient>
-    <radialGradient id="pls" cx="70%" cy="74%" r="70%"><stop offset="0" stop-color="#3A0A28" stop-opacity=".55"/><stop offset=".6" stop-color="#3A0A28" stop-opacity="0"/></radialGradient>
-    <radialGradient id="hof"><stop offset="0" stop-color="#FF8C78" stop-opacity=".3"/><stop offset="1" stop-color="#FF8C78" stop-opacity="0"/></radialGradient>
+    <linearGradient id="bahn" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="${W}" y2="0"><stop offset="0" stop-color="#DCE8FF" stop-opacity=".1"/><stop offset=".6" stop-color="#EAF1FF" stop-opacity=".6"/><stop offset="1" stop-color="#EAF1FF" stop-opacity=".2"/></linearGradient>
+    <radialGradient id="pl" cx="34%" cy="30%" r="74%"><stop offset="0" stop-color="#F2F6FF"/><stop offset=".16" stop-color="#A9C4FF"/><stop offset=".48" stop-color="#5B86FF"/><stop offset=".8" stop-color="#5B45E0"/><stop offset="1" stop-color="#221A5C"/></radialGradient>
+    <radialGradient id="pls" cx="70%" cy="74%" r="70%"><stop offset="0" stop-color="#0A0A3A" stop-opacity=".55"/><stop offset=".6" stop-color="#0A0A3A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="hof"><stop offset="0" stop-color="#7FA6FF" stop-opacity=".3"/><stop offset="1" stop-color="#7FA6FF" stop-opacity="0"/></radialGradient>
     ${Object.entries(kugel).map(([k, [h, d]]) => `<radialGradient id="k-${k}" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="${h}"/><stop offset="1" stop-color="${d}"/></radialGradient>`).join('')}
   </defs>
-    ${bahn(600, 350, 570, 205, -7, 2, 0.75, [[200, 'blau', 9], [150, 'gruen', 7], [340, 'violett', 7]])}
+    ${bahn(600, 350, 570, 205, -7, 2, 0.75, [[200, 'blau', 9], [150, 'eis', 7], [340, 'violett', 7]])}
     <circle cx="1040" cy="132" r="110" fill="url(#hof)"/>
     ${bahn(1040, 132, 96, 28, -16, 1.6, 0.9, [[205, 'gelb', 5]])}
     <circle cx="1040" cy="132" r="44" fill="url(#pl)"/><circle cx="1040" cy="132" r="44" fill="url(#pls)"/>
-    ${sterne.map(([x, y, r, o]) => sparkle(x, y, r, `rgba(255,244,224,${o})`)).join('')}
+    ${sterne.map(([x, y, r, o]) => sparkle(x, y, r, `rgba(232,238,255,${o})`)).join('')}
   </svg>`;
 }
 
@@ -84,27 +84,27 @@ function ogHtml() {
   <style>
     @font-face{font-family:Inter;src:url('${schrift}') format('woff2');font-weight:100 900}
     *{margin:0;padding:0;box-sizing:border-box}
-    html,body{width:${W}px;height:${H}px;overflow:hidden;background:#0D0818}
+    html,body{width:${W}px;height:${H}px;overflow:hidden;background:#070A1C}
     .stage{position:relative;width:${W}px;height:${H}px;overflow:hidden;
       font-family:Inter,'Segoe UI',system-ui,Arial,sans-serif;
       background:
-        radial-gradient(660px 470px at 78% 18%, rgba(139,123,255,.30), transparent 68%),
-        radial-gradient(600px 440px at 96% 100%, rgba(242,102,138,.24), transparent 66%),
-        radial-gradient(480px 380px at 4% 0%, rgba(255,154,85,.12), transparent 66%),
-        linear-gradient(165deg,#1E1438 0%,#130B27 46%,#0D0818 100%);}
+        radial-gradient(660px 470px at 78% 18%, rgba(79,124,255,.30), transparent 68%),
+        radial-gradient(600px 440px at 96% 100%, rgba(124,92,246,.24), transparent 66%),
+        radial-gradient(480px 380px at 4% 0%, rgba(56,189,248,.10), transparent 66%),
+        linear-gradient(165deg,#141C44 0%,#0C1231 46%,#070A1C 100%);}
     .row{position:absolute;left:110px;top:222px;display:flex;align-items:flex-start;gap:43px}
     .tile{width:180px;height:180px;border-radius:40px;overflow:hidden;
-      box-shadow:0 22px 48px rgba(20,4,30,.6), 0 0 60px rgba(255,120,120,.16);}
+      box-shadow:0 22px 48px rgba(3,5,26,.6), 0 0 60px rgba(79,124,255,.2);}
     .copy{padding-top:4px}
     .word{font-size:86px;font-weight:800;letter-spacing:-3px;line-height:1;color:#fff}
-    .word span{background:linear-gradient(100deg,#FFD98A,#FFA463 48%,#FF7A9C);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:4px}
-    .tag{margin-top:24px;font-size:29px;font-weight:600;color:#D2C9DC;letter-spacing:-.2px}
+    .word span{background:linear-gradient(100deg,#CFE2FF,#8FB0FF 48%,#9D8CFF);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:4px}
+    .tag{margin-top:24px;font-size:29px;font-weight:600;color:#C3CCE6;letter-spacing:-.2px}
     .pill{margin-top:36px;display:inline-flex;align-items:center;height:48px;padding:0 26px;
-      border:1.5px solid rgba(255,190,150,.5);border-radius:26px;
-      background:rgba(255,154,85,.12);
+      border:1.5px solid rgba(160,185,255,.5);border-radius:26px;
+      background:rgba(79,124,255,.14);
       font-size:21px;font-weight:700;color:#fff;letter-spacing:.2px}
     .bar{position:absolute;left:0;right:0;bottom:0;height:12px;
-      background:linear-gradient(90deg,#FFD27A 0%,#FF9A55 50%,#F2668A 100%)}
+      background:linear-gradient(90deg,#7FA6FF 0%,#4F7CFF 50%,#7C5CF6 100%)}
   </style></head>
   <body><div class="stage">
     ${deko()}
