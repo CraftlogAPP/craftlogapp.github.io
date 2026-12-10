@@ -483,7 +483,7 @@
     .trail .hy::after { content: ''; position: absolute; right: -5px; bottom: -5px; width: 10px; height: 10px; border-radius: 50%; background: #fff;
       box-shadow: 0 0 8px 3px rgba(190,205,255,.85), 0 0 28px 9px rgba(120,140,255,.45); }
     @media (max-width: 1279px) { .trail .tt { display: none; } }
-    @media (max-width: 720px) { .trail { --lw: 1.5px; } .trail .tl { opacity: .38; } }
+    @media (max-width: 720px) { .trail { --lw: 1.5px; --ty: 26px; } .trail .tl { opacity: .38; } }
     .trail { --q: min(25vh, 50vw, 18% - 18vh); --a0: cover 50vh; --a1: cover calc(50vh + var(--ty)); --a2: cover calc(50vh + var(--ty) + var(--q)); --a3: cover calc(100% - 50vh); }
     @supports (animation-timeline: view()) {
       @media (prefers-reduced-motion: no-preference) {
@@ -1064,10 +1064,10 @@
     @media (max-width: 480px) { .gjp { padding: 20px 16px; margin-top: 32px; } .gjp-opt { padding: 12px; } .gjp-opt p { font-size: 21px; }
       .gjp-apps { grid-template-columns: 1fr; } .gjp-plus { display: none; } .gjp-cta .btn { width: 100%; justify-content: center; } }
     @media (max-width: 340px) { .gjp-opts { grid-template-columns: 1fr; } }
-    #ganzjahr + #suite { padding-top: 0; }
+    #ganzjahr:has(+ #suite) { padding-bottom: 0; }
     #ganzjahr::before { background: radial-gradient(40% 55% at 15% 40%, rgba(14,165,233,.13), transparent 70%), radial-gradient(40% 55% at 85% 60%, rgba(52,216,166,.11), transparent 70%); }
     #ganzjahr .gjp { margin-top: 0; }
-    #ganzjahr + #aussenanlagen, #aussenanlagen + #suite { padding-top: 0; }
+    #ganzjahr:has(+ #aussenanlagen), #aussenanlagen:has(+ #suite) { padding-bottom: 0; }
     #aussenanlagen::before { background: radial-gradient(40% 55% at 15% 40%, rgba(234,90,71,.11), transparent 70%), radial-gradient(40% 55% at 85% 60%, rgba(74,222,128,.10), transparent 70%); }
     #aussenanlagen .gjp { margin-top: 0; }
     .gjp.aap { --gw: #EA5A47; --go: #4ADE80; }
