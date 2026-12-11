@@ -355,9 +355,9 @@
    "hinweis": "",
    "hinweisEn": "",
    "status": "live",
-   "kauf": "bald",
-   "kaufDe": "Abschluss über Google Play folgt.",
-   "kaufEn": "Google Play subscription coming soon.",
+   "kauf": "play",
+   "kaufDe": "In SpielDex oder BaumDex unter „Pro“ das Paket wählen.",
+   "kaufEn": "Choose the package under “Pro” in SpielDex or BaumDex.",
    "apps": [
     {
      "id": "spieldex",
