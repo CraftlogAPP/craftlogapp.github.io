@@ -176,6 +176,7 @@
      "code": 41,
      "name": "1.1.20",
      "ab": "2026-12-14",
+     "wichtig": true,
      "text": "Im Funkloch bestandene Prüfungen bleiben auch nach einem Neustart erledigt."
     }
    ]
@@ -192,6 +193,7 @@
      "code": 49,
      "name": "1.0.23",
      "ab": "2026-12-14",
+     "wichtig": true,
      "text": "Gefährdungsbeurteilungen öffnen auch ohne Netz, die Unterschrift ist gut sichtbar."
     }
    ]
