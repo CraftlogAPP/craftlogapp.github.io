@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "apps": [
   {
    "id": "gurtdex",
@@ -394,10 +394,10 @@
    "spart": "29,99 €",
    "spartEn": "€29.99",
    "bisZu": false,
-   "hinweis": "Startet bald · Preise ab dem Start.",
-   "hinweisEn": "Starting soon · prices from the start.",
-   "status": "bald",
-   "kauf": "bald",
+   "hinweis": "",
+   "hinweisEn": "",
+   "status": "live",
+   "kauf": "play",
    "kaufDe": "In WinterDex oder ObjektDex unter „Pro“ das Ganzjahres-Paket wählen.",
    "kaufEn": "Choose the year-round package under “Pro” in WinterDex or ObjektDex.",
    "apps": [
