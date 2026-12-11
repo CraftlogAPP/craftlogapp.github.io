@@ -26,6 +26,12 @@
      "ab": "2026-12-13",
      "wichtig": true,
      "text": "Neu: „Wecken bei“ für die Leitung (geweckt wird nur bei klarer Lage) und der Einsatz-Wecker – das Handy klingelt zur Einsatzzeit."
+    },
+    {
+     "code": 67,
+     "name": "1.0.4",
+     "ab": "2026-12-14",
+     "text": "Neu: Ganzjahres-Paket mit ObjektDex – Pro in beiden Apps, günstiger als zwei Einzel-Abos."
     }
    ]
   }
@@ -178,6 +184,12 @@
      "name": "1.0.14",
      "ab": "2026-12-13",
      "text": "Neu: Checklisten zum Abhaken, Rechnung aus dem Nachweis (Pro), „Du bist bei …“ am Objekt und genauere Adresssuche."
+    },
+    {
+     "code": 16,
+     "name": "1.0.15",
+     "ab": "2026-12-14",
+     "text": "Neu: Ganzjahres-Paket mit WinterDex – Pro in beiden Apps, günstiger als zwei Einzel-Abos."
     }
    ]
   }
