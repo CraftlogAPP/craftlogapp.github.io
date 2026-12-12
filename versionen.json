@@ -33,6 +33,13 @@
      "ab": "2026-12-14",
      "wichtig": true,
      "text": "Neu: Ganzjahres-Paket mit ObjektDex – Pro in beiden Apps, günstiger als zwei Einzel-Abos."
+    },
+    {
+     "code": 68,
+     "name": "1.0.5",
+     "ab": "2026-12-15",
+     "wichtig": true,
+     "text": "Neu: Team beitreten unter „Team verwalten“, Verwalter legen Objekte an, Karte bleibt bei deinen Objekten."
     }
    ]
   }
@@ -335,6 +342,13 @@
      "name": "1.0.16",
      "ab": "2026-12-14",
      "text": "Neu: Wetter-Guide im Winter mit Glätte, Schnee und amtlichen Warnungen für deine Objekte."
+    },
+    {
+     "code": 18,
+     "name": "1.0.17",
+     "ab": "2026-12-15",
+     "wichtig": true,
+     "text": "Neu: Team beitreten unter „Team“, Verwalter legen Objekte an, Karte bleibt bei deinen Objekten."
     }
    ]
   }
