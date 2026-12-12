@@ -40,6 +40,13 @@
      "ab": "2026-12-15",
      "wichtig": true,
      "text": "Neu: Team beitreten unter „Team verwalten“, Verwalter legen Objekte an, Karte bleibt bei deinen Objekten."
+    },
+    {
+     "code": 69,
+     "name": "1.0.6",
+     "ab": "2026-12-15",
+     "wichtig": true,
+     "text": "Neu: Straßen-Touren – die App hakt jede Straße ab, mit Straßenliste im Nachweis. Und du siehst, wer gerade fährt."
     }
    ]
   }
