@@ -1,45 +1,11 @@
 {
  "com.winterdex.app": {
   "android": {
-   "code": 67,
-   "name": "1.0.4",
+   "code": 72,
+   "name": "1.0.9",
    "ab": "2026-12-14",
    "wichtig": true,
-   "text": "Neu: Ganzjahres-Paket mit ObjektDex – Pro in beiden Apps, günstiger als zwei Einzel-Abos.",
-   "kommt": [
-    {
-     "code": 68,
-     "name": "1.0.5",
-     "ab": "2026-12-15",
-     "wichtig": true,
-     "text": "Neu: Team beitreten unter „Team verwalten“, Verwalter legen Objekte an, Karte bleibt bei deinen Objekten."
-    },
-    {
-     "code": 69,
-     "name": "1.0.6",
-     "ab": "2026-12-15",
-     "wichtig": true,
-     "text": "Neu: Straßen-Touren – die App hakt jede Straße ab, mit Straßenliste im Nachweis. Und du siehst, wer gerade fährt."
-    },
-    {
-     "code": 70,
-     "name": "1.0.7",
-     "ab": "2026-12-17",
-     "text": "Neu: „Streust du gerade?“ beim Fahren einer Straßen-Tour und die Objekt-Tour direkt unter „Fahrten“."
-    },
-    {
-     "code": 71,
-     "name": "1.0.8",
-     "ab": "2026-12-17",
-     "text": "Genauere Nachweise: Uhrzeiten an Straßenecken überschneiden sich nicht mehr. Monatsrückblick zählt alle Fahrten."
-    },
-    {
-     "code": 72,
-     "name": "1.0.9",
-     "ab": "2026-12-17",
-     "text": "Die Karte öffnet immer bei deinen Objekten. Dazu genauere Uhrzeiten an Straßenecken im Nachweis."
-    }
-   ]
+   "text": "Neu: Straßen-Touren mit Straßenliste im Nachweis, Team beitreten – und die Karte öffnet immer bei deinen Objekten."
   }
  },
  "com.leiterdex.app": {
