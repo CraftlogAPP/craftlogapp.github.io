@@ -1,39 +1,12 @@
 {
  "com.winterdex.app": {
   "android": {
-   "code": 63,
-   "name": "1.0.0",
-   "ab": "2026-12-11",
+   "code": 67,
+   "name": "1.0.4",
+   "ab": "2026-12-14",
    "wichtig": true,
-   "text": "Neu: Die Wetter-Karte zeigt klar, ob Glätte heute kommt oder erst in der kommenden Nacht – bitte aktualisieren.",
+   "text": "Neu: Ganzjahres-Paket mit ObjektDex – Pro in beiden Apps, günstiger als zwei Einzel-Abos.",
    "kommt": [
-    {
-     "code": 64,
-     "name": "1.0.1",
-     "ab": "2026-12-13",
-     "text": "Neu: PDF-Nachweis mit Überblick oben, Regeln und Quellen je Land, aufgeräumter Look – bitte aktualisieren."
-    },
-    {
-     "code": 65,
-     "name": "1.0.2",
-     "ab": "2026-12-13",
-     "wichtig": true,
-     "text": "Neu: „Wecken bei“ für die Leitung und der Einsatz-Wecker – das Handy klingelt zur Einsatzzeit."
-    },
-    {
-     "code": 66,
-     "name": "1.0.3",
-     "ab": "2026-12-13",
-     "wichtig": true,
-     "text": "Neu: „Wecken bei“ für die Leitung (geweckt wird nur bei klarer Lage) und der Einsatz-Wecker – das Handy klingelt zur Einsatzzeit."
-    },
-    {
-     "code": 67,
-     "name": "1.0.4",
-     "ab": "2026-12-14",
-     "wichtig": true,
-     "text": "Neu: Ganzjahres-Paket mit ObjektDex – Pro in beiden Apps, günstiger als zwei Einzel-Abos."
-    },
     {
      "code": 68,
      "name": "1.0.5",
@@ -47,309 +20,161 @@
      "ab": "2026-12-15",
      "wichtig": true,
      "text": "Neu: Straßen-Touren – die App hakt jede Straße ab, mit Straßenliste im Nachweis. Und du siehst, wer gerade fährt."
+    },
+    {
+     "code": 70,
+     "name": "1.0.7",
+     "ab": "2026-12-17",
+     "text": "Neu: „Streust du gerade?“ beim Fahren einer Straßen-Tour und die Objekt-Tour direkt unter „Fahrten“."
     }
    ]
   }
  },
  "com.leiterdex.app": {
   "android": {
-   "code": 33,
-   "name": "1.3.20",
-   "ab": "2026-12-11",
-   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“.",
-   "kommt": [
-    {
-     "code": 34,
-     "name": "1.3.21",
-     "ab": "2026-12-14",
-     "text": "Übersichtlicher: fällige Prüfungen direkt antippen, Prüfbericht mit Tabelle „Auf einen Blick“."
-    }
-   ]
+   "code": 34,
+   "name": "1.3.21",
+   "ab": "2026-12-14",
+   "text": "Übersichtlicher: fällige Prüfungen direkt antippen, Prüfbericht mit Tabelle „Auf einen Blick“."
   }
  },
  "com.feuerdex.app": {
   "android": {
-   "code": 31,
-   "name": "1.3.19",
-   "ab": "2026-12-11",
-   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“.",
-   "kommt": [
-    {
-     "code": 32,
-     "name": "1.3.20",
-     "ab": "2026-12-14",
-     "text": "Übersichtlicher: fällige Prüfungen direkt antippen, Prüfbericht mit Tabelle „Auf einen Blick“."
-    }
-   ]
+   "code": 32,
+   "name": "1.3.20",
+   "ab": "2026-12-14",
+   "text": "Übersichtlicher: fällige Prüfungen direkt antippen, Prüfbericht mit Tabelle „Auf einen Blick“."
   }
  },
  "com.geruestdex.app": {
   "android": {
-   "code": 31,
-   "name": "1.3.19",
-   "ab": "2026-12-11",
-   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“.",
-   "kommt": [
-    {
-     "code": 32,
-     "name": "1.3.20",
-     "ab": "2026-12-14",
-     "text": "Übersichtlicher: fällige Prüfungen direkt antippen, Prüfbericht mit Tabelle „Auf einen Blick“."
-    }
-   ]
+   "code": 32,
+   "name": "1.3.20",
+   "ab": "2026-12-14",
+   "text": "Übersichtlicher: fällige Prüfungen direkt antippen, Prüfbericht mit Tabelle „Auf einen Blick“."
   }
  },
  "com.toredex.app": {
   "android": {
-   "code": 34,
-   "name": "1.3.19",
-   "ab": "2026-12-11",
-   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“.",
-   "kommt": [
-    {
-     "code": 35,
-     "name": "1.3.20",
-     "ab": "2026-12-14",
-     "text": "Übersichtlicher: fällige Prüfungen direkt antippen, Prüfbericht mit Tabelle „Auf einen Blick“."
-    }
-   ]
+   "code": 35,
+   "name": "1.3.20",
+   "ab": "2026-12-14",
+   "text": "Übersichtlicher: fällige Prüfungen direkt antippen, Prüfbericht mit Tabelle „Auf einen Blick“."
   }
  },
  "com.gurtdex.app": {
   "android": {
-   "code": 32,
-   "name": "1.3.19",
-   "ab": "2026-12-11",
-   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“.",
-   "kommt": [
-    {
-     "code": 33,
-     "name": "1.3.20",
-     "ab": "2026-12-14",
-     "text": "Übersichtlicher: fällige Prüfungen direkt antippen, Prüfbericht mit Tabelle „Auf einen Blick“."
-    }
-   ]
+   "code": 33,
+   "name": "1.3.20",
+   "ab": "2026-12-14",
+   "text": "Übersichtlicher: fällige Prüfungen direkt antippen, Prüfbericht mit Tabelle „Auf einen Blick“."
   }
  },
  "com.regaldex.app": {
   "android": {
-   "code": 32,
-   "name": "1.3.19",
-   "ab": "2026-12-11",
-   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“.",
-   "kommt": [
-    {
-     "code": 33,
-     "name": "1.3.20",
-     "ab": "2026-12-14",
-     "text": "Übersichtlicher: fällige Prüfungen direkt antippen, Prüfbericht mit Tabelle „Auf einen Blick“."
-    }
-   ]
+   "code": 33,
+   "name": "1.3.20",
+   "ab": "2026-12-14",
+   "text": "Übersichtlicher: fällige Prüfungen direkt antippen, Prüfbericht mit Tabelle „Auf einen Blick“."
   }
  },
  "com.spieldex.app": {
   "android": {
-   "code": 32,
-   "name": "1.3.20",
-   "ab": "2026-12-11",
-   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“.",
-   "kommt": [
-    {
-     "code": 33,
-     "name": "1.3.21",
-     "ab": "2026-12-14",
-     "text": "Übersichtlicher: fällige Prüfungen direkt antippen, Prüfbericht mit Tabelle „Auf einen Blick“."
-    }
-   ]
+   "code": 33,
+   "name": "1.3.21",
+   "ab": "2026-12-14",
+   "text": "Übersichtlicher: fällige Prüfungen direkt antippen, Prüfbericht mit Tabelle „Auf einen Blick“."
   }
  },
  "de.pruefdex.app": {
   "android": {
-   "code": 51,
-   "name": "1.3.18",
-   "ab": "2026-12-11",
-   "text": "Neues Goldsiegel-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“.",
-   "kommt": [
-    {
-     "code": 52,
-     "name": "1.3.19",
-     "ab": "2026-12-14",
-     "text": "Klartext statt Kürzel, Gesamtergebnis oben im Prüfprotokoll und ein ruhiger Start."
-    }
-   ]
+   "code": 52,
+   "name": "1.3.19",
+   "ab": "2026-12-14",
+   "text": "Klartext statt Kürzel, Gesamtergebnis oben im Prüfprotokoll und ein ruhiger Start."
   }
  },
  "com.kfzdex.app": {
   "android": {
-   "code": 40,
-   "name": "1.1.19",
-   "ab": "2026-12-11",
-   "text": "Neues App-Symbol, ruhigere Hinweise und Spar-Pakete mit Preis unter „Mehr von Dexware“.",
-   "kommt": [
-    {
-     "code": 41,
-     "name": "1.1.20",
-     "ab": "2026-12-14",
-     "wichtig": true,
-     "text": "Im Funkloch bestandene Prüfungen bleiben auch nach einem Neustart erledigt."
-    }
-   ]
+   "code": 41,
+   "name": "1.1.20",
+   "ab": "2026-12-14",
+   "wichtig": true,
+   "text": "Im Funkloch bestandene Prüfungen bleiben auch nach einem Neustart erledigt."
   }
  },
  "com.safedex.app": {
   "android": {
-   "code": 48,
-   "name": "1.0.22",
-   "ab": "2026-12-11",
-   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“.",
-   "kommt": [
-    {
-     "code": 49,
-     "name": "1.0.23",
-     "ab": "2026-12-14",
-     "wichtig": true,
-     "text": "Gefährdungsbeurteilungen öffnen auch ohne Netz, die Unterschrift ist gut sichtbar."
-    }
-   ]
+   "code": 49,
+   "name": "1.0.23",
+   "ab": "2026-12-14",
+   "wichtig": true,
+   "text": "Gefährdungsbeurteilungen öffnen auch ohne Netz, die Unterschrift ist gut sichtbar."
   }
  },
  "com.craftlog.app": {
   "android": {
-   "code": 49,
-   "name": "1.1.20",
-   "ab": "2026-12-11",
-   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“.",
-   "kommt": [
-    {
-     "code": 50,
-     "name": "1.1.21",
-     "ab": "2026-12-14",
-     "text": "Klarere Wörter, Datum per Knopf und aufgeräumte Einstellungen."
-    }
-   ]
+   "code": 50,
+   "name": "1.1.21",
+   "ab": "2026-12-14",
+   "text": "Klarere Wörter, Datum per Knopf und aufgeräumte Einstellungen."
   }
  },
  "com.archio.app": {
   "android": {
-   "code": 51,
-   "name": "1.0.19",
-   "ab": "2026-12-11",
-   "text": "Neues App-Symbol, Einführung mit Logo und Spar-Pakete mit Preis unter „Mehr von Dexware“.",
-   "kommt": [
-    {
-     "code": 52,
-     "name": "1.0.20",
-     "ab": "2026-12-14",
-     "text": "Klarere Wörter, einfarbige Symbole und eine aufgeräumte „Mehr“-Seite."
-    }
-   ]
+   "code": 52,
+   "name": "1.0.20",
+   "ab": "2026-12-14",
+   "text": "Klarere Wörter, einfarbige Symbole und eine aufgeräumte „Mehr“-Seite."
   }
  },
  "com.routelog.app": {
   "android": {
-   "code": 65,
-   "name": "1.1.19",
-   "ab": "2026-12-11",
-   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“.",
-   "kommt": [
-    {
-     "code": 66,
-     "name": "1.1.20",
-     "ab": "2026-12-14",
-     "text": "Tag per Knopf wählen, ruhigere Übersicht und eine aufgeräumte „Mehr“-Seite."
-    }
-   ]
+   "code": 66,
+   "name": "1.1.20",
+   "ab": "2026-12-14",
+   "text": "Tag per Knopf wählen, ruhigere Übersicht und eine aufgeräumte „Mehr“-Seite."
   }
  },
  "com.hebedex.app": {
   "android": {
-   "code": 27,
-   "name": "1.0.19",
-   "ab": "2026-12-11",
-   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“.",
-   "kommt": [
-    {
-     "code": 28,
-     "name": "1.0.20",
-     "ab": "2026-12-14",
-     "text": "Klarere Wörter, Prüfbuch „Auf einen Blick“ und eine Fertig-Karte nach jeder Prüfung."
-    }
-   ]
+   "code": 28,
+   "name": "1.0.20",
+   "ab": "2026-12-14",
+   "text": "Klarere Wörter, Prüfbuch „Auf einen Blick“ und eine Fertig-Karte nach jeder Prüfung."
   }
  },
  "com.installateurdex.app": {
   "android": {
-   "code": 27,
-   "name": "1.0.26",
-   "ab": "2026-12-11",
-   "text": "Neues App-Symbol, neue Start-Animation und Spar-Pakete mit Preis unter „Mehr von Dexware“.",
-   "kommt": [
-    {
-     "code": 28,
-     "name": "1.0.27",
-     "ab": "2026-12-14",
-     "text": "Rechnungen leichter finden, „Gültig bis“ per Knopf und Hinweis nach § 19 UStG."
-    }
-   ]
+   "code": 28,
+   "name": "1.0.27",
+   "ab": "2026-12-14",
+   "text": "Rechnungen leichter finden, „Gültig bis“ per Knopf und Hinweis nach § 19 UStG."
   }
  },
  "com.mietzeuge.app": {
   "android": {
-   "code": 20,
-   "name": "1.0.17",
-   "ab": "2026-12-06",
-   "wichtig": true,
-   "text": "PDFs werden jetzt schnell und zuverlässig erstellt – bitte aktualisieren.",
-   "kommt": [
-    {
-     "code": 21,
-     "name": "1.0.18",
-     "ab": "2026-12-14",
-     "text": "Das fertige PDF steht ganz oben, klarere Wörter und ein ruhiger Start."
-    }
-   ]
+   "code": 21,
+   "name": "1.0.18",
+   "ab": "2026-12-14",
+   "text": "Das fertige PDF steht ganz oben, klarere Wörter und ein ruhiger Start."
   }
  },
  "com.hausdex.app": {
   "android": {
-   "code": 18,
-   "name": "1.0.17",
-   "ab": "2026-12-11",
-   "text": "Neues App-Symbol, Start ohne helles Aufblitzen und Spar-Pakete mit Preis unter „Mehr von Dexware“.",
-   "kommt": [
-    {
-     "code": 19,
-     "name": "1.0.18",
-     "ab": "2026-12-14",
-     "text": "Neues App-Symbol, Fristen direkt auf der Startseite abhaken und klarere Wörter."
-    }
-   ]
+   "code": 19,
+   "name": "1.0.18",
+   "ab": "2026-12-14",
+   "text": "Neues App-Symbol, Fristen direkt auf der Startseite abhaken und klarere Wörter."
   }
  },
  "com.objektdex.app": {
   "android": {
-   "code": 14,
-   "name": "1.0.13",
-   "ab": "2026-12-01",
+   "code": 17,
+   "name": "1.0.16",
+   "ab": "2026-12-14",
+   "text": "Neu: Wetter-Guide im Winter mit Glätte, Schnee und amtlichen Warnungen für deine Objekte.",
    "kommt": [
-    {
-     "code": 15,
-     "name": "1.0.14",
-     "ab": "2026-12-13",
-     "text": "Neu: Checklisten zum Abhaken, Rechnung aus dem Nachweis (Pro), „Du bist bei …“ am Objekt und genauere Adresssuche."
-    },
-    {
-     "code": 16,
-     "name": "1.0.15",
-     "ab": "2026-12-14",
-     "text": "Neu: Ganzjahres-Paket mit WinterDex – Pro in beiden Apps, günstiger als zwei Einzel-Abos."
-    },
-    {
-     "code": 17,
-     "name": "1.0.16",
-     "ab": "2026-12-14",
-     "text": "Neu: Wetter-Guide im Winter mit Glätte, Schnee und amtlichen Warnungen für deine Objekte."
-    },
     {
      "code": 18,
      "name": "1.0.17",
@@ -362,51 +187,26 @@
  },
  "com.laufzettel.app": {
   "android": {
-   "code": 16,
-   "name": "1.0.15",
-   "ab": "2026-12-06",
-   "wichtig": true,
-   "text": "Arbeitszeit nachtragen funktioniert jetzt zuverlässig – bitte aktualisieren.",
-   "kommt": [
-    {
-     "code": 17,
-     "name": "1.0.16",
-     "ab": "2026-12-14",
-     "text": "Aufträge per Tipp zuweisen, gebündelte Hinweise und eine kompaktere Arbeitszeit-Karte."
-    }
-   ]
+   "code": 17,
+   "name": "1.0.16",
+   "ab": "2026-12-14",
+   "text": "Aufträge per Tipp zuweisen, gebündelte Hinweise und eine kompaktere Arbeitszeit-Karte."
   }
  },
  "com.wechselzeit.app": {
   "android": {
-   "code": 17,
-   "name": "1.0.16",
-   "ab": "2026-12-11",
-   "text": "Neues App-Symbol – auf dem Startbildschirm, beim Start und in der App.",
-   "kommt": [
-    {
-     "code": 18,
-     "name": "1.0.17",
-     "ab": "2026-12-14",
-     "text": "Klarere Wörter, gebündelte Hinweise und Hilfe direkt in den Einstellungen."
-    }
-   ]
+   "code": 18,
+   "name": "1.0.17",
+   "ab": "2026-12-14",
+   "text": "Klarere Wörter, gebündelte Hinweise und Hilfe direkt in den Einstellungen."
   }
  },
  "com.baumdex.app": {
   "android": {
-   "code": 38,
-   "name": "1.2.1",
-   "ab": "2026-12-11",
-   "text": "Neues App-Symbol und Spar-Pakete mit Preis unter „Mehr von Dexware“.",
-   "kommt": [
-    {
-     "code": 39,
-     "name": "1.2.2",
-     "ab": "2026-12-14",
-     "text": "Maßnahmen sichtbar abhaken, kürzere Kontrolle und Fristen als normales Datum."
-    }
-   ]
+   "code": 39,
+   "name": "1.2.2",
+   "ab": "2026-12-14",
+   "text": "Maßnahmen sichtbar abhaken, kürzere Kontrolle und Fristen als normales Datum."
   }
  }
 }
