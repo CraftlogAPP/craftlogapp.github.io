@@ -26,6 +26,12 @@
      "name": "1.0.7",
      "ab": "2026-12-17",
      "text": "Neu: „Streust du gerade?“ beim Fahren einer Straßen-Tour und die Objekt-Tour direkt unter „Fahrten“."
+    },
+    {
+     "code": 71,
+     "name": "1.0.8",
+     "ab": "2026-12-17",
+     "text": "Genauere Nachweise: Uhrzeiten an Straßenecken überschneiden sich nicht mehr. Monatsrückblick zählt alle Fahrten."
     }
    ]
   }
