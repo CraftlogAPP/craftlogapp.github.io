@@ -32,6 +32,12 @@
      "name": "1.0.8",
      "ab": "2026-12-17",
      "text": "Genauere Nachweise: Uhrzeiten an Straßenecken überschneiden sich nicht mehr. Monatsrückblick zählt alle Fahrten."
+    },
+    {
+     "code": 72,
+     "name": "1.0.9",
+     "ab": "2026-12-17",
+     "text": "Die Karte öffnet immer bei deinen Objekten. Dazu genauere Uhrzeiten an Straßenecken im Nachweis."
     }
    ]
   }
