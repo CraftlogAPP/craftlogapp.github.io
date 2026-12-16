@@ -5,7 +5,16 @@
    "name": "1.0.9",
    "ab": "2026-12-14",
    "wichtig": true,
-   "text": "Neu: Straßen-Touren mit Straßenliste im Nachweis, Team beitreten – und die Karte öffnet immer bei deinen Objekten."
+   "text": "Neu: Straßen-Touren mit Straßenliste im Nachweis, Team beitreten – und die Karte öffnet immer bei deinen Objekten.",
+   "kommt": [
+    {
+     "code": 73,
+     "name": "1.0.10",
+     "ab": "2026-12-19",
+     "wichtig": true,
+     "text": "Karte zeigt nach dem Reiterwechsel wieder deine Objekte, keine alten Pins mehr beim Filtern."
+    }
+   ]
   }
  },
  "com.leiterdex.app": {
@@ -152,7 +161,16 @@
    "name": "1.0.17",
    "ab": "2026-12-15",
    "wichtig": true,
-   "text": "Neu: Team beitreten unter „Team“, Verwalter legen Objekte an, Karte bleibt bei deinen Objekten."
+   "text": "Neu: Team beitreten unter „Team“, Verwalter legen Objekte an, Karte bleibt bei deinen Objekten.",
+   "kommt": [
+    {
+     "code": 19,
+     "name": "1.0.18",
+     "ab": "2026-12-19",
+     "wichtig": true,
+     "text": "Keine alten Pins mehr beim Filtern, Team ohne Netz zeigt den letzten Stand."
+    }
+   ]
   }
  },
  "com.laufzettel.app": {
