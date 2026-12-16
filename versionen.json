@@ -173,18 +173,10 @@
  },
  "com.baumdex.app": {
   "android": {
-   "code": 39,
-   "name": "1.2.2",
-   "ab": "2026-12-14",
-   "text": "Maßnahmen sichtbar abhaken, kürzere Kontrolle und Fristen als normales Datum.",
-   "kommt": [
-    {
-     "code": 40,
-     "name": "1.2.3",
-     "ab": "2026-12-18",
-     "text": "Die Karte zeigt beim Öffnen zuverlässig deine Bäume und springt nicht mehr an einen falschen Ort."
-    }
-   ]
+   "code": 40,
+   "name": "1.2.3",
+   "ab": "2026-12-16",
+   "text": "Die Karte zeigt beim Öffnen zuverlässig deine Bäume und springt nicht mehr an einen falschen Ort."
   }
  }
 }
