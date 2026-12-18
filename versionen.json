@@ -1,11 +1,11 @@
 {
  "com.winterdex.app": {
   "android": {
-   "code": 73,
-   "name": "1.0.10",
-   "ab": "2026-12-16",
+   "code": 74,
+   "name": "1.1.0",
+   "ab": "2026-12-18",
    "wichtig": true,
-   "text": "Karte zeigt nach dem Reiterwechsel wieder deine Objekte, keine alten Pins mehr beim Filtern."
+   "text": "Jetzt in 14 Sprachen: neue Team-Handys folgen der Handysprache. Dazu schönere Objekt-Kacheln."
   }
  },
  "com.leiterdex.app": {
