@@ -92,6 +92,7 @@ Die iPhone-Apps sind noch in Arbeit. Bis dahin laufen diese Apps am iPhone und i
 - [Eigenes Paket](https://dexware.app/#paket): Apps wählen und Paket-Anfrage senden, individueller Preis auf Rechnung
 - [Dexware für Gemeinden](https://dexware.app/kommunal/): Winterdienst, Spielplätze, Bäume, Fahrzeuge und Prüfpflichten, jede App mit eigenem Preis, auch auf Rechnung
 - [WinterDex im Überblick](https://dexware.app/winterdex/): Winterdienst-App mit Einsatz-Nachweis, Straßen-Touren, Team und Glätte-Frühwarnung
+- [ObjektDex im Überblick](https://dexware.app/objektdex/): Leistungsnachweis für Hausbetreuung, Reinigung und Grünpflege mit Turnus, Soll/Ist und Link für die Hausverwaltung
 - [Ratgeber](https://dexware.app/ratgeber.html): Prüfpflichten und Fristen im Betrieb
 - [Prüffristen im Betrieb: Tabelle für DE und AT](https://dexware.app/ratgeber-prueffristen.html): Prüffristen im Betrieb auf einen Blick: Elektrogeräte, Feuerlöscher, Leitern, Regale, Tore, Anschlagmittel, PSA, Fahrzeuge, Spielplätze – mit Österreich.
 
