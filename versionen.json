@@ -1,10 +1,10 @@
 {
  "com.winterdex.app": {
   "android": {
-   "code": 75,
-   "name": "1.1.1",
-   "ab": "2026-12-18",
-   "text": "Kleine Verbesserungen: Die Einführung nennt die amtlichen Warnungen für Österreich und Deutschland."
+   "code": 76,
+   "name": "1.1.2",
+   "ab": "2026-12-19",
+   "text": "Neu: Wetterkarte auch außerhalb von Deutschland, Österreich und der Schweiz – plus kleine Verbesserungen."
   }
  },
  "com.leiterdex.app": {
@@ -147,18 +147,10 @@
  },
  "com.objektdex.app": {
   "android": {
-   "code": 19,
-   "name": "1.0.18",
-   "ab": "2026-12-16",
-   "wichtig": true,
-   "text": "Keine alten Pins mehr beim Filtern, Team ohne Netz zeigt den letzten Stand.",
-   "kommt": [
-    {
-     "code": 20,
-     "name": "1.0.19",
-     "ab": "2026-12-22"
-    }
-   ]
+   "code": 20,
+   "name": "1.0.19",
+   "ab": "2026-12-19",
+   "text": "Neu: Dein Monat als Bild zum Teilen und „ObjektDex bewerten“ unter Mehr → Hilfe."
   }
  },
  "com.laufzettel.app": {
