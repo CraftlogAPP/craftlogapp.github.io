@@ -4,7 +4,6 @@
    "code": 75,
    "name": "1.1.1",
    "ab": "2026-12-18",
-   "wichtig": false,
    "text": "Kleine Verbesserungen: Die Einführung nennt die amtlichen Warnungen für Österreich und Deutschland."
   }
  },
@@ -152,7 +151,14 @@
    "name": "1.0.18",
    "ab": "2026-12-16",
    "wichtig": true,
-   "text": "Keine alten Pins mehr beim Filtern, Team ohne Netz zeigt den letzten Stand."
+   "text": "Keine alten Pins mehr beim Filtern, Team ohne Netz zeigt den letzten Stand.",
+   "kommt": [
+    {
+     "code": 20,
+     "name": "1.0.19",
+     "ab": "2026-12-22"
+    }
+   ]
   }
  },
  "com.laufzettel.app": {
