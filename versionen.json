@@ -150,7 +150,15 @@
    "code": 20,
    "name": "1.0.19",
    "ab": "2026-12-19",
-   "text": "Neu: Dein Monat als Bild zum Teilen und „ObjektDex bewerten“ unter Mehr → Hilfe."
+   "text": "Neu: Dein Monat als Bild zum Teilen und „ObjektDex bewerten“ unter Mehr → Hilfe.",
+   "kommt": [
+    {
+     "code": 21,
+     "name": "1.1.0",
+     "ab": "2026-12-23",
+     "text": "Neu: ObjektDex gibt es jetzt in 14 Sprachen, und dein Betrieb darf auch außerhalb von DE, AT und CH liegen."
+    }
+   ]
   }
  },
  "com.laufzettel.app": {
