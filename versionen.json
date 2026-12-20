@@ -1,10 +1,10 @@
 {
  "com.winterdex.app": {
   "android": {
-   "code": 77,
-   "name": "1.1.3",
-   "ab": "2026-12-19",
-   "text": "Neu: Einsatz für ein einzelnes Objekt anordnen, Glätte-Vorschlag und „Wieder fällig nach Räumen/Streuen“."
+   "code": 78,
+   "name": "1.1.4",
+   "ab": "2026-12-20",
+   "text": "Neu: Ab 23.12. wartet ein Weihnachtsgeschenk – eine Woche Pro gratis in jeder Dexware-App."
   }
  },
  "com.leiterdex.app": {
