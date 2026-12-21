@@ -73,11 +73,10 @@
  },
  "com.kfzdex.app": {
   "android": {
-   "code": 41,
-   "name": "1.1.20",
-   "ab": "2026-12-14",
-   "wichtig": true,
-   "text": "Im Funkloch bestandene Prüfungen bleiben auch nach einem Neustart erledigt."
+   "code": 42,
+   "name": "1.1.21",
+   "ab": "2026-12-21",
+   "text": "Ein seltener Absturz beim Zurückgehen zwischen zwei Seiten ist behoben."
   }
  },
  "com.safedex.app": {
@@ -155,18 +154,18 @@
  },
  "com.laufzettel.app": {
   "android": {
-   "code": 17,
-   "name": "1.0.16",
-   "ab": "2026-12-14",
-   "text": "Aufträge per Tipp zuweisen, gebündelte Hinweise und eine kompaktere Arbeitszeit-Karte."
+   "code": 18,
+   "name": "1.0.17",
+   "ab": "2026-12-21",
+   "text": "Ein seltener Absturz beim Zurückgehen zwischen zwei Seiten ist behoben."
   }
  },
  "com.wechselzeit.app": {
   "android": {
-   "code": 18,
-   "name": "1.0.17",
-   "ab": "2026-12-14",
-   "text": "Klarere Wörter, gebündelte Hinweise und Hilfe direkt in den Einstellungen."
+   "code": 19,
+   "name": "1.0.18",
+   "ab": "2026-12-21",
+   "text": "Ein seltener Absturz beim Zurückgehen zwischen zwei Seiten ist behoben."
   }
  },
  "com.baumdex.app": {
