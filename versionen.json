@@ -1,10 +1,10 @@
 {
  "com.winterdex.app": {
   "android": {
-   "code": 78,
-   "name": "1.1.4",
-   "ab": "2026-12-20",
-   "text": "Neu: Ab 23.12. wartet ein Weihnachtsgeschenk – eine Woche Pro gratis in jeder Dexware-App."
+   "code": 79,
+   "name": "1.1.5",
+   "ab": "2026-12-22",
+   "text": "Neu: Ab 23.12. eine Woche Pro gratis als Weihnachtsgeschenk; die Einführung passt jetzt auch auf kleine Handys."
   }
  },
  "com.leiterdex.app": {
@@ -146,10 +146,10 @@
  },
  "com.objektdex.app": {
   "android": {
-   "code": 21,
-   "name": "1.1.0",
-   "ab": "2026-12-20",
-   "text": "Neu: ObjektDex gibt es jetzt in 14 Sprachen, und dein Betrieb darf auch außerhalb von DE, AT und CH liegen."
+   "code": 22,
+   "name": "1.1.1",
+   "ab": "2026-12-22",
+   "text": "Neu: die Einführung als PDF in 14 Sprachen unter Mehr → Hilfe; in der Einführung wird nichts mehr abgeschnitten."
   }
  },
  "com.laufzettel.app": {
