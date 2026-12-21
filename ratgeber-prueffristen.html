@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" class="dxu dxu-uebersicht">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Prüffristen im Betrieb: Tabelle für DE und AT | Dexware</title>
   <meta name="description" content="Prüffristen im Betrieb auf einen Blick: Elektrogeräte, Feuerlöscher, Leitern, Regale, Tore, Anschlagmittel, PSA, Fahrzeuge, Spielplätze – mit Österreich." />
   <meta name="robots" content="all" />
-  <meta name="theme-color" content="#0A1020" />
+  <meta name="theme-color" content="#060A14" />
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png" />
@@ -30,8 +30,8 @@
       background:
         radial-gradient(1100px 620px at 18% -120px, rgba(91,141,247,.20), transparent 65%),
         radial-gradient(900px 600px at 92% 4%, rgba(124,58,237,.16), transparent 62%),
-        var(--bg);
-      background-attachment:fixed; color:var(--text);
+        #0A1020;
+      background-attachment:fixed; color:#EAF0FA;
       font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
       line-height:1.6;-webkit-font-smoothing:antialiased;
     }
@@ -41,78 +41,76 @@
     .brand{display:flex;align-items:center;gap:14px}
     .brand img{width:46px;height:46px;border-radius:13px}
     .brand .name{font-size:22px;font-weight:800;letter-spacing:-.5px}
-    .brand .name b{color:var(--blue2)}
-    .back{margin-left:auto;color:var(--muted);font-size:14.5px}
-    .back:hover{color:var(--text)}
+    .brand .name b{color:#5B8DF7}
+    .back{margin-left:auto;color:#9DABC6;font-size:14.5px}
+    .back:hover{color:#EAF0FA}
 
     .hero{padding:44px 0 20px;max-width:780px}
     .eyebrow{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;
-      color:#BFD3FF;background:rgba(37,99,235,.14);border:1px solid rgba(91,141,247,.32);
+      color:#BFD3FF;background:rgba(37,99,235,.14);border:1px solid rgba(48,80,145,0.32);
       padding:7px 14px;border-radius:999px;margin-bottom:22px}
     h1{font-size:clamp(32px,5vw,48px);font-weight:850;letter-spacing:-1.4px;line-height:1.1}
-    .lead{font-size:18px;color:var(--muted);margin-top:18px}
+    .lead{font-size:18px;color:#9DABC6;margin-top:18px}
 
-    h2{font-size:14px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase;color:var(--blue2);margin:42px 0 14px}
+    h2{font-size:14px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase;color:#5B8DF7;margin:42px 0 14px}
     .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(310px,1fr))}
-    .card{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--border);
+    .card{display:flex;gap:14px;align-items:flex-start;background:#121A2E;border:1px solid #26324B;
       border-radius:16px;padding:18px;transition:border-color .15s ease, transform .15s ease}
-    .card:hover{border-color:var(--blue2);transform:translateY(-2px)}
+    .card:hover{border-color:#305091;transform:translateY(-2px)}
     .card img{width:44px;height:44px;border-radius:12px;flex:none}
     .card h3{font-size:16.5px;font-weight:750;line-height:1.35;margin-bottom:4px}
-    .card p{font-size:14px;color:var(--muted)}
+    .card p{font-size:14px;color:#9DABC6}
     .card .app{display:inline-block;margin-top:8px;font-size:12px;font-weight:700;color:#BFD3FF;
       background:rgba(37,99,235,.14);border-radius:999px;padding:3px 10px}
 
-    .note{margin:46px 0 0;padding:18px 20px;background:var(--surface2);border:1px solid var(--border);
-      border-radius:14px;color:var(--muted);font-size:14px}
+    .note{margin:46px 0 0;padding:18px 20px;background:#0E1626;border:1px solid #26324B;
+      border-radius:14px;color:#9DABC6;font-size:14px}
 
-    footer{border-top:1px solid var(--border);margin-top:50px;padding:32px 0 56px}
+    footer{border-top:1px solid #26324B;margin-top:50px;padding:32px 0 56px}
     .foot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-    .foot .muted{color:var(--muted);font-size:13.5px}
-    .foot a{color:var(--muted);font-size:13.5px;margin-left:18px}
-    .foot a:hover{color:var(--text)}
+    .foot .muted{color:#9DABC6;font-size:13.5px}
+    .foot a{color:#9DABC6;font-size:13.5px;margin-left:18px}
+    .foot a:hover{color:#EAF0FA}
   
     article{max-width:1080px}
-    article h2{font-size:24px;letter-spacing:-.4px;text-transform:none;color:var(--text);margin:48px 0 14px;font-weight:800}
+    article h2{font-size:24px;letter-spacing:-.4px;text-transform:none;color:#EAF0FA;margin:48px 0 14px;font-weight:800}
     article p{color:#C9D3E6;margin:0 0 14px;max-width:780px}
-    .quellen{margin:0 0 0 22px;display:grid;gap:7px}.quellen li{list-style:disc}.quellen small{color:var(--muted)}
-    article a.in{color:var(--blue2);text-decoration:underline;text-underline-offset:3px}
-    .hint{margin:22px 0 0;padding:14px 18px;background:var(--surface2);border:1px solid var(--border);border-left:3px solid var(--blue2);border-radius:12px;color:#C9D3E6;font-size:15px;max-width:780px}
-    .tbl-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:16px;background:var(--surface);margin-top:8px}
+    .quellen{margin:0 0 0 22px;display:grid;gap:7px}.quellen li{list-style:disc}.quellen small{color:#9DABC6}
+    article a.in{color:#5B8DF7;text-decoration:underline;text-underline-offset:3px}
+    .hint{margin:22px 0 0;padding:14px 18px;background:#0E1626;border:1px solid #26324B;border-left:3px solid #305091;border-radius:12px;color:#C9D3E6;font-size:15px;max-width:780px}
+    .tbl-wrap{overflow-x:auto;border:1px solid #26324B;border-radius:16px;background:#121A2E;margin-top:8px}
     table{border-collapse:collapse;width:100%;min-width:860px;font-size:14.5px}
     th{position:sticky;top:0;text-align:left;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#BFD3FF;background:#16203A;padding:13px 16px}
-    td{padding:15px 16px;border-top:1px solid var(--border);vertical-align:top;color:#C9D3E6;line-height:1.5}
-    td:first-child{color:var(--text);font-weight:700;width:17%}
-    td .more{display:inline-block;margin-top:8px;font-size:13px;font-weight:700;color:var(--blue2)}
+    td{padding:15px 16px;border-top:1px solid #26324B;vertical-align:top;color:#C9D3E6;line-height:1.5}
+    td:first-child{color:#EAF0FA;font-weight:700;width:17%}
+    td .more{display:inline-block;margin-top:8px;font-size:13px;font-weight:700;color:#5B8DF7}
     td .more:hover{text-decoration:underline}
     td .app{display:inline-block;margin-top:8px;font-size:11.5px;font-weight:700;color:#BFD3FF;background:rgba(37,99,235,.14);border-radius:999px;padding:2px 9px}
     .steps{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:6px}
-    .step{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:18px}
+    .step{background:#121A2E;border:1px solid #26324B;border-radius:16px;padding:18px}
     .step b{display:block;font-size:16px;margin-bottom:6px}
-    .step span{font-size:14.5px;color:var(--muted)}
-    .cta{margin:44px 0 0;padding:28px;border-radius:20px;border:1px solid rgba(91,141,247,.4);background:linear-gradient(135deg,rgba(37,99,235,.22),rgba(124,58,237,.14))}
+    .step span{font-size:14.5px;color:#9DABC6}
+    .cta{margin:44px 0 0;padding:28px;border-radius:20px;border:1px solid rgba(48,80,145,0.4);background:linear-gradient(135deg,rgba(37,99,235,.22),rgba(124,58,237,.14))}
     .cta h3{font-size:23px;letter-spacing:-.4px;margin-bottom:8px}
     .cta p{max-width:720px;color:#D6DEEE}
     .cta .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
-    .btn{display:inline-block;background:var(--blue);color:#fff;font-weight:750;padding:12px 20px;border-radius:12px}
-    .btn.ghost{background:transparent;border:1px solid var(--border)}
-    details{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 18px;margin-bottom:10px;max-width:860px}
+    .btn{display:inline-block;background:#2563EB;color:#fff;font-weight:750;padding:12px 20px;border-radius:12px}
+    .btn.ghost{background:transparent;border:1px solid #26324B}
+    details{background:#121A2E;border:1px solid #26324B;border-radius:14px;padding:16px 18px;margin-bottom:10px;max-width:860px}
     summary{cursor:pointer;font-weight:750;font-size:16.5px}
     details p{margin:10px 0 0}
     @media print{body{background:#fff;color:#000}header,.cta,footer,.back{display:none}td,th,article p{color:#000}.tbl-wrap{border-color:#999;background:#fff}th{background:#eee;color:#000;position:static}td{border-color:#bbb}}
   </style>
+  <!-- dxu:start --><link rel="preload" href="/assets/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin /><link rel="stylesheet" href="/assets/seiten.css?v=2112a" /><script src="/assets/seiten.js?v=2112a" data-inhalt="Auf dieser Seite" defer></script><!-- dxu:ende -->
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Prüffristen im Betrieb: Was muss wie oft geprüft werden?","description":"Prüffristen im Betrieb auf einen Blick: Elektrogeräte, Feuerlöscher, Leitern, Regale, Tore, Anschlagmittel, PSA gegen Absturz, Fahrzeuge, Spielplätze, Unterweisung – mit Österreich.","inLanguage":"de","datePublished":"2026-11-20","dateModified":"2026-11-20","author":{"@type":"Organization","name":"Dexware","url":"https://dexware.app/"},"publisher":{"@type":"Organization","name":"Dexware","url":"https://dexware.app/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://dexware.app/ratgeber-prueffristen.html"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Gibt es eine Liste mit festen gesetzlichen Prüffristen?","acceptedAnswer":{"@type":"Answer","text":"Nur zum Teil. In Deutschland nennt die Betriebssicherheitsverordnung für die meisten Arbeitsmittel keine Zahl: Der Arbeitgeber legt die Frist in der Gefährdungsbeurteilung fest. Die Werte in der Tabelle stammen aus DGUV-Vorschriften, Technischen Regeln und Normen und sind teils Richtwerte oder Empfehlungen. In Österreich nennt die Arbeitsmittelverordnung für einige Arbeitsmittel feste Fristen."}},{"@type":"Question","name":"Darf ich eine Frist verlängern?","acceptedAnswer":{"@type":"Answer","text":"Bei Richtwerten ja, wenn die Gefährdungsbeurteilung das trägt. Bei elektrischen Geräten etwa ist eine längere Frist möglich, wenn die Fehlerquote über dokumentierte Prüfergebnisse unter 2 % liegt. Umgekehrt gilt: Bei rauer Beanspruchung oder gehäuften Mängeln ist die Frist zu verkürzen."}},{"@type":"Question","name":"Wer darf prüfen?","acceptedAnswer":{"@type":"Answer","text":"Das hängt vom Arbeitsmittel ab. Meist ist es eine zur Prüfung befähigte Person im Sinne der TRBS 1203 – oft ein geschulter eigener Mitarbeiter. Für Elektroprüfungen braucht es eine Elektrofachkraft, für Feuerlöscher, Tore und PSA gegen Absturz einen Sachkundigen. Die Sichtkontrolle vor der Benutzung macht der Benutzer selbst."}},{"@type":"Question","name":"Wie lange muss ich Prüfprotokolle aufheben?","acceptedAnswer":{"@type":"Answer","text":"Nach § 14 Abs. 7 BetrSichV mindestens bis zur nächsten Prüfung. In Österreich sind Aufzeichnungen über die Feuerlöscher-Überprüfung mindestens drei Jahre in der Arbeitsstätte aufzubewahren. Viele Betriebe heben Protokolle länger auf, weil Fragen nach einem Unfall oft erst später kommen."}},{"@type":"Question","name":"Gilt die Tabelle auch für Österreich?","acceptedAnswer":{"@type":"Answer","text":"Die Spalte „Österreich“ nennt, was dort abweicht. DGUV-Vorschriften und Technische Regeln gelten nur in Deutschland; in Österreich sind vor allem das ASchG, die Arbeitsmittelverordnung und die Arbeitsstättenverordnung maßgeblich."}}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Dexware","item":"https://dexware.app/"},{"@type":"ListItem","position":2,"name":"Ratgeber","item":"https://dexware.app/ratgeber.html"},{"@type":"ListItem","position":3,"name":"Prüffristen im Betrieb","item":"https://dexware.app/ratgeber-prueffristen.html"}]}</script>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <a class="brand" href="/"><img src="assets/ratgeber/dexware-logo-512.webp" alt="" width="46" height="46" /><span class="name">Dex<b>ware</b></span></a>
-      <a class="back" href="ratgeber.html">← Alle Ratgeber</a>
-    </header>
+<!-- dxu:kopf --><div class="dxu-top"><div class="dxu-in"><a class="dxu-brand" href="/"><img src="/assets/favicon-192.png" alt="" width="34" height="34" /><span>Dex<b>ware</b></span></a><nav class="dxu-nav" aria-label="Seiten"><a href="/#apps">Apps</a><a href="/ratgeber.html">Ratgeber</a></nav></div><i class="dxu-lesen" aria-hidden="true"></i></div><!-- /dxu:kopf -->
 
-    <section class="hero">
+  <div class="wrap">
+        <section class="hero">
       <span class="eyebrow">Ratgeber · Übersicht</span>
       <h1>Prüffristen im Betrieb: Was muss wie oft geprüft werden?</h1>
       <p class="lead">
@@ -149,7 +147,7 @@
           </tbody>
         </table>
       </div>
-      <p style="margin-top:12px;font-size:13.5px;color:var(--muted)">Am Handy lässt sich die Tabelle seitlich verschieben. Zum Aufhängen im Büro: einfach drucken (Querformat).</p>
+      <p style="margin-top:12px;font-size:13.5px;color:#9DABC6">Am Handy lässt sich die Tabelle seitlich verschieben. Zum Aufhängen im Büro: einfach drucken (Querformat).</p>
 
       <h2 id="ebenen">Drei Ebenen, die fast überall gleich sind</h2>
       <p>So verschieden die Vorschriften sind, der Aufbau wiederholt sich:</p>
