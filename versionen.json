@@ -149,7 +149,15 @@
    "code": 22,
    "name": "1.1.1",
    "ab": "2026-12-22",
-   "text": "Neu: die Einführung als PDF in 14 Sprachen unter Mehr → Hilfe; in der Einführung wird nichts mehr abgeschnitten."
+   "text": "Neu: die Einführung als PDF in 14 Sprachen unter Mehr → Hilfe; in der Einführung wird nichts mehr abgeschnitten.",
+   "kommt": [
+    {
+     "code": 23,
+     "name": "1.1.2",
+     "ab": "2026-12-24",
+     "text": "Knöpfe im dunklen Design besser lesbar, „Offen“ und „Überfällig“ klar unterscheidbar, alle Wochentage in einer Reihe."
+    }
+   ]
   }
  },
  "com.laufzettel.app": {
