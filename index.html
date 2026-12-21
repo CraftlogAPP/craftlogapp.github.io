@@ -258,7 +258,7 @@
     html:not([data-lang="en"]) [data-l="en"], html[data-lang="en"] [data-l="de"] { display: none !important; }
     .lang { display: flex; padding: 3px; border-radius: 10px; box-shadow: inset 0 0 0 1px var(--border); }
     .lang button { font: inherit; font-size: 12.5px; font-weight: 600; color: var(--muted); background: none; border: 0;
-      padding: 5px 9px; border-radius: 7px; cursor: pointer; }
+      padding: 5px 11px; min-height: 34px; border-radius: 7px; cursor: pointer; }
     html:not([data-lang="en"]) .lang [data-set="de"], html[data-lang="en"] .lang [data-set="en"] { background: var(--accent-soft); color: var(--accent-text); }
     .js .rv { opacity: 0; transform: translateY(32px); transition: opacity .7s ease, transform .85s cubic-bezier(.16,.84,.24,1); }
     .js .rv.in { opacity: 1; transform: none; }
@@ -876,7 +876,7 @@
     .offer .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
     .offer .opt { padding: 18px; border-radius: 14px; background: rgba(255,255,255,.035); border: 1px solid var(--border); position: relative; }
     .offer .opt.best { border-color: rgba(167,139,250,.6); background: rgba(139,92,246,.08); }
-    .offer .opt .tag { position: absolute; top: -10px; right: 12px; font-size: 11.5px; font-weight: 650; padding: 2px 9px; border-radius: 99px; background: #8b5cf6; color: #fff; }
+    .offer .opt .tag { position: absolute; top: -10px; right: 12px; font-size: 11.5px; font-weight: 650; padding: 2px 9px; border-radius: 99px; background: #7c3aed; color: #fff; }
     .offer .lbl { font-size: 13px; color: var(--muted); font-weight: 600; }
     .offer .opt p { font-size: 28px; font-weight: 720; letter-spacing: -.02em; margin-top: 4px; }
     .offer .opt p small { font-size: 13.5px; font-weight: 500; color: var(--muted); }
@@ -1101,7 +1101,7 @@
     .pk-grp { clear: both; }
     .pk-grp + .pk-grp { margin-top: 16px; }
     .pk-gh { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; margin-bottom: 8px; font-size: 13px; font-weight: 650; color: var(--muted); }
-    .pk-alle { font: inherit; font-size: 12.5px; font-weight: 650; color: var(--accent-text); background: none; border: 1px solid var(--border); border-radius: 99px; padding: 3px 10px; cursor: pointer; }
+    .pk-alle { font: inherit; font-size: 12.5px; font-weight: 650; color: var(--accent-text); background: none; border: 1px solid var(--border); border-radius: 99px; padding: 3px 12px; min-height: 34px; cursor: pointer; }
     .pk-alle:hover { border-color: color-mix(in oklab, var(--accent-text) 50%, transparent); }
     .pk-alle[aria-pressed="true"] { color: #6ee7b7; border-color: rgba(52,211,153,.45); background: rgba(52,211,153,.10); }
     .pk-opts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
