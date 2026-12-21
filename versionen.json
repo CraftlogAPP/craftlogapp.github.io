@@ -9,66 +9,66 @@
  },
  "com.leiterdex.app": {
   "android": {
-   "code": 35,
-   "name": "1.3.22",
-   "ab": "2026-12-15",
-   "text": "Neu: Einem Team beitreten unter „Team verwalten“ und Verwalter legen Standorte und Leitern an."
+   "code": 36,
+   "name": "1.3.23",
+   "ab": "2026-12-21",
+   "text": "Hinweis, wenn eine besondere Prüfung bald fällig ist; Team-Seite auch ohne Netz; seltener Absturz behoben."
   }
  },
  "com.feuerdex.app": {
   "android": {
-   "code": 33,
-   "name": "1.3.21",
-   "ab": "2026-12-15",
-   "text": "Neu: Einem Team beitreten unter „Team verwalten“ und Verwalter legen Standorte und Feuerlöscher an."
+   "code": 34,
+   "name": "1.3.22",
+   "ab": "2026-12-21",
+   "text": "Hinweis, wenn eine besondere Prüfung bald fällig ist; Team-Seite auch ohne Netz; seltener Absturz behoben."
   }
  },
  "com.geruestdex.app": {
   "android": {
-   "code": 33,
-   "name": "1.3.21",
-   "ab": "2026-12-15",
-   "text": "Neu: Einem Team beitreten unter „Team verwalten“ und Verwalter legen Baustellen und Gerüste an."
+   "code": 34,
+   "name": "1.3.22",
+   "ab": "2026-12-21",
+   "text": "Hinweis, wenn eine besondere Prüfung bald fällig ist; Team-Seite auch ohne Netz; seltener Absturz behoben."
   }
  },
  "com.toredex.app": {
   "android": {
-   "code": 36,
-   "name": "1.3.21",
-   "ab": "2026-12-15",
-   "text": "Neu: Einem Team beitreten unter „Team verwalten“ und Verwalter legen Objekte und Tore an."
+   "code": 37,
+   "name": "1.3.22",
+   "ab": "2026-12-21",
+   "text": "Hinweis, wenn eine besondere Prüfung bald fällig ist; Team-Seite auch ohne Netz; seltener Absturz behoben."
   }
  },
  "com.gurtdex.app": {
   "android": {
-   "code": 34,
-   "name": "1.3.21",
-   "ab": "2026-12-15",
-   "text": "Neu: Einem Team beitreten unter „Team verwalten“ und Verwalter legen Standorte und PSA-Artikel an."
+   "code": 35,
+   "name": "1.3.22",
+   "ab": "2026-12-21",
+   "text": "Hinweis, wenn eine besondere Prüfung bald fällig ist; Team-Seite auch ohne Netz; seltener Absturz behoben."
   }
  },
  "com.regaldex.app": {
   "android": {
-   "code": 34,
-   "name": "1.3.21",
-   "ab": "2026-12-15",
-   "text": "Neu: Einem Team beitreten unter „Team verwalten“ und Verwalter legen Lager und Regale an."
+   "code": 35,
+   "name": "1.3.22",
+   "ab": "2026-12-21",
+   "text": "Hinweis, wenn eine besondere Prüfung bald fällig ist; Team-Seite auch ohne Netz; seltener Absturz behoben."
   }
  },
  "com.spieldex.app": {
   "android": {
-   "code": 34,
-   "name": "1.3.22",
-   "ab": "2026-12-15",
-   "text": "Neu: Einem Team beitreten unter „Team verwalten“ und Verwalter legen Spielplätze und Geräte an."
+   "code": 35,
+   "name": "1.3.23",
+   "ab": "2026-12-21",
+   "text": "Frist-Zeilen öffnen die fällige Kontrolle direkt; Team-Seite auch ohne Netz; seltener Absturz behoben."
   }
  },
  "de.pruefdex.app": {
   "android": {
-   "code": 53,
-   "name": "1.3.20",
-   "ab": "2026-12-15",
-   "text": "Neu: Mit dem Team-Code unter „Team“ direkt einem Team beitreten, auch mit eigenen Einträgen."
+   "code": 54,
+   "name": "1.3.21",
+   "ab": "2026-12-21",
+   "text": "Team-Seite zeigt ohne Netz den letzten Stand; seltener Absturz beim Zurückgehen behoben."
   }
  },
  "com.kfzdex.app": {
@@ -123,26 +123,26 @@
  },
  "com.installateurdex.app": {
   "android": {
-   "code": 29,
-   "name": "1.0.28",
-   "ab": "2026-12-15",
-   "text": "Neu: Einem Team beitreten unter „Team“ und Verwalter legen Kunden und Anlagen an."
+   "code": 30,
+   "name": "1.0.29",
+   "ab": "2026-12-21",
+   "text": "Team-Seite zeigt ohne Netz den letzten Stand; seltener Absturz beim Zurückgehen behoben."
   }
  },
  "com.mietzeuge.app": {
   "android": {
-   "code": 21,
-   "name": "1.0.18",
-   "ab": "2026-12-14",
-   "text": "Das fertige PDF steht ganz oben, klarere Wörter und ein ruhiger Start."
+   "code": 22,
+   "name": "1.0.19",
+   "ab": "2026-12-21",
+   "text": "Mitglieder ohne Netz mit letztem Stand statt leerer Liste; seltener Absturz behoben."
   }
  },
  "com.hausdex.app": {
   "android": {
-   "code": 19,
-   "name": "1.0.18",
-   "ab": "2026-12-14",
-   "text": "Neues App-Symbol, Fristen direkt auf der Startseite abhaken und klarere Wörter."
+   "code": 20,
+   "name": "1.0.19",
+   "ab": "2026-12-21",
+   "text": "Mitglieder ohne Netz mit letztem Stand statt leerer Liste; seltener Absturz behoben."
   }
  },
  "com.objektdex.app": {
