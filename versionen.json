@@ -18,10 +18,10 @@
  },
  "com.feuerdex.app": {
   "android": {
-   "code": 35,
-   "name": "1.3.23",
-   "ab": "2026-12-22",
-   "text": "Nach dem Speichern alles auf einer Karte, Zeichnungen je Prüfpunkt, Bestand auf der Startseite."
+   "code": 36,
+   "name": "1.3.24",
+   "ab": "2026-12-23",
+   "text": "Neues App-Symbol und neue Einführung mit echten Bildern aus der App."
   }
  },
  "com.geruestdex.app": {
@@ -114,10 +114,10 @@
  },
  "com.hebedex.app": {
   "android": {
-   "code": 29,
-   "name": "1.0.21",
-   "ab": "2026-12-15",
-   "text": "Neu: Einem Team beitreten unter „Team verwalten“ und Verwalter legen Standorte und Teile an."
+   "code": 32,
+   "name": "1.0.24",
+   "ab": "2026-12-23",
+   "text": "Neues App-Symbol und neue Einführung mit echten Bildern aus der App."
   }
  },
  "com.installateurdex.app": {
