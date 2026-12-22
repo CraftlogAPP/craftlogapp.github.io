@@ -1,10 +1,11 @@
 {
  "com.winterdex.app": {
   "android": {
-   "code": 80,
-   "name": "1.1.6",
+   "code": 81,
+   "name": "1.1.7",
    "ab": "2026-12-22",
-   "text": "Ab 23.12. eine Woche Pro gratis als Weihnachtsgeschenk. Dazu viele kleine Verbesserungen bei Bedienung und Optik."
+   "wichtig": true,
+   "text": "Behoben: Ausklappbare Bereiche öffnen sich wieder. Neu ab 23.12.: eine Woche Pro gratis als Weihnachtsgeschenk."
   }
  },
  "com.leiterdex.app": {
