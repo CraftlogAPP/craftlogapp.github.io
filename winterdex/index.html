@@ -58,12 +58,10 @@
     .ticks { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 22px; font-size: 14.5px; color: var(--muted); }
     .ticks li { display: flex; align-items: center; gap: 7px; } .ticks .i { color: var(--green); }
     .phones { position: relative; display: flex; justify-content: center; gap: 16px; }
-    .phones img { width: min(46%, 210px); height: auto; border-radius: 26px; border: 6px solid #1c2733; box-shadow: 0 24px 60px rgba(0,0,0,.45); background: #0b1622; }
-    .phones img:last-child { margin-top: 44px; }
     section { padding: 56px 0; }
     .soft { background: rgba(255,255,255,.02); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
     .eyebrow { font-size: 13px; font-weight: 650; color: var(--accent-text); margin-bottom: 8px; letter-spacing: .02em; }
-    h2 { font-size: clamp(25px, 3.2vw, 34px); line-height: 1.15; letter-spacing: -.03em; font-weight: 750; max-width: 30ch; }
+    h2 { font-size: clamp(25px, 3.2vw, 34px); line-height: 1.15; letter-spacing: -.03em; font-weight: 750; max-width: 30ch; text-wrap: balance; }
     .lead { color: var(--muted); margin-top: 12px; max-width: 66ch; font-size: 16.5px; }
     .prose p { color: var(--muted); max-width: 70ch; margin-top: 14px; font-size: 16.5px; }
     .note { margin-top: 18px; padding: 14px 18px; border-radius: 14px; border: 1px dashed rgba(255,255,255,.16); font-size: 14.5px; color: var(--muted); max-width: 76ch; }
@@ -100,6 +98,53 @@
     @media (max-width: 760px) { .grid, .steps, .cols { grid-template-columns: 1fr; } section { padding: 44px 0; } .hero { padding-top: 44px; } .cta .btn { flex: 1 1 100%; }
       th, td { padding: 11px 12px; font-size: 14px; } }
     @media (max-width: 440px) { header .btn.ghost { display: none; } }
+
+    .phone { --pw: 262px; width: var(--pw); padding: 8px; border-radius: calc(var(--pw) * .16); background: linear-gradient(160deg, #2b2b31, #0e0e11 40%); box-shadow: 0 0 0 1px rgba(255,255,255,.1) inset, 0 34px 60px -28px rgba(0,0,0,.9); }
+    .screen { position: relative; border-radius: calc(var(--pw) * .13); overflow: hidden; background: var(--bar); padding-top: calc(var(--pw) * .1); }
+    .screen::before { content: ''; position: absolute; top: calc(var(--pw) * .03); left: 50%; transform: translateX(-50%); width: 30%; height: calc(var(--pw) * .075); border-radius: 99px; background: #000; }
+    .screen img { display: block; width: 100%; height: auto; }
+
+    /* Schaukasten: echte App-Bildschirme mit kurzer Aussage (schau.js) */
+    .sk { --c: #4F7CFF; position: relative; overflow: hidden; border-radius: 28px; color: var(--ink); border: 1px solid color-mix(in oklab, var(--c) 22%, rgba(255,255,255,.08));
+      background: radial-gradient(70% 60% at 50% 108%, color-mix(in oklab, var(--c) 26%, transparent), transparent 72%), radial-gradient(60% 50% at 0% 0%, color-mix(in oklab, var(--c) 10%, transparent), transparent 70%), rgba(255,255,255,.022); }
+    .sk-k { padding: 34px 38px 0; }
+    .sk-r { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 26px; padding: 30px 38px 0; }
+    .sk-f { display: flex; flex-direction: column; min-width: 0; margin: 0; }
+    .sk-f figcaption { flex: 1; padding-bottom: 20px; }
+    .sk-f :is(h3, h4) { font-size: 17.5px; font-weight: 700; letter-spacing: -.015em; line-height: 1.25; text-wrap: balance; }
+    .sk-f p { margin-top: 6px; font-size: 14.5px; line-height: 1.5; color: var(--muted); text-wrap: pretty; }
+    .sk-b { --pw: 238px; height: 404px; clip-path: inset(-30px -60px 0 -60px); }
+    .sk-b .phone { width: 100%; max-width: var(--pw); margin: 0 auto; box-shadow: 0 0 0 1px rgba(255,255,255,.1) inset, 0 0 0 1px rgba(0,0,0,.6), 0 30px 56px -26px rgba(0,0,0,.9); }
+    .sk-blatt { max-width: 268px; margin: 0 auto; border-radius: 8px; overflow: hidden; background: #fff; box-shadow: 0 0 0 1px rgba(255,255,255,.14), 0 30px 56px -26px rgba(0,0,0,.9); }
+    .sk-blatt img { display: block; width: 100%; height: auto; }
+    .sk-tag { display: inline-block; margin-bottom: 8px; padding: 2px 9px; border-radius: 99px; font-size: 12px; font-weight: 700; color: #6ee7b7; background: rgba(52,211,153,.14); } .sk-tag.pro { color: #fcd34d; background: rgba(251,191,36,.15); }
+    /* Web-Dashboard: größer als das Feld, rechts und unten angeschnitten */
+    .sk-breit { grid-column: span 2; }
+    .sk-breit .sk-b { clip-path: inset(-30px -60px 0 -30px); }
+    .sk-br { width: 134%; border-radius: 12px 0 0 0; overflow: hidden; background: #0b0f17; border: 1px solid rgba(255,255,255,.14); box-shadow: 0 30px 56px -26px rgba(0,0,0,.9); }
+    .sk-br img { display: block; width: 100%; height: auto; }
+    .sk-bar { display: flex; align-items: center; gap: 6px; height: 28px; padding: 0 12px; background: #141925; border-bottom: 1px solid rgba(255,255,255,.08); }
+    .sk-bar i { width: 8px; height: 8px; border-radius: 50%; background: #ff5f57; } .sk-bar i:nth-child(2) { background: #febc2e; } .sk-bar i:nth-child(3) { background: #28c840; }
+    .sk-bar span { margin-left: 10px; font-size: 11.5px; color: #9aa3b5; }
+    @media (max-width: 1040px) { .sk-r { gap: 18px; padding: 26px 26px 0; } .sk-k { padding: 28px 26px 0; } .sk-b { height: 340px; } .sk-f :is(h3, h4) { font-size: 16px; } .sk-f p { font-size: 14px; } }
+    @media (max-width: 860px) {
+      .sk { border-radius: 24px; }
+      .sk-k { padding: 22px 20px 0; }
+      .sk-r { display: flex; gap: 14px; padding: 20px 20px 0; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scroll-padding: 0 20px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+      .sk-r::-webkit-scrollbar { display: none; }
+      .sk-r:focus-visible { outline: 2px solid var(--accent-text, #fff); outline-offset: -2px; border-radius: 22px; }
+      .sk-f { flex: 0 0 min(66vw, 252px); scroll-snap-align: start; }
+      .sk-f.sk-breit { flex-basis: min(82vw, 420px); } .sk-breit .sk-b { clip-path: none; overflow: hidden; } .sk-br { width: 170%; }
+      .sk-f figcaption { padding-bottom: 16px; }
+      .sk-b { --pw: 230px; height: 372px; }
+      .sk-b .phone, .sk-blatt { margin-left: 0; }
+    }
+    #bilder .sk { margin-top: 28px; --ink: var(--text); }
+    #bilder .sk-r { padding-top: 34px; }
+    .hero .phones { gap: 14px; align-items: flex-start; } .hero .phones .phone { --pw: 208px; flex: none; }
+    .hero .phones .phone:last-child { margin-top: 44px; }
+    @media (max-width: 1080px) and (min-width: 901px) { .hero .phones .phone { --pw: 176px; } }
+    @media (max-width: 480px) { .hero .phones { gap: 10px; } .hero .phones .phone { --pw: 43vw; padding: 6px; } }
   </style>
 <!-- wl:stil --><style>
 /* Winterlandschaft unten im Kopf (welten.js): zwei Bilder, eine bewegte Ebene */
@@ -141,12 +186,36 @@
           </ul>
         </div>
         <div class="phones">
-          <img src="/assets/hub/pv/winterdex-03-einsatz.webp" width="320" height="599" alt="WinterDex: Einsatz dokumentieren mit GPS-Stempel, Streumittel und Beweisfotos" decoding="async" />
-          <img src="/assets/hub/pv/winterdex-01-start.webp" width="320" height="599" alt="WinterDex: Objekte mit Tagesstand, Tour-Start und Glätte-Hinweis „Heute Nacht“" decoding="async" />
+          <div class="phone"><div class="screen" style="--bar:#085984"><img src="/assets/hub/schau/winterdex-einsatz-480.webp" width="480" height="899" alt="WinterDex: Einsatz dokumentieren mit GPS-Stempel, Wetterlage, Maßnahme, Streumittel und Menge" decoding="async" /></div></div>
+          <div class="phone"><div class="screen" style="--bar:#07547c"><img src="/assets/hub/schau/winterdex-start-480.webp" width="480" height="899" alt="WinterDex: Startseite mit Tagesstand, Tour-Start und dem Hinweis „Glätte möglich“ für heute Nacht" decoding="async" /></div></div>
         </div>
       </div>
 <!-- wl:kopf --><div class="wl" aria-hidden="true"><picture><source media="(max-width: 900px)" srcset="/assets/winter-land-m.webp" width="1500" height="547"><img class="wl-land" src="/assets/winter-land.webp" alt="" width="2880" height="499" decoding="async" fetchpriority="low"></picture><img class="wl-wagen" src="/assets/winter-wagen.webp" alt="" width="500" height="208" decoding="async" fetchpriority="low"></div><!-- /wl:kopf -->
     </div>
+
+    <section id="bilder">
+      <div class="wrap">
+        <p class="eyebrow">In Bildern</p>
+        <h2>Draußen am Handy, im Büro am PC.</h2>
+        <p class="lead">Beides zeigt denselben Stand. Echte Bildschirme mit Beispieldaten.</p>
+        <div class="sk" style="--c:#0EA5E9">
+            <div class="sk-r" style="--n:4" tabindex="0" role="group" aria-label="App-Bildschirme">
+              <figure class="sk-f">
+                <figcaption><h3>Tour starten</h3><p>Straßen-Tour, Objekt-Tour oder einfach losfahren.</p></figcaption>
+                <div class="sk-b"><div class="phone"><div class="screen" style="--bar:#07547c"><img src="/assets/hub/schau/winterdex-fahrten-480.webp" width="480" height="899" alt="WinterDex: Tour starten, mit Straßen-Tour, Objekt-Tour und freier Fahrt" loading="lazy" decoding="async" /></div></div></div>
+              </figure>
+              <figure class="sk-f">
+                <figcaption><h3>Link für den Auftraggeber</h3><p>Einsätze, Wetter und Fotos im Browser (Pro).</p></figcaption>
+                <div class="sk-b"><div class="phone"><div class="screen" style="--bar:#1f2125"><img src="/assets/hub/schau/winterdex-kundenlink-480.webp" width="480" height="899" alt="WinterDex: Kunden-Link im Browser mit Einsätzen, GPS-Bestätigung, Wetter und Fotos" loading="lazy" decoding="async" /></div></div></div>
+              </figure>
+              <figure class="sk-f sk-breit">
+                <figcaption><h3>Die Nacht im Überblick</h3><p>Verlauf Stunde für Stunde und die Objekte, bei denen es glatt werden kann.</p></figcaption>
+                <div class="sk-b"><div class="sk-br"><div class="sk-bar" aria-hidden="true"><i></i><i></i><i></i><span>dashboard.dexware.app</span></div><img src="/assets/hub/schau/winterdex-dashboard-1400.webp" width="1400" height="831" alt="WinterDex im Web-Dashboard: Tagesstand, Karte „Heute Nacht“ mit Glätte-Einschätzung und Temperaturverlauf (Beispieldaten)" loading="lazy" decoding="async" /></div></div>
+              </figure>
+            </div>
+        </div>
+      </div>
+    </section>
 
     <section id="warum">
       <div class="wrap prose">
