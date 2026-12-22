@@ -130,18 +130,18 @@
  },
  "com.mietzeuge.app": {
   "android": {
-   "code": 22,
-   "name": "1.0.19",
-   "ab": "2026-12-21",
-   "text": "Mitglieder ohne Netz mit letztem Stand statt leerer Liste; seltener Absturz behoben."
+   "code": 23,
+   "name": "1.0.20",
+   "ab": "2026-12-23",
+   "text": "Rückfragen unten mit großen Knöpfen; klemmt eine Ansicht, lädt „Erneut versuchen“ sie neu."
   }
  },
  "com.hausdex.app": {
   "android": {
-   "code": 20,
-   "name": "1.0.19",
-   "ab": "2026-12-21",
-   "text": "Mitglieder ohne Netz mit letztem Stand statt leerer Liste; seltener Absturz behoben."
+   "code": 21,
+   "name": "1.0.20",
+   "ab": "2026-12-23",
+   "text": "Rückfragen unten mit großen Knöpfen; klemmt eine Ansicht, lädt „Erneut versuchen“ sie neu."
   }
  },
  "com.objektdex.app": {
@@ -154,18 +154,18 @@
  },
  "com.laufzettel.app": {
   "android": {
-   "code": 18,
-   "name": "1.0.17",
-   "ab": "2026-12-21",
-   "text": "Ein seltener Absturz beim Zurückgehen zwischen zwei Seiten ist behoben."
+   "code": 19,
+   "name": "1.0.18",
+   "ab": "2026-12-23",
+   "text": "Rückfragen unten mit großen Knöpfen; klemmt eine Ansicht, lädt „Erneut versuchen“ sie neu."
   }
  },
  "com.wechselzeit.app": {
   "android": {
-   "code": 19,
-   "name": "1.0.18",
-   "ab": "2026-12-21",
-   "text": "Ein seltener Absturz beim Zurückgehen zwischen zwei Seiten ist behoben."
+   "code": 20,
+   "name": "1.0.19",
+   "ab": "2026-12-23",
+   "text": "Rückfragen unten mit großen Knöpfen; klemmt eine Ansicht, lädt „Erneut versuchen“ sie neu."
   }
  },
  "com.baumdex.app": {
