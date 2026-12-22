@@ -146,10 +146,10 @@
  },
  "com.objektdex.app": {
   "android": {
-   "code": 25,
-   "name": "1.1.4",
+   "code": 26,
+   "name": "1.1.5",
    "ab": "2026-12-22",
-   "text": "Mangel mit einem Tipp als PDF weiterleiten. „Heute“ zählt nachgeholte Leistungen jetzt richtig mit."
+   "text": "Ruhigere Optik, besser lesbar im hellen Design und klarere Texte beim Einlösen eines Codes."
   }
  },
  "com.laufzettel.app": {
