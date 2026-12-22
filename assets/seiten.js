@@ -41,3 +41,5 @@
     }
   } catch (e) { /* sehr alter Browser: normaler Umbruch */ }
 })();
+
+(function () { if (!/dxu-(rat|uebersicht|vorbild)/.test(document.documentElement.className)) return; var s = document.createElement('style'), j = document.createElement('script'); s.textContent = '.wl-luft{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;opacity:0;transition:opacity 1.4s ease;-webkit-mask:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5));mask:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5))}@media(min-width:1000px){.wl-luft{-webkit-mask:linear-gradient(90deg,#000 6%,rgba(0,0,0,.36) 26%,rgba(0,0,0,.36) 80%,#000 94%);mask:linear-gradient(90deg,#000 6%,rgba(0,0,0,.36) 26%,rgba(0,0,0,.36) 80%,#000 94%)}}'; j.src = '/assets/welt.js'; j.dataset.art = 'alle'; j.dataset.farben = '#CFE6F7,#34D8A6,#FF8A4D,#ffffff,#7FE9FA,#7FB2FF,#7FC8FF,#E8C97A'; document.head.appendChild(s); document.head.appendChild(j); })();
