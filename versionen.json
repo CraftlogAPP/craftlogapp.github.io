@@ -26,10 +26,10 @@
  },
  "com.geruestdex.app": {
   "android": {
-   "code": 35,
-   "name": "1.3.23",
+   "code": 36,
+   "name": "1.3.24",
    "ab": "2026-12-22",
-   "text": "Neu: QR-Etiketten je Baustelle, Scannen öffnet die Prüfung. Dazu Zeichnungen je Prüfpunkt."
+   "text": "Neue Einführung mit echten Bildern aus der App; Bericht und Prüfseite übersichtlicher."
   }
  },
  "com.toredex.app": {
@@ -42,26 +42,26 @@
  },
  "com.gurtdex.app": {
   "android": {
-   "code": 36,
-   "name": "1.3.23",
+   "code": 37,
+   "name": "1.3.24",
    "ab": "2026-12-22",
-   "text": "Nach dem Speichern alles auf einer Karte, Zeichnungen je Prüfpunkt, Bestand auf der Startseite."
+   "text": "Neue Einführung mit echten Bildern aus der App; Bericht und Prüfseite übersichtlicher."
   }
  },
  "com.regaldex.app": {
   "android": {
-   "code": 36,
-   "name": "1.3.23",
+   "code": 37,
+   "name": "1.3.24",
    "ab": "2026-12-22",
-   "text": "Neu: QR-Etiketten je Lager, Scannen öffnet die Prüfung. Dazu Zeichnungen je Prüfpunkt."
+   "text": "Neue Einführung mit echten Bildern aus der App; Bericht und Prüfseite übersichtlicher."
   }
  },
  "com.spieldex.app": {
   "android": {
-   "code": 36,
-   "name": "1.3.24",
+   "code": 37,
+   "name": "1.3.25",
    "ab": "2026-12-22",
-   "text": "Nach dem Speichern alles auf einer Karte, Zeichnungen je Prüfpunkt, Bestand auf der Startseite."
+   "text": "Neue Einführung mit echten Bildern aus der App; Bericht übersichtlicher, Farben kräftiger."
   }
  },
  "de.pruefdex.app": {
