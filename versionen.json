@@ -10,10 +10,10 @@
  },
  "com.leiterdex.app": {
   "android": {
-   "code": 37,
-   "name": "1.3.24",
+   "code": 38,
+   "name": "1.3.25",
    "ab": "2026-12-22",
-   "text": "Nach dem Speichern alles auf einer Karte, Zeichnungen je Prüfpunkt, Bestand auf der Startseite."
+   "text": "Neue Einführung mit echten Bildern aus der App; Bericht und Prüfseite übersichtlicher."
   }
  },
  "com.feuerdex.app": {
@@ -34,10 +34,10 @@
  },
  "com.toredex.app": {
   "android": {
-   "code": 38,
-   "name": "1.3.23",
+   "code": 39,
+   "name": "1.3.24",
    "ab": "2026-12-22",
-   "text": "Nach dem Speichern alles auf einer Karte, Zeichnungen je Prüfpunkt, Bestand auf der Startseite."
+   "text": "Neue Einführung mit echten Bildern aus der App; Bericht und Prüfseite übersichtlicher."
   }
  },
  "com.gurtdex.app": {
@@ -66,10 +66,10 @@
  },
  "de.pruefdex.app": {
   "android": {
-   "code": 55,
-   "name": "1.3.22",
+   "code": 56,
+   "name": "1.3.23",
    "ab": "2026-12-22",
-   "text": "Neu: die Funktionsprüfung als eigener Schritt, auch im Protokoll. Dazu Überblick über Fälliges."
+   "text": "Neue Einführung mit echten Bildern aus der App; Geräteformular mit Foto vom Typenschild."
   }
  },
  "com.kfzdex.app": {
@@ -82,10 +82,10 @@
  },
  "com.safedex.app": {
   "android": {
-   "code": 50,
-   "name": "1.0.24",
+   "code": 51,
+   "name": "1.0.25",
    "ab": "2026-12-22",
-   "text": "Nach der Unterschrift den Nachweis direkt als PDF teilen; ohne Netz wird gespeichert und später übertragen."
+   "text": "Klemmt eine Ansicht, lädt „Erneut versuchen“ sie neu; Nachweis-PDF übersichtlicher."
   }
  },
  "com.craftlog.app": {
