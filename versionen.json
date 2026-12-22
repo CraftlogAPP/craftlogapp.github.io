@@ -1,11 +1,11 @@
 {
  "com.winterdex.app": {
   "android": {
-   "code": 81,
-   "name": "1.1.7",
+   "code": 82,
+   "name": "1.1.8",
    "ab": "2026-12-22",
    "wichtig": true,
-   "text": "Behoben: Ausklappbare Bereiche öffnen sich wieder. Neu ab 23.12.: eine Woche Pro gratis als Weihnachtsgeschenk."
+   "text": "Behoben: Ausklappbare Bereiche öffnen sich wieder. Mitteilungen klarer. Ab 23.12.: eine Woche Pro gratis."
   }
  },
  "com.leiterdex.app": {
