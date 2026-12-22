@@ -9,66 +9,66 @@
  },
  "com.leiterdex.app": {
   "android": {
-   "code": 36,
-   "name": "1.3.23",
-   "ab": "2026-12-21",
-   "text": "Hinweis, wenn eine besondere Prüfung bald fällig ist; Team-Seite auch ohne Netz; seltener Absturz behoben."
+   "code": 37,
+   "name": "1.3.24",
+   "ab": "2026-12-22",
+   "text": "Nach dem Speichern alles auf einer Karte, Zeichnungen je Prüfpunkt, Bestand auf der Startseite."
   }
  },
  "com.feuerdex.app": {
   "android": {
-   "code": 34,
-   "name": "1.3.22",
-   "ab": "2026-12-21",
-   "text": "Hinweis, wenn eine besondere Prüfung bald fällig ist; Team-Seite auch ohne Netz; seltener Absturz behoben."
+   "code": 35,
+   "name": "1.3.23",
+   "ab": "2026-12-22",
+   "text": "Nach dem Speichern alles auf einer Karte, Zeichnungen je Prüfpunkt, Bestand auf der Startseite."
   }
  },
  "com.geruestdex.app": {
   "android": {
-   "code": 34,
-   "name": "1.3.22",
-   "ab": "2026-12-21",
-   "text": "Hinweis, wenn eine besondere Prüfung bald fällig ist; Team-Seite auch ohne Netz; seltener Absturz behoben."
+   "code": 35,
+   "name": "1.3.23",
+   "ab": "2026-12-22",
+   "text": "Neu: QR-Etiketten je Baustelle, Scannen öffnet die Prüfung. Dazu Zeichnungen je Prüfpunkt."
   }
  },
  "com.toredex.app": {
   "android": {
-   "code": 37,
-   "name": "1.3.22",
-   "ab": "2026-12-21",
-   "text": "Hinweis, wenn eine besondere Prüfung bald fällig ist; Team-Seite auch ohne Netz; seltener Absturz behoben."
+   "code": 38,
+   "name": "1.3.23",
+   "ab": "2026-12-22",
+   "text": "Nach dem Speichern alles auf einer Karte, Zeichnungen je Prüfpunkt, Bestand auf der Startseite."
   }
  },
  "com.gurtdex.app": {
   "android": {
-   "code": 35,
-   "name": "1.3.22",
-   "ab": "2026-12-21",
-   "text": "Hinweis, wenn eine besondere Prüfung bald fällig ist; Team-Seite auch ohne Netz; seltener Absturz behoben."
+   "code": 36,
+   "name": "1.3.23",
+   "ab": "2026-12-22",
+   "text": "Nach dem Speichern alles auf einer Karte, Zeichnungen je Prüfpunkt, Bestand auf der Startseite."
   }
  },
  "com.regaldex.app": {
   "android": {
-   "code": 35,
-   "name": "1.3.22",
-   "ab": "2026-12-21",
-   "text": "Hinweis, wenn eine besondere Prüfung bald fällig ist; Team-Seite auch ohne Netz; seltener Absturz behoben."
+   "code": 36,
+   "name": "1.3.23",
+   "ab": "2026-12-22",
+   "text": "Neu: QR-Etiketten je Lager, Scannen öffnet die Prüfung. Dazu Zeichnungen je Prüfpunkt."
   }
  },
  "com.spieldex.app": {
   "android": {
-   "code": 35,
-   "name": "1.3.23",
-   "ab": "2026-12-21",
-   "text": "Frist-Zeilen öffnen die fällige Kontrolle direkt; Team-Seite auch ohne Netz; seltener Absturz behoben."
+   "code": 36,
+   "name": "1.3.24",
+   "ab": "2026-12-22",
+   "text": "Nach dem Speichern alles auf einer Karte, Zeichnungen je Prüfpunkt, Bestand auf der Startseite."
   }
  },
  "de.pruefdex.app": {
   "android": {
-   "code": 54,
-   "name": "1.3.21",
-   "ab": "2026-12-21",
-   "text": "Team-Seite zeigt ohne Netz den letzten Stand; seltener Absturz beim Zurückgehen behoben."
+   "code": 55,
+   "name": "1.3.22",
+   "ab": "2026-12-22",
+   "text": "Neu: die Funktionsprüfung als eigener Schritt, auch im Protokoll. Dazu Überblick über Fälliges."
   }
  },
  "com.kfzdex.app": {
@@ -81,11 +81,10 @@
  },
  "com.safedex.app": {
   "android": {
-   "code": 49,
-   "name": "1.0.23",
-   "ab": "2026-12-14",
-   "wichtig": true,
-   "text": "Gefährdungsbeurteilungen öffnen auch ohne Netz, die Unterschrift ist gut sichtbar."
+   "code": 50,
+   "name": "1.0.24",
+   "ab": "2026-12-22",
+   "text": "Nach der Unterschrift den Nachweis direkt als PDF teilen; ohne Netz wird gespeichert und später übertragen."
   }
  },
  "com.craftlog.app": {
@@ -146,10 +145,10 @@
  },
  "com.objektdex.app": {
   "android": {
-   "code": 22,
-   "name": "1.1.1",
+   "code": 23,
+   "name": "1.1.2",
    "ab": "2026-12-22",
-   "text": "Neu: die Einführung als PDF in 14 Sprachen unter Mehr → Hilfe; in der Einführung wird nichts mehr abgeschnitten."
+   "text": "Neu: die Einführung als PDF in 14 Sprachen unter Mehr → Hilfe. Knöpfe im dunklen Design besser lesbar, „Offen“ und „Überfällig“ klar unterscheidbar."
   }
  },
  "com.laufzettel.app": {
