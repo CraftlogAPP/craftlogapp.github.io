@@ -145,10 +145,10 @@
  },
  "com.objektdex.app": {
   "android": {
-   "code": 24,
-   "name": "1.1.3",
+   "code": 25,
+   "name": "1.1.4",
    "ab": "2026-12-22",
-   "text": "Neu: Mangel mit einem Tipp als PDF weiterleiten. PDF-Nachweise mit Objekt und Seitenzahl auf jeder Seite."
+   "text": "Mangel mit einem Tipp als PDF weiterleiten. „Heute“ zählt nachgeholte Leistungen jetzt richtig mit."
   }
  },
  "com.laufzettel.app": {
