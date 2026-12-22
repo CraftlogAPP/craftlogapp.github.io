@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="de" class="dxu dxu-fehler">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Seite nicht gefunden | Dexware</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#060A14" />
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" /><link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" /><link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png" /><link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
+  <link rel="stylesheet" href="/assets/seiten.css" />
+  <style>
+    .dxu-fehler body { min-height: 100svh; display: flex; flex-direction: column; }
+    .fehler { flex: 1; display: grid; align-content: center; justify-items: center; text-align: center; padding: 48px 20px 64px; }
+    .fehler .zahl { display: flex; align-items: center; gap: clamp(8px, 2vw, 22px); font-size: clamp(110px, 24vw, 240px); line-height: .9; font-weight: 780; letter-spacing: -.05em; color: color-mix(in oklab, var(--akz) 26%, var(--grund)); }
+    .fehler .zahl img { width: .74em; height: .74em; border-radius: .17em; box-shadow: 0 0 0 1px rgba(255,255,255,.14), 0 40px 90px -20px color-mix(in oklab, var(--akz) 80%, transparent); }
+    .fehler h1 { margin: 34px 0 0; font-size: clamp(28px, 4.4vw, 46px); }
+    .fehler p { margin: 14px 0 0; font-size: 17.5px; color: var(--text); max-width: 34em; }
+    .fehler .btn { display: inline-flex; align-items: center; min-height: 50px; padding: 0 26px; margin-top: 28px; font-size: 16px; text-decoration: none; }
+    .fehler nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 10px; margin-top: 34px; max-width: 760px; }
+    .fehler nav a { padding: 9px 16px; border-radius: 999px; border: 1px solid var(--linie); color: var(--tinte); font-size: 14.5px; text-decoration: none; transition: border-color .2s; }
+    .fehler nav a:hover { border-color: var(--akz-text); }
+    @media (prefers-reduced-motion: no-preference) { .fehler .zahl img { animation: schwebt 5s ease-in-out infinite; } @keyframes schwebt { 50% { transform: translateY(-10px) rotate(-3deg); } } }
+  </style>
+</head>
+<body>
+  <!-- dxu:kopf --><div class="dxu-top"><div class="dxu-in"><a class="dxu-brand" href="/"><img src="/assets/favicon-192.png" alt="" width="34" height="34" /><span>Dex<b>ware</b></span></a><nav class="dxu-nav" aria-label="Seiten"><a href="/#apps">Apps</a><a href="/ratgeber.html">Ratgeber</a></nav></div></div><!-- /dxu:kopf -->
+  <main class="fehler">
+    <div class="zahl" aria-hidden="true"><span>4</span><img src="/assets/favicon-192.png" alt="" width="180" height="180" /><span>4</span></div>
+    <h1>Diese Seite gibt es nicht.</h1>
+    <p>Vielleicht wurde sie verschoben oder die Adresse ist vertippt.</p>
+    <a class="btn" href="/">Zur Startseite</a>
+  </main>
+</body>
+</html>
