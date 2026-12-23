@@ -129,10 +129,10 @@
  },
  "com.mietzeuge.app": {
   "android": {
-   "code": 23,
-   "name": "1.0.20",
+   "code": 24,
+   "name": "1.0.21",
    "ab": "2026-12-23",
-   "text": "Rückfragen unten mit großen Knöpfen; klemmt eine Ansicht, lädt „Erneut versuchen“ sie neu."
+   "text": "Der Brief zur Kaution passt jetzt zu deiner Art der Kaution: Geld, Sparbuch, Bürgschaft oder Versicherung."
   }
  },
  "com.hausdex.app": {
@@ -154,10 +154,10 @@
  },
  "com.laufzettel.app": {
   "android": {
-   "code": 19,
-   "name": "1.0.18",
+   "code": 20,
+   "name": "1.0.19",
    "ab": "2026-12-23",
-   "text": "Rückfragen unten mit großen Knöpfen; klemmt eine Ansicht, lädt „Erneut versuchen“ sie neu."
+   "text": "Zeiterfassung: Laufzettel fragt jetzt nach dem Land deines Betriebs. Danach richten sich Pausen-Hinweise und Feiertage."
   }
  },
  "com.wechselzeit.app": {
