@@ -90,6 +90,8 @@
         <select id="kfApp" name="app" required aria-describedby="kfAppFehler">
         <option value="">Bitte auswählen</option>
         <option value="dexware">Dexware Prüf-Paket</option>
+        <option value="ganzjahr">Ganzjahres-Paket (WinterDex + ObjektDex)</option>
+        <option value="aussen">Außenanlagen-Paket (SpielDex + BaumDex)</option>
         <option value="installateurdex">AngebotDex Pro oder Team</option>
         <option value="baumdex">BaumDex Pro</option>
         <option value="craftdex">CraftDex Pro</option>
@@ -171,7 +173,7 @@
       <button class="knopf leise" type="button" id="ergDatei">Als Textdatei speichern</button>
     </div>
     <h3>Wie geht es weiter?</h3>
-    <p>Wir kündigen dein Abo bei Paddle, unserem Vertriebspartner und Verkäufer im Browser. Paddle schickt dir dazu eine eigene Bestätigung mit dem genauen Enddatum. Bis dahin bleibt dein Tarif aktiv; danach gilt wieder die Gratis-Version.</p>
+    <p>Wir kündigen dein Abo bei Paddle, unserem Vertriebspartner und Verkäufer im Browser. Paddle schickt dir dazu eine eigene Bestätigung mit dem genauen Enddatum. Bis dahin bleibt dein Tarif aktiv.</p>
     <p>Hast du in der App über Google Play oder Apple gekauft? Ein solches Abo kündigst du in den Abo-Einstellungen des Stores (Google Play: Zahlungen &amp; Abos → Abos; iPhone: Einstellungen → dein Name → Abonnements). Fragen: <a href="mailto:support@dexware.app">support@dexware.app</a>.</p>
   </section>
 
@@ -204,6 +206,8 @@
   var START = Date.now();
   var PRODUKT = {
     dexware: ["Dexware Prüf-Paket", "pro"],
+    ganzjahr: ["Ganzjahres-Paket (WinterDex + ObjektDex)", "pro"],
+    aussen: ["Außenanlagen-Paket (SpielDex + BaumDex)", "pro"],
     installateurdex: ["AngebotDex Pro oder Team", "pro"],
     baumdex: ["BaumDex Pro", "pro"],
     craftdex: ["CraftDex Pro", "pro"],

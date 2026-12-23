@@ -114,6 +114,8 @@
         <select id="kfApp" name="app" required aria-describedby="kfAppFehler">
         <option value="">Maak een keuze</option>
         <option value="dexware">Dexware Keuringspakket</option>
+        <option value="ganzjahr">Jaarrondpakket (WinterDex + ObjektDex)</option>
+        <option value="aussen">Buitenterreinpakket (SpielDex + BaumDex)</option>
         <option value="installateurdex">AngebotDex Pro of Team</option>
         <option value="baumdex">BaumDex Pro</option>
         <option value="craftdex">CraftDex Pro</option>
@@ -195,7 +197,7 @@
       <button class="knopf leise" type="button" id="ergDatei">Opslaan als tekstbestand</button>
     </div>
     <h3>Hoe gaat het verder?</h3>
-    <p>We zeggen je abonnement op bij Paddle, onze verkooppartner en verkoper in de browser. Paddle stuurt je daarover een eigen bevestiging met de exacte einddatum. Tot dan blijft je pakket actief; daarna geldt weer de gratis versie.</p>
+    <p>We zeggen je abonnement op bij Paddle, onze verkooppartner en verkoper in de browser. Paddle stuurt je daarover een eigen bevestiging met de exacte einddatum. Tot dan blijft je pakket actief.</p>
     <p>Heb je in de app via Google Play of Apple gekocht? Zo’n abonnement zeg je op in de abonnementsinstellingen van de store (Google Play: Betalingen en abonnementen → Abonnementen; iPhone: Instellingen → je naam → Abonnementen). Vragen: <a href="mailto:support@dexware.app">support@dexware.app</a>.</p>
   </section>
 
@@ -232,8 +234,8 @@
   var START = Date.now();
   var $ = function (id) { return document.getElementById(id); };
   // Contract key and German product name (as the server writes it) per app; the shown name comes from the list on the page
-  var BASIS = {"dexware":"pro","installateurdex":"pro","baumdex":"pro","craftdex":"pro","dokudex":"pro","feuerdex":"pro","geruestdex":"pro","gurtdex":"pro","hebedex":"pro","kfzdex":"pro","laufzettel":"pro","leiterdex":"pro","pruefdex":"pro","regaldex":"pro","schutzdex":"pro","spieldex":"pro","toredex":"pro","tourdex":"pro","wechselzeit":"familie_pro","winterdex":"pro"};
-  var NAME_DE = {"dexware":"Dexware Prüf-Paket","installateurdex":"AngebotDex Pro oder Team","baumdex":"BaumDex Pro","craftdex":"CraftDex Pro","dokudex":"DokuDex Pro","feuerdex":"FeuerDex Pro oder Team","geruestdex":"GerüstDex Pro oder Team","gurtdex":"GurtDex Pro oder Team","hebedex":"HebeDex Pro oder Team","kfzdex":"KfzDex Pro oder Team","laufzettel":"Laufzettel Team","leiterdex":"LeiterDex Pro oder Team","pruefdex":"PrüfDex Pro oder Team","regaldex":"RegalDex Pro oder Team","schutzdex":"SchutzDex Pro","spieldex":"SpielDex Pro oder Team","toredex":"ToreDex Pro oder Team","tourdex":"TourDex Pro","wechselzeit":"Wechselzeit Familie Pro","winterdex":"WinterDex Pro oder Team"};
+  var BASIS = {"dexware":"pro","ganzjahr":"pro","aussen":"pro","installateurdex":"pro","baumdex":"pro","craftdex":"pro","dokudex":"pro","feuerdex":"pro","geruestdex":"pro","gurtdex":"pro","hebedex":"pro","kfzdex":"pro","laufzettel":"pro","leiterdex":"pro","pruefdex":"pro","regaldex":"pro","schutzdex":"pro","spieldex":"pro","toredex":"pro","tourdex":"pro","wechselzeit":"familie_pro","winterdex":"pro"};
+  var NAME_DE = {"dexware":"Dexware Prüf-Paket","ganzjahr":"Ganzjahres-Paket (WinterDex + ObjektDex)","aussen":"Außenanlagen-Paket (SpielDex + BaumDex)","installateurdex":"AngebotDex Pro oder Team","baumdex":"BaumDex Pro","craftdex":"CraftDex Pro","dokudex":"DokuDex Pro","feuerdex":"FeuerDex Pro oder Team","geruestdex":"GerüstDex Pro oder Team","gurtdex":"GurtDex Pro oder Team","hebedex":"HebeDex Pro oder Team","kfzdex":"KfzDex Pro oder Team","laufzettel":"Laufzettel Team","leiterdex":"LeiterDex Pro oder Team","pruefdex":"PrüfDex Pro oder Team","regaldex":"RegalDex Pro oder Team","schutzdex":"SchutzDex Pro","spieldex":"SpielDex Pro oder Team","toredex":"ToreDex Pro oder Team","tourdex":"TourDex Pro","wechselzeit":"Wechselzeit Familie Pro","winterdex":"WinterDex Pro oder Team"};
   var PRODUKT = {};
   Object.keys(BASIS).forEach(function (k) {
     var o = $('kfApp') && $('kfApp').querySelector('option[value="' + k + '"]');

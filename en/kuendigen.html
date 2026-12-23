@@ -114,6 +114,8 @@
         <select id="kfApp" name="app" required aria-describedby="kfAppFehler">
         <option value="">Please select</option>
         <option value="dexware">Dexware inspection bundle</option>
+        <option value="ganzjahr">Year-round bundle (WinterDex + ObjektDex)</option>
+        <option value="aussen">Outdoor facilities bundle (SpielDex + BaumDex)</option>
         <option value="installateurdex">AngebotDex Pro or Team</option>
         <option value="baumdex">BaumDex Pro</option>
         <option value="craftdex">CraftDex Pro</option>
@@ -195,7 +197,7 @@
       <button class="knopf leise" type="button" id="ergDatei">Save as text file</button>
     </div>
     <h3>What happens next?</h3>
-    <p>We cancel your subscription with Paddle, our sales partner and the seller in the browser. Paddle will send you a separate confirmation of this with the exact end date. Until then, your plan remains active; after that, the free version applies again.</p>
+    <p>We cancel your subscription with Paddle, our sales partner and the seller in the browser. Paddle will send you a separate confirmation of this with the exact end date. Until then, your plan remains active.</p>
     <p>Did you buy in the app via Google Play or Apple? You cancel such a subscription in the store’s subscription settings (Google Play: Payments &amp; subscriptions → Subscriptions; iPhone: Settings → your name → Subscriptions). Questions: <a href="mailto:support@dexware.app">support@dexware.app</a>.</p>
   </section>
 
@@ -232,8 +234,8 @@
   var START = Date.now();
   var $ = function (id) { return document.getElementById(id); };
   // Contract key and German product name (as the server writes it) per app; the shown name comes from the list on the page
-  var BASIS = {"dexware":"pro","installateurdex":"pro","baumdex":"pro","craftdex":"pro","dokudex":"pro","feuerdex":"pro","geruestdex":"pro","gurtdex":"pro","hebedex":"pro","kfzdex":"pro","laufzettel":"pro","leiterdex":"pro","pruefdex":"pro","regaldex":"pro","schutzdex":"pro","spieldex":"pro","toredex":"pro","tourdex":"pro","wechselzeit":"familie_pro","winterdex":"pro"};
-  var NAME_DE = {"dexware":"Dexware Prüf-Paket","installateurdex":"AngebotDex Pro oder Team","baumdex":"BaumDex Pro","craftdex":"CraftDex Pro","dokudex":"DokuDex Pro","feuerdex":"FeuerDex Pro oder Team","geruestdex":"GerüstDex Pro oder Team","gurtdex":"GurtDex Pro oder Team","hebedex":"HebeDex Pro oder Team","kfzdex":"KfzDex Pro oder Team","laufzettel":"Laufzettel Team","leiterdex":"LeiterDex Pro oder Team","pruefdex":"PrüfDex Pro oder Team","regaldex":"RegalDex Pro oder Team","schutzdex":"SchutzDex Pro","spieldex":"SpielDex Pro oder Team","toredex":"ToreDex Pro oder Team","tourdex":"TourDex Pro","wechselzeit":"Wechselzeit Familie Pro","winterdex":"WinterDex Pro oder Team"};
+  var BASIS = {"dexware":"pro","ganzjahr":"pro","aussen":"pro","installateurdex":"pro","baumdex":"pro","craftdex":"pro","dokudex":"pro","feuerdex":"pro","geruestdex":"pro","gurtdex":"pro","hebedex":"pro","kfzdex":"pro","laufzettel":"pro","leiterdex":"pro","pruefdex":"pro","regaldex":"pro","schutzdex":"pro","spieldex":"pro","toredex":"pro","tourdex":"pro","wechselzeit":"familie_pro","winterdex":"pro"};
+  var NAME_DE = {"dexware":"Dexware Prüf-Paket","ganzjahr":"Ganzjahres-Paket (WinterDex + ObjektDex)","aussen":"Außenanlagen-Paket (SpielDex + BaumDex)","installateurdex":"AngebotDex Pro oder Team","baumdex":"BaumDex Pro","craftdex":"CraftDex Pro","dokudex":"DokuDex Pro","feuerdex":"FeuerDex Pro oder Team","geruestdex":"GerüstDex Pro oder Team","gurtdex":"GurtDex Pro oder Team","hebedex":"HebeDex Pro oder Team","kfzdex":"KfzDex Pro oder Team","laufzettel":"Laufzettel Team","leiterdex":"LeiterDex Pro oder Team","pruefdex":"PrüfDex Pro oder Team","regaldex":"RegalDex Pro oder Team","schutzdex":"SchutzDex Pro","spieldex":"SpielDex Pro oder Team","toredex":"ToreDex Pro oder Team","tourdex":"TourDex Pro","wechselzeit":"Wechselzeit Familie Pro","winterdex":"WinterDex Pro oder Team"};
   var PRODUKT = {};
   Object.keys(BASIS).forEach(function (k) {
     var o = $('kfApp') && $('kfApp').querySelector('option[value="' + k + '"]');

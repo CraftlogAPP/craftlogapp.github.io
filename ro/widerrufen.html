@@ -114,6 +114,8 @@
         <select id="kfApp" name="app" required aria-describedby="kfAppFehler">
         <option value="">Selectați</option>
         <option value="dexware">Pachet Inspecții Dexware</option>
+        <option value="ganzjahr">Pachetul pe tot anul (WinterDex + ObjektDex)</option>
+        <option value="aussen">Pachet Spații exterioare (SpielDex + BaumDex)</option>
         <option value="installateurdex">AngebotDex Pro sau Team</option>
         <option value="baumdex">BaumDex Pro</option>
         <option value="craftdex">CraftDex Pro</option>
@@ -210,8 +212,8 @@
   var START = Date.now();
   var $ = function (id) { return document.getElementById(id); };
   // Contract key and German product name (as the server writes it) per app; the shown name comes from the list on the page
-  var BASIS = {"dexware":"pro","installateurdex":"pro","baumdex":"pro","craftdex":"pro","dokudex":"pro","feuerdex":"pro","geruestdex":"pro","gurtdex":"pro","hebedex":"pro","kfzdex":"pro","laufzettel":"pro","leiterdex":"pro","pruefdex":"pro","regaldex":"pro","schutzdex":"pro","spieldex":"pro","toredex":"pro","tourdex":"pro","wechselzeit":"familie_pro","winterdex":"pro"};
-  var NAME_DE = {"dexware":"Dexware Prüf-Paket","installateurdex":"AngebotDex Pro oder Team","baumdex":"BaumDex Pro","craftdex":"CraftDex Pro","dokudex":"DokuDex Pro","feuerdex":"FeuerDex Pro oder Team","geruestdex":"GerüstDex Pro oder Team","gurtdex":"GurtDex Pro oder Team","hebedex":"HebeDex Pro oder Team","kfzdex":"KfzDex Pro oder Team","laufzettel":"Laufzettel Team","leiterdex":"LeiterDex Pro oder Team","pruefdex":"PrüfDex Pro oder Team","regaldex":"RegalDex Pro oder Team","schutzdex":"SchutzDex Pro","spieldex":"SpielDex Pro oder Team","toredex":"ToreDex Pro oder Team","tourdex":"TourDex Pro","wechselzeit":"Wechselzeit Familie Pro","winterdex":"WinterDex Pro oder Team"};
+  var BASIS = {"dexware":"pro","ganzjahr":"pro","aussen":"pro","installateurdex":"pro","baumdex":"pro","craftdex":"pro","dokudex":"pro","feuerdex":"pro","geruestdex":"pro","gurtdex":"pro","hebedex":"pro","kfzdex":"pro","laufzettel":"pro","leiterdex":"pro","pruefdex":"pro","regaldex":"pro","schutzdex":"pro","spieldex":"pro","toredex":"pro","tourdex":"pro","wechselzeit":"familie_pro","winterdex":"pro"};
+  var NAME_DE = {"dexware":"Dexware Prüf-Paket","ganzjahr":"Ganzjahres-Paket (WinterDex + ObjektDex)","aussen":"Außenanlagen-Paket (SpielDex + BaumDex)","installateurdex":"AngebotDex Pro oder Team","baumdex":"BaumDex Pro","craftdex":"CraftDex Pro","dokudex":"DokuDex Pro","feuerdex":"FeuerDex Pro oder Team","geruestdex":"GerüstDex Pro oder Team","gurtdex":"GurtDex Pro oder Team","hebedex":"HebeDex Pro oder Team","kfzdex":"KfzDex Pro oder Team","laufzettel":"Laufzettel Team","leiterdex":"LeiterDex Pro oder Team","pruefdex":"PrüfDex Pro oder Team","regaldex":"RegalDex Pro oder Team","schutzdex":"SchutzDex Pro","spieldex":"SpielDex Pro oder Team","toredex":"ToreDex Pro oder Team","tourdex":"TourDex Pro","wechselzeit":"Wechselzeit Familie Pro","winterdex":"WinterDex Pro oder Team"};
   var PRODUKT = {};
   Object.keys(BASIS).forEach(function (k) {
     var o = $('kfApp') && $('kfApp').querySelector('option[value="' + k + '"]');
