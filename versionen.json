@@ -1,11 +1,11 @@
 {
  "com.winterdex.app": {
   "android": {
-   "code": 83,
-   "name": "1.1.9",
+   "code": 84,
+   "name": "1.1.10",
    "ab": "2026-12-23",
    "wichtig": false,
-   "text": "Der Speichern-Knopf ist immer zu sehen. Fehlt etwas, steht es am Feld. Bis 31.12.: eine Woche Pro gratis."
+   "text": "Das Weihnachtsgeschenk kommt jetzt direkt nach dem Update. Bis 31.12.: eine Woche Pro gratis."
   }
  },
  "com.leiterdex.app": {
