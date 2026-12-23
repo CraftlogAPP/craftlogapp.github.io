@@ -4,7 +4,6 @@
    "code": 84,
    "name": "1.1.10",
    "ab": "2026-12-23",
-   "wichtig": false,
    "text": "Das Weihnachtsgeschenk kommt jetzt direkt nach dem Update. Bis 31.12.: eine Woche Pro gratis."
   }
  },
@@ -138,10 +137,11 @@
  },
  "com.hausdex.app": {
   "android": {
-   "code": 21,
-   "name": "1.0.20",
+   "code": 22,
+   "name": "1.0.21",
    "ab": "2026-12-23",
-   "text": "Rückfragen unten mit großen Knöpfen; klemmt eine Ansicht, lädt „Erneut versuchen“ sie neu."
+   "wichtig": true,
+   "text": "Notfall-Karte: jetzt auch ohne Netz die richtigen Nummern für Österreich und die Schweiz."
   }
  },
  "com.objektdex.app": {
