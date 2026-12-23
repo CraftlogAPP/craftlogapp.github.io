@@ -1,11 +1,11 @@
 {
  "com.winterdex.app": {
   "android": {
-   "code": 82,
-   "name": "1.1.8",
-   "ab": "2026-12-22",
-   "wichtig": true,
-   "text": "Behoben: Ausklappbare Bereiche öffnen sich wieder. Mitteilungen klarer. Ab 23.12.: eine Woche Pro gratis."
+   "code": 83,
+   "name": "1.1.9",
+   "ab": "2026-12-23",
+   "wichtig": false,
+   "text": "Der Speichern-Knopf ist immer zu sehen. Fehlt etwas, steht es am Feld. Bis 31.12.: eine Woche Pro gratis."
   }
  },
  "com.leiterdex.app": {
