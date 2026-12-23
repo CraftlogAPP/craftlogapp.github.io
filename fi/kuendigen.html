@@ -271,7 +271,7 @@
   f.addEventListener('change', sichtbar);
   sichtbar();
   // Bundle of two apps: one contract that ends for both. Shown below the list because the name is cut off there on phones.
-  var PAKET = { ganzjahr: 'Yksi sopimus molemmille sovelluksille (WinterDex ja ObjektDex). Se päättyy molemmissa.', aussen: 'Yksi sopimus molemmille sovelluksille (SpielDex ja BaumDex). Se päättyy molemmissa.' };
+  var PAKET = { ganzjahr: 'Yksi sopimus molemmille sovelluksille (WinterDex ja ObjektDex). Se päättyy molempien osalta.', aussen: 'Yksi sopimus molemmille sovelluksille (SpielDex ja BaumDex). Se päättyy molempien osalta.' };
   function paketSatz() {
     var t = PAKET[$('kfApp').value] || '';
     $('kfPaket').textContent = t;

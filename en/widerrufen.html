@@ -249,7 +249,7 @@
   f.addEventListener('change', sichtbar);
   sichtbar();
   // Bundle of two apps: one contract that ends for both. Shown below the list because the name is cut off there on phones.
-  var PAKET = { ganzjahr: 'One contract for both apps, WinterDex and ObjektDex. It ends for both.', aussen: 'One contract for both apps, SpielDex and BaumDex. It ends for both.' };
+  var PAKET = { ganzjahr: 'One contract for both apps, WinterDex and ObjektDex. When it ends, it ends for both.', aussen: 'One contract for both apps, SpielDex and BaumDex. When it ends, it ends for both.' };
   function paketSatz() {
     var t = PAKET[$('kfApp').value] || '';
     $('kfPaket').textContent = t;
