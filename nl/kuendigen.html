@@ -111,7 +111,7 @@
       <legend>Contract *</legend>
       <div class="feld">
         <label for="kfApp">App of combipakket, in de browser gekocht</label>
-        <select id="kfApp" name="app" required aria-describedby="kfAppFehler">
+        <select id="kfApp" name="app" required aria-describedby="kfPaket kfAppFehler">
         <option value="">Maak een keuze</option>
         <option value="dexware">Dexware Keuringspakket</option>
         <option value="ganzjahr">Jaarrondpakket (WinterDex + ObjektDex)</option>
@@ -136,6 +136,7 @@
         <option value="wechselzeit">Wechselzeit Familie Pro</option>
         <option value="winterdex">WinterDex Pro of Team</option>
         </select>
+        <p class="hilfe" id="kfPaket" aria-live="polite" hidden></p>
         <p class="fehler" id="kfAppFehler" hidden>Kies de app of het combipakket.</p>
       </div>
       <fieldset id="fsLaufzeit">
@@ -269,6 +270,16 @@
   }
   f.addEventListener('change', sichtbar);
   sichtbar();
+  // Bundle of two apps: one contract that ends for both. Shown below the list because the name is cut off there on phones.
+  var PAKET = { ganzjahr: 'Eén contract voor beide apps, WinterDex en ObjektDex. Het eindigt voor beide.', aussen: 'Eén contract voor beide apps, SpielDex en BaumDex. Het eindigt voor beide.' };
+  function paketSatz() {
+    var t = PAKET[$('kfApp').value] || '';
+    $('kfPaket').textContent = t;
+    $('kfPaket').hidden = !t;
+  }
+  f.addEventListener('change', paketSatz);
+  window.addEventListener('pageshow', paketSatz);
+  paketSatz();
 
   function markiere(feld, fehlerId, falsch) {
     feld.setAttribute('aria-invalid', falsch ? 'true' : 'false');

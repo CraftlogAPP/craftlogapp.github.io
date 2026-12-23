@@ -111,7 +111,7 @@
       <legend>Umowa *</legend>
       <div class="feld">
         <label for="kfApp">Aplikacja lub pakiet, kupione w przeglądarce</label>
-        <select id="kfApp" name="app" required aria-describedby="kfAppFehler">
+        <select id="kfApp" name="app" required aria-describedby="kfPaket kfAppFehler">
         <option value="">Wybierz</option>
         <option value="dexware">Pakiet kontrolny Dexware</option>
         <option value="ganzjahr">Pakiet całoroczny (WinterDex + ObjektDex)</option>
@@ -136,6 +136,7 @@
         <option value="wechselzeit">Wechselzeit Familie Pro</option>
         <option value="winterdex">WinterDex Pro lub Team</option>
         </select>
+        <p class="hilfe" id="kfPaket" aria-live="polite" hidden></p>
         <p class="fehler" id="kfAppFehler" hidden>Wybierz aplikację lub pakiet.</p>
       </div>
       <fieldset id="fsLaufzeit">
@@ -247,6 +248,16 @@
   }
   f.addEventListener('change', sichtbar);
   sichtbar();
+  // Bundle of two apps: one contract that ends for both. Shown below the list because the name is cut off there on phones.
+  var PAKET = { ganzjahr: 'Jedna umowa na obie aplikacje: WinterDex i ObjektDex. Kończy się dla obu.', aussen: 'Jedna umowa na obie aplikacje: SpielDex i BaumDex. Kończy się dla obu.' };
+  function paketSatz() {
+    var t = PAKET[$('kfApp').value] || '';
+    $('kfPaket').textContent = t;
+    $('kfPaket').hidden = !t;
+  }
+  f.addEventListener('change', paketSatz);
+  window.addEventListener('pageshow', paketSatz);
+  paketSatz();
 
   function markiere(feld, fehlerId, falsch) {
     feld.setAttribute('aria-invalid', falsch ? 'true' : 'false');
