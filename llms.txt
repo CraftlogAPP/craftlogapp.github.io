@@ -67,7 +67,7 @@ Für Hausbesitzer und Mieter.
 
 Angebote, Aufträge im Team, Projekte, Fahrtenbuch und Dokumente.
 
-- [TourDex](https://tourdex.dexware.app/): Automatisches Fahrtenbuch mit KI-Kategorisierung und PDF für deine Steuerunterlagen. Bei Google Play. Pro 4,99 € im Monat oder 49,99 € im Jahr.
+- [TourDex](https://tourdex.dexware.app/): Automatisches Fahrtenbuch per GPS und PDF für deine Steuerunterlagen. Bei Google Play. Pro 4,99 € im Monat oder 49,99 € im Jahr.
 - [DokuDex](https://dokudex.dexware.app/): Dokumente & KI: Dokumente scannen und per KI verstehen — mit Fristen-Erinnerung. Bei Google Play. Pro 3,99 € im Monat oder 29,99 € im Jahr.
 - [CraftDex](https://craftdex.dexware.app/): Projekt-Doku: Projekt-Tagebuch für Handwerk und Hobby — Schritte, Fotos, Stunden, Kosten. Bei Google Play. Pro 4,99 € im Monat oder 49,99 € im Jahr.
 - [AngebotDex](https://installateurdex.dexware.app/): KI-Angebote: Angebot einsprechen – mit deinen Preisen und deinem Logo. Dazu Wartungsprotokoll per Diktat und QR-Anlagenpass. Bei Google Play. Pro 9,99 € im Monat oder 99,99 € im Jahr.
