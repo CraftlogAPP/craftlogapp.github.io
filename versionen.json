@@ -74,10 +74,10 @@
  },
  "com.kfzdex.app": {
   "android": {
-   "code": 42,
-   "name": "1.1.21",
-   "ab": "2026-12-21",
-   "text": "Ein seltener Absturz beim Zurückgehen zwischen zwei Seiten ist behoben."
+   "code": 43,
+   "name": "1.1.22",
+   "ab": "2026-12-23",
+   "text": "Neu: Anzeige Dunkel, Hell oder wie das Handy; erste Prüfung direkt aus dem leeren Verlauf."
   }
  },
  "com.safedex.app": {
@@ -90,26 +90,26 @@
  },
  "com.craftlog.app": {
   "android": {
-   "code": 50,
-   "name": "1.1.21",
-   "ab": "2026-12-14",
-   "text": "Klarere Wörter, Datum per Knopf und aufgeräumte Einstellungen."
+   "code": 51,
+   "name": "1.1.22",
+   "ab": "2026-12-23",
+   "text": "Neues App-Symbol; neu: Anzeige Dunkel, Hell oder wie das Handy."
   }
  },
  "com.archio.app": {
   "android": {
-   "code": 52,
-   "name": "1.0.20",
-   "ab": "2026-12-14",
-   "text": "Klarere Wörter, einfarbige Symbole und eine aufgeräumte „Mehr“-Seite."
+   "code": 53,
+   "name": "1.0.21",
+   "ab": "2026-12-23",
+   "text": "Neu: Anzeige Dunkel, Hell oder wie das Handy; mehr Kontrast und größere Tippflächen."
   }
  },
  "com.routelog.app": {
   "android": {
-   "code": 66,
-   "name": "1.1.20",
-   "ab": "2026-12-14",
-   "text": "Tag per Knopf wählen, ruhigere Übersicht und eine aufgeräumte „Mehr“-Seite."
+   "code": 67,
+   "name": "1.1.21",
+   "ab": "2026-12-23",
+   "text": "Neu: Hinweis auf fehlende Fahrten laut Tacho; Anzeige Dunkel, Hell oder wie das Handy."
   }
  },
  "com.hebedex.app": {
@@ -122,10 +122,10 @@
  },
  "com.installateurdex.app": {
   "android": {
-   "code": 30,
-   "name": "1.0.29",
-   "ab": "2026-12-21",
-   "text": "Team-Seite zeigt ohne Netz den letzten Stand; seltener Absturz beim Zurückgehen behoben."
+   "code": 31,
+   "name": "1.0.30",
+   "ab": "2026-12-23",
+   "text": "Rückfragen unten mit großen Knöpfen; mehr Kontrast, Reiter unten wieder ganz sichtbar."
   }
  },
  "com.mietzeuge.app": {
@@ -170,10 +170,10 @@
  },
  "com.baumdex.app": {
   "android": {
-   "code": 40,
-   "name": "1.2.3",
-   "ab": "2026-12-16",
-   "text": "Die Karte zeigt beim Öffnen zuverlässig deine Bäume und springt nicht mehr an einen falschen Ort."
+   "code": 41,
+   "name": "1.2.4",
+   "ab": "2026-12-23",
+   "text": "Klare Hinweise, wenn Standort, Foto oder Speichern nicht klappt; Rückfragen mit großen Knöpfen."
   }
  }
 }
