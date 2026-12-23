@@ -146,10 +146,10 @@
  },
  "com.objektdex.app": {
   "android": {
-   "code": 26,
-   "name": "1.1.5",
-   "ab": "2026-12-22",
-   "text": "Ruhigere Optik, besser lesbar im hellen Design und klarere Texte beim Einlösen eines Codes."
+   "code": 27,
+   "name": "1.1.6",
+   "ab": "2026-12-23",
+   "text": "Leichter starten: In Österreich und der Schweiz ist dein Land schon vorgewählt, und aus der Demo geht es direkt zum eigenen Betrieb."
   }
  },
  "com.laufzettel.app": {
