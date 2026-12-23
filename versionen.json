@@ -146,10 +146,10 @@
  },
  "com.objektdex.app": {
   "android": {
-   "code": 27,
-   "name": "1.1.6",
+   "code": 28,
+   "name": "1.1.7",
    "ab": "2026-12-23",
-   "text": "Leichter starten: In Österreich und der Schweiz ist dein Land schon vorgewählt, und aus der Demo geht es direkt zum eigenen Betrieb."
+   "text": "„Dokumentiert von“ merkt sich deinen Namen: einmal eingetragen, steht er beim nächsten Einsatz schon da."
   }
  },
  "com.laufzettel.app": {
