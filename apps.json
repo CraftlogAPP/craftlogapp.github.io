@@ -240,7 +240,7 @@
   {
    "id": "pruefpaket",
    "name": "Prüf-Paket",
-   "nameEn": "Inspection package",
+   "nameEn": "Inspection bundle",
    "de": "Alle 9 Prüf-Apps mit einem Abo",
    "en": "All 9 inspection apps, one subscription",
    "jahr": "199,99 €",
@@ -259,7 +259,7 @@
    "status": "live",
    "kauf": "play",
    "kaufDe": "Prüf-App laden, anmelden und unter „Pro“ das Prüf-Paket wählen – es gilt dann in allen Prüf-Apps.",
-   "kaufEn": "Get an inspection app, sign in and choose the inspection package under “Pro” – it then applies in all inspection apps.",
+   "kaufEn": "Get an inspection app, sign in and choose the inspection bundle under “Pro” – it then applies in all inspection apps.",
    "apps": [
     {
      "id": "pruefdex",
@@ -338,7 +338,7 @@
   {
    "id": "aussenanlagen",
    "name": "Außenanlagen-Paket",
-   "nameEn": "Outdoor package",
+   "nameEn": "Outdoor bundle",
    "de": "Spielplätze und Bäume mit einem Abo",
    "en": "Playgrounds and trees, one subscription",
    "jahr": "119,99 €",
@@ -357,7 +357,7 @@
    "status": "live",
    "kauf": "play",
    "kaufDe": "In SpielDex oder BaumDex unter „Pro“ das Paket wählen.",
-   "kaufEn": "Choose the package under “Pro” in SpielDex or BaumDex.",
+   "kaufEn": "Choose the bundle under “Pro” in SpielDex or BaumDex.",
    "apps": [
     {
      "id": "spieldex",
@@ -380,7 +380,7 @@
   {
    "id": "ganzjahr",
    "name": "Ganzjahres-Paket",
-   "nameEn": "Year-round package",
+   "nameEn": "Year-round bundle",
    "de": "Winterdienst und Sommer-Betreuung mit einem Abo",
    "en": "Winter service and summer caretaking, one subscription",
    "jahr": "119,99 €",
@@ -399,7 +399,7 @@
    "status": "live",
    "kauf": "play",
    "kaufDe": "In WinterDex oder ObjektDex unter „Pro“ das Ganzjahres-Paket wählen.",
-   "kaufEn": "Choose the year-round package under “Pro” in WinterDex or ObjektDex.",
+   "kaufEn": "Choose the year-round bundle under “Pro” in WinterDex or ObjektDex.",
    "apps": [
     {
      "id": "winterdex",
