@@ -73,10 +73,10 @@
  },
  "com.kfzdex.app": {
   "android": {
-   "code": 43,
-   "name": "1.1.22",
-   "ab": "2026-12-23",
-   "text": "Neu: Anzeige Dunkel, Hell oder wie das Handy; erste Prüfung direkt aus dem leeren Verlauf."
+   "code": 44,
+   "name": "1.1.23",
+   "ab": "2026-12-24",
+   "text": "Neu: Quellen zu den Vorschriften direkt in der App. Prüfungen und Kontrollen zeigen, wann sie wieder fällig sind."
   }
  },
  "com.safedex.app": {
@@ -89,10 +89,10 @@
  },
  "com.craftlog.app": {
   "android": {
-   "code": 51,
-   "name": "1.1.22",
-   "ab": "2026-12-23",
-   "text": "Neues App-Symbol; neu: Anzeige Dunkel, Hell oder wie das Handy."
+   "code": 52,
+   "name": "1.1.23",
+   "ab": "2026-12-24",
+   "text": "Stabiler: Ein Absturz beim Wechseln zwischen Seiten ist behoben."
   }
  },
  "com.archio.app": {
