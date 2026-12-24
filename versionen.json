@@ -121,10 +121,10 @@
  },
  "com.installateurdex.app": {
   "android": {
-   "code": 33,
-   "name": "1.0.32",
+   "code": 35,
+   "name": "1.0.34",
    "ab": "2026-12-24",
-   "text": "Am Schalter fürs Kundenportal steht jetzt genau, was dein Kunde sieht, auch Einsatzfotos und seine Unterschrift."
+   "text": "Behoben: Beim Weiterbearbeiten eines Angebots oder einer Rechnung stand bei der Summe manchmal „NaN €“ statt des Betrags."
   }
  },
  "com.mietzeuge.app": {
