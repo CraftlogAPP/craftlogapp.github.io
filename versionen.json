@@ -121,10 +121,10 @@
  },
  "com.installateurdex.app": {
   "android": {
-   "code": 32,
-   "name": "1.0.31",
-   "ab": "2026-12-23",
-   "text": "Neu: „Beispiel-Angebot ansehen“ zeigt ein fertiges Angebot als PDF. Dazu klarere Hinweise zur E-Rechnung ab 2027."
+   "code": 33,
+   "name": "1.0.32",
+   "ab": "2026-12-24",
+   "text": "Am Schalter fürs Kundenportal steht jetzt genau, was dein Kunde sieht, auch Einsatzfotos und seine Unterschrift."
   }
  },
  "com.mietzeuge.app": {
