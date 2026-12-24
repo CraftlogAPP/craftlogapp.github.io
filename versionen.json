@@ -89,10 +89,10 @@
  },
  "com.craftlog.app": {
   "android": {
-   "code": 52,
-   "name": "1.1.23",
+   "code": 53,
+   "name": "1.1.24",
    "ab": "2026-12-24",
-   "text": "Stabiler: Ein Absturz beim Wechseln zwischen Seiten ist behoben."
+   "text": "Neu: Jetzt in 15 Sprachen. Die Sprache wählst du unter „Mehr“ → „Sprache“."
   }
  },
  "com.archio.app": {
