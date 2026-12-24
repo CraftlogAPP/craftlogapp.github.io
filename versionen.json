@@ -147,11 +147,11 @@
  },
  "com.objektdex.app": {
   "android": {
-   "code": 34,
-   "name": "1.1.13",
+   "code": 35,
+   "name": "1.1.14",
    "ab": "2026-12-24",
    "wichtig": true,
-   "text": "„Mangel melden“ speichert jetzt nur noch den Mangel. Bisher wurden die fälligen Leistungen dabei mit als erledigt gespeichert, wenn niemand die Häkchen entfernt hat."
+   "text": "„Mangel melden“ speichert nur noch den Mangel. In älteren Fassungen konnten fällige Leistungen dabei mit als erledigt gespeichert werden. Im Leistungsnachweis heißt so ein Eintrag jetzt „Mangel gemeldet“."
   }
  },
  "com.laufzettel.app": {
