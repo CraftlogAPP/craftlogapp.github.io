@@ -129,10 +129,10 @@
  },
  "com.mietzeuge.app": {
   "android": {
-   "code": 24,
-   "name": "1.0.21",
-   "ab": "2026-12-23",
-   "text": "Der Brief zur Kaution passt jetzt zu deiner Art der Kaution: Geld, Sparbuch, Bürgschaft oder Versicherung."
+   "code": 25,
+   "name": "1.0.22",
+   "ab": "2026-12-24",
+   "text": "Eingaben bleiben auch bei einer Störung am Server erhalten und gehen später von selbst raus."
   }
  },
  "com.hausdex.app": {
