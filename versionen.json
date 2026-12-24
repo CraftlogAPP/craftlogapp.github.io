@@ -57,10 +57,10 @@
  },
  "com.spieldex.app": {
   "android": {
-   "code": 37,
-   "name": "1.3.25",
-   "ab": "2026-12-22",
-   "text": "Neue Einführung mit echten Bildern aus der App; Bericht übersichtlicher, Farben kräftiger."
+   "code": 38,
+   "name": "1.3.26",
+   "ab": "2026-12-24",
+   "text": "Jetzt in 14 Sprachen. Ein Prüfpunkt auf „Mangel“ wird immer als offen eingetragen, auch ohne Beschreibung."
   }
  },
  "de.pruefdex.app": {
