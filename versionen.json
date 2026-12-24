@@ -146,10 +146,10 @@
  },
  "com.objektdex.app": {
   "android": {
-   "code": 29,
-   "name": "1.1.8",
-   "ab": "2026-12-23",
-   "text": "Dein Weihnachtsgeschenk ist da: Bis 31.12. bekommst du 1 Woche ObjektDex Pro gratis, ohne Abo."
+   "code": 30,
+   "name": "1.1.9",
+   "ab": "2026-12-24",
+   "text": "Neu: Abfuhrkalender. Lies die Datei vom Entsorger ein oder tippe die Tage an, dann erinnert dich die App ans Rausstellen. Bis 31.12. gibt es dazu 1 Woche Pro gratis."
   }
  },
  "com.laufzettel.app": {
