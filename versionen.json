@@ -146,10 +146,10 @@
  },
  "com.objektdex.app": {
   "android": {
-   "code": 31,
-   "name": "1.1.10",
+   "code": 32,
+   "name": "1.1.11",
    "ab": "2026-12-24",
-   "text": "Neu: Abfuhrkalender. Lies die Datei vom Entsorger ein oder tippe die Tage an, dann erinnert dich die App ans Rausstellen. Bis 31.12. gibt es dazu 1 Woche Pro gratis."
+   "text": "Abfuhrkalender: Wähle deine Feiertage (Deutschland, Österreich), dann überspringt „Am letzten Arbeitstag davor“ sie. Enden deine Termine bald, sagt es dir die App."
   }
  },
  "com.laufzettel.app": {
