@@ -146,10 +146,11 @@
  },
  "com.objektdex.app": {
   "android": {
-   "code": 33,
-   "name": "1.1.12",
+   "code": 34,
+   "name": "1.1.13",
    "ab": "2026-12-24",
-   "text": "Abfuhrkalender: Unter „Mehr“ kannst du jetzt den Link deines Entsorgers einfügen. Einmal pro Woche, wenn du „Heute“ öffnest, prüft die App, ob sich Termine geändert haben."
+   "wichtig": true,
+   "text": "„Mangel melden“ speichert jetzt nur noch den Mangel. Bisher wurden die fälligen Leistungen dabei mit als erledigt gespeichert, wenn niemand die Häkchen entfernt hat."
   }
  },
  "com.laufzettel.app": {
