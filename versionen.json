@@ -65,10 +65,10 @@
  },
  "de.pruefdex.app": {
   "android": {
-   "code": 59,
-   "name": "1.3.26",
+   "code": 60,
+   "name": "1.3.27",
    "ab": "2026-12-24",
-   "text": "Neu: Jetzt in 14 Sprachen. Die Sprache wählst du unter „Mehr“ → „Sprache“."
+   "text": "Behoben: „Bestanden“ schlägt die App nur noch vor, wenn ein Messwert gegen einen Grenzwert geprüft wurde. Dazu gibt es die App jetzt in 14 Sprachen."
   }
  },
  "com.kfzdex.app": {
