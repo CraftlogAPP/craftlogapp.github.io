@@ -121,10 +121,11 @@
  },
  "com.installateurdex.app": {
   "android": {
-   "code": 35,
-   "name": "1.0.34",
+   "code": 36,
+   "name": "1.0.35",
    "ab": "2026-12-24",
-   "text": "Behoben: Beim Weiterbearbeiten eines Angebots oder einer Rechnung stand bei der Summe manchmal „NaN €“ statt des Betrags."
+   "wichtig": true,
+   "text": "Wartungs-Erinnerungen kommen jetzt für alle Anlagen, auch wenn eine schon überfällig ist. Fehlt im Rechnungsentwurf ein Steuersatz oder das Land des Kunden, ergänzt die App beides passend zu deinem Betrieb."
   }
  },
  "com.mietzeuge.app": {
