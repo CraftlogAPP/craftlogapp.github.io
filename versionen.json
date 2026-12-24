@@ -146,8 +146,8 @@
  },
  "com.objektdex.app": {
   "android": {
-   "code": 30,
-   "name": "1.1.9",
+   "code": 31,
+   "name": "1.1.10",
    "ab": "2026-12-24",
    "text": "Neu: Abfuhrkalender. Lies die Datei vom Entsorger ein oder tippe die Tage an, dann erinnert dich die App ans Rausstellen. Bis 31.12. gibt es dazu 1 Woche Pro gratis."
   }
