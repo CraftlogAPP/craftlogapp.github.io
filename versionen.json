@@ -97,10 +97,10 @@
  },
  "com.archio.app": {
   "android": {
-   "code": 53,
-   "name": "1.0.21",
-   "ab": "2026-12-23",
-   "text": "Neu: Anzeige Dunkel, Hell oder wie das Handy; mehr Kontrast und größere Tippflächen."
+   "code": 54,
+   "name": "1.0.22",
+   "ab": "2026-12-24",
+   "text": "Neu: 14 Sprachen. Der Export enthält jetzt auch die Bilder deiner Dokumente. Vor dem Abmelden siehst du, was noch nicht online gesichert ist."
   }
  },
  "com.routelog.app": {
