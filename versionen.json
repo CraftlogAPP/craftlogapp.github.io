@@ -146,10 +146,10 @@
  },
  "com.objektdex.app": {
   "android": {
-   "code": 32,
-   "name": "1.1.11",
+   "code": 33,
+   "name": "1.1.12",
    "ab": "2026-12-24",
-   "text": "Abfuhrkalender: Wähle deine Feiertage (Deutschland, Österreich), dann überspringt „Am letzten Arbeitstag davor“ sie. Enden deine Termine bald, sagt es dir die App."
+   "text": "Abfuhrkalender: Unter „Mehr“ kannst du jetzt den Link deines Entsorgers einfügen. Einmal pro Woche, wenn du „Heute“ öffnest, prüft die App, ob sich Termine geändert haben."
   }
  },
  "com.laufzettel.app": {
