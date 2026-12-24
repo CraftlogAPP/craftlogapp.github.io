@@ -137,11 +137,10 @@
  },
  "com.hausdex.app": {
   "android": {
-   "code": 22,
-   "name": "1.0.21",
-   "ab": "2026-12-23",
-   "wichtig": true,
-   "text": "Notfall-Karte: jetzt auch ohne Netz die richtigen Nummern für Österreich und die Schweiz."
+   "code": 23,
+   "name": "1.0.22",
+   "ab": "2026-12-24",
+   "text": "Wichtig: Pflichtfristen hakst nur noch du selbst ab. Schau deine Fristen bitte einmal durch. Neu: 14 Sprachen, Auswahl in den Einstellungen."
   }
  },
  "com.objektdex.app": {
