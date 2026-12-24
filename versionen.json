@@ -73,10 +73,10 @@
  },
  "com.kfzdex.app": {
   "android": {
-   "code": 44,
-   "name": "1.1.23",
-   "ab": "2026-12-24",
-   "text": "Neu: Quellen zu den Vorschriften direkt in der App. Prüfungen und Kontrollen zeigen, wann sie wieder fällig sind."
+   "code": 45,
+   "name": "1.1.24",
+   "ab": "2026-12-25",
+   "text": "Jetzt in 14 Sprachen. Fahrzeuge mit Mängeln bleiben rot, bis eine neuere Prüfung bestanden ist."
   }
  },
  "com.safedex.app": {
