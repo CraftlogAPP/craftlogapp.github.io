@@ -105,10 +105,10 @@
  },
  "com.routelog.app": {
   "android": {
-   "code": 68,
-   "name": "1.1.22",
+   "code": 69,
+   "name": "1.1.23",
    "ab": "2026-12-24",
-   "text": "Neu: Jetzt in 14 Sprachen. Behoben: Mit mehreren Fahrzeugen lässt sich das Fahrtenbuch wieder als PDF erstellen."
+   "text": "Behoben: Änderst du die Adresse eines gespeicherten Ortes, rechnet TourDex die Kilometer nicht mehr mit dem alten Standort."
   }
  },
  "com.hebedex.app": {
