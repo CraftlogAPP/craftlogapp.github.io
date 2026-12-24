@@ -154,10 +154,10 @@
  },
  "com.laufzettel.app": {
   "android": {
-   "code": 20,
-   "name": "1.0.19",
-   "ab": "2026-12-23",
-   "text": "Zeiterfassung: Laufzettel fragt jetzt nach dem Land deines Betriebs. Danach richten sich Pausen-Hinweise und Feiertage."
+   "code": 21,
+   "name": "1.0.20",
+   "ab": "2026-12-24",
+   "text": "Neu: Jetzt in 14 Sprachen. Die Sprache wählst du unter „Mehr“ → „Einstellungen“ → „Sprache“."
   }
  },
  "com.wechselzeit.app": {
