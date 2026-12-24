@@ -162,10 +162,10 @@
  },
  "com.wechselzeit.app": {
   "android": {
-   "code": 21,
-   "name": "1.0.20",
-   "ab": "2026-12-23",
-   "text": "Reiter unten bleiben auch bei großer Schrift ganz lesbar, Umschalter im dunklen Design zeigen klar, was gewählt ist."
+   "code": 22,
+   "name": "1.0.21",
+   "ab": "2026-12-24",
+   "text": "Jetzt in 14 Sprachen. Jeder Elternteil stellt die Sprache unter „Mehr“ → „Einstellungen“ → „Sprache“ für sich ein."
   }
  },
  "com.baumdex.app": {
