@@ -121,11 +121,11 @@
  },
  "com.installateurdex.app": {
   "android": {
-   "code": 36,
-   "name": "1.0.35",
+   "code": 37,
+   "name": "1.0.36",
    "ab": "2026-12-24",
    "wichtig": true,
-   "text": "Wartungs-Erinnerungen kommen jetzt für alle Anlagen, auch wenn eine schon überfällig ist. Fehlt im Rechnungsentwurf ein Steuersatz oder das Land des Kunden, ergänzt die App beides passend zu deinem Betrieb."
+   "text": "Fehlt im Angebot der USt-Satz, gilt in der Rechnung jetzt der Satz deines Betriebs statt 0 %. Ein Hinweis nennt beide Summen. Preise über 1 Million € werden angenommen."
   }
  },
  "com.mietzeuge.app": {
