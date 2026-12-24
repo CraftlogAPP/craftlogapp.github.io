@@ -105,10 +105,10 @@
  },
  "com.routelog.app": {
   "android": {
-   "code": 67,
-   "name": "1.1.21",
-   "ab": "2026-12-23",
-   "text": "Neu: Hinweis auf fehlende Fahrten laut Tacho; Anzeige Dunkel, Hell oder wie das Handy."
+   "code": 68,
+   "name": "1.1.22",
+   "ab": "2026-12-24",
+   "text": "Neu: Jetzt in 14 Sprachen. Behoben: Mit mehreren Fahrzeugen lässt sich das Fahrtenbuch wieder als PDF erstellen."
   }
  },
  "com.hebedex.app": {
