@@ -89,10 +89,10 @@
  },
  "com.craftlog.app": {
   "android": {
-   "code": 53,
-   "name": "1.1.24",
-   "ab": "2026-12-24",
-   "text": "Neu: Jetzt in 15 Sprachen. Die Sprache wählst du unter „Mehr“ → „Sprache“."
+   "code": 54,
+   "name": "1.1.25",
+   "ab": "2026-12-25",
+   "text": "Konto löschen fragt zweimal nach, Projektkarten passen auf schmale Handys, neue AGB"
   }
  },
  "com.archio.app": {
