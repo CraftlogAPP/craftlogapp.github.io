@@ -130,10 +130,11 @@
  },
  "com.mietzeuge.app": {
   "android": {
-   "code": 25,
-   "name": "1.0.22",
-   "ab": "2026-12-24",
-   "text": "Eingaben bleiben auch bei einer Störung am Server erhalten und gehen später von selbst raus."
+   "code": 26,
+   "name": "1.0.23",
+   "ab": "2026-12-25",
+   "wichtig": true,
+   "text": "Behoben: Ein getipptes Datum konnte verloren gehen. Danach bitte Einzug, Auszug, Kaution und Mängel ansehen."
   }
  },
  "com.hausdex.app": {
