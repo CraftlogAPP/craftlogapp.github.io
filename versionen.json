@@ -105,10 +105,10 @@
  },
  "com.routelog.app": {
   "android": {
-   "code": 69,
-   "name": "1.1.23",
-   "ab": "2026-12-24",
-   "text": "Behoben: Änderst du die Adresse eines gespeicherten Ortes, rechnet TourDex die Kilometer nicht mehr mit dem alten Standort."
+   "code": 70,
+   "name": "1.1.24",
+   "ab": "2026-12-25",
+   "text": "Nimmt der Server eine Änderung nicht an, werden alle übrigen trotzdem gesichert. Konto löschen fragt zweimal nach."
   }
  },
  "com.hebedex.app": {
