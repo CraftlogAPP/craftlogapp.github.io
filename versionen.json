@@ -172,10 +172,10 @@
  },
  "com.baumdex.app": {
   "android": {
-   "code": 41,
-   "name": "1.2.4",
-   "ab": "2026-12-23",
-   "text": "Klare Hinweise, wenn Standort, Foto oder Speichern nicht klappt; Rückfragen mit großen Knöpfen."
+   "code": 42,
+   "name": "1.2.5",
+   "ab": "2026-12-25",
+   "text": "Verkehrssicherung zeigt „Akute Gefahr“ ganz oben, die Übersicht auch nie geprüfte Bäume. Neu: 14 Sprachen."
   }
  }
 }
