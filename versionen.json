@@ -97,10 +97,10 @@
  },
  "com.archio.app": {
   "android": {
-   "code": 54,
-   "name": "1.0.22",
-   "ab": "2026-12-24",
-   "text": "Neu: 14 Sprachen. Der Export enthält jetzt auch die Bilder deiner Dokumente. Vor dem Abmelden siehst du, was noch nicht online gesichert ist."
+   "code": 55,
+   "name": "1.0.23",
+   "ab": "2026-12-25",
+   "text": "Die Zustimmung zur KI gilt jetzt je Konto. Unter „Mehr“ steht, wie viele Dokumente noch nicht gesichert sind."
   }
  },
  "com.routelog.app": {
