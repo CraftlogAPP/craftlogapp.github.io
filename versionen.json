@@ -138,11 +138,11 @@
  },
  "com.hausdex.app": {
   "android": {
-   "code": 24,
-   "name": "1.0.23",
-   "ab": "2026-12-24",
+   "code": 25,
+   "name": "1.0.24",
+   "ab": "2026-12-25",
    "wichtig": true,
-   "text": "Wichtig: Pflichtfristen hakst nur noch du selbst ab. Schau deine Fristen bitte einmal durch. Neu: Nimmt der Server eine Änderung nicht an, bleibt sie auf dem Handy und die App zeigt sie dir."
+   "text": "Bitte Fristen nachsehen: Ein getipptes Datum konnte beim Speichern verloren gehen. Das ist behoben."
   }
  },
  "com.objektdex.app": {
