@@ -121,11 +121,11 @@
  },
  "com.installateurdex.app": {
   "android": {
-   "code": 37,
-   "name": "1.0.36",
-   "ab": "2026-12-24",
+   "code": 38,
+   "name": "1.0.37",
+   "ab": "2026-12-25",
    "wichtig": true,
-   "text": "Fehlt im Angebot der USt-Satz, gilt in der Rechnung jetzt der Satz deines Betriebs statt 0 %. Ein Hinweis nennt beide Summen. Preise über 1 Million € werden angenommen."
+   "text": "Wartungsvertrag: USt und Leistungsumfang konnten falsch sein. Behoben, bitte sieh frühere Verträge durch."
   }
  },
  "com.mietzeuge.app": {
