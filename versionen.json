@@ -148,11 +148,11 @@
  },
  "com.objektdex.app": {
   "android": {
-   "code": 35,
-   "name": "1.1.14",
-   "ab": "2026-12-24",
+   "code": 36,
+   "name": "1.1.15",
+   "ab": "2026-12-25",
    "wichtig": true,
-   "text": "„Mangel melden“ speichert nur noch den Mangel. In älteren Fassungen konnten fällige Leistungen dabei mit als erledigt gespeichert werden. Im Leistungsnachweis heißt so ein Eintrag jetzt „Mangel gemeldet“."
+   "text": "„Mangel melden“ hakt keine Leistungen mehr ab (bis 1.1.12 möglich). Reine Mängel zählen nicht mehr als Einsatz."
   }
  },
  "com.laufzettel.app": {
