@@ -116,10 +116,11 @@
  },
  "com.hebedex.app": {
   "android": {
-   "code": 33,
-   "name": "1.0.25",
-   "ab": "2026-12-23",
-   "text": "Dein Weihnachtsgeschenk: 1 Woche Pro gratis, einlösbar bis 4. Januar."
+   "code": 34,
+   "name": "1.0.26",
+   "ab": "2026-12-26",
+   "wichtig": true,
+   "text": "Behoben: Berichte ohne Netz konnten Mängel auslassen. Wichtige bitte mit Netz neu erstellen. Neu: 14 Sprachen."
   }
  },
  "com.installateurdex.app": {
