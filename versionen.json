@@ -1,10 +1,10 @@
 {
  "com.winterdex.app": {
   "android": {
-   "code": 85,
-   "name": "1.1.11",
+   "code": 88,
+   "name": "1.1.13",
    "ab": "2026-12-26",
-   "text": "Neu mit Pro: Dein Auftraggeber bekommt den Nachweis abends automatisch per Mail."
+   "text": "Karte und „Fahrten“ zeigen eine Straßen-Tour erst als erledigt, wenn alle Straßen gefahren sind."
   }
  },
  "com.leiterdex.app": {
