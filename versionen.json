@@ -300,11 +300,11 @@
  },
  "com.installateurdex.app": {
   "android": {
-   "code": 38,
-   "name": "1.0.37",
-   "ab": "2026-12-25",
+   "code": 39,
+   "name": "1.0.38",
+   "ab": "2026-12-26",
    "wichtig": true,
-   "text": "Wartungsvertrag: USt und Leistungsumfang konnten falsch sein. Behoben, bitte sieh frühere Verträge durch."
+   "text": "Behoben: Im Einsatz konnten Mängel fehlen, im Wartungsvertrag USt und Umfang falsch sein. Bitte beides ansehen."
   }
  },
  "com.mietzeuge.app": {
