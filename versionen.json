@@ -379,7 +379,26 @@
    "ab": "2026-12-26",
    "wichtig": true,
    "text": "Behoben: Nachtschichten am Monatsende zählten teils zu kurz. Arbeitszeitbuch bitte nach dem Update neu erstellen."
-  }
+  },
+  "laenderIso": [
+   "BE",
+   "BG",
+   "CZ",
+   "DK",
+   "FI",
+   "FR",
+   "GB",
+   "HU",
+   "IE",
+   "IT",
+   "LI",
+   "LU",
+   "NL",
+   "NO",
+   "PL",
+   "RO",
+   "SE"
+  ]
  },
  "com.wechselzeit.app": {
   "android": {
