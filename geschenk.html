@@ -90,6 +90,9 @@
     .gx-klein a{color:#BFD3FF;text-decoration:underline}
     .gx-ios{display:none;max-width:640px;margin:18px auto 0;padding:14px 16px;border-radius:16px;background:rgba(255,198,99,.12);border:1px solid rgba(255,198,99,.35);color:#FFE3AE;font-size:15px;line-height:1.5}
     .ios .gx-ios{display:block}
+    .gx-aufs-ios,.ios .gx-aufs{display:none}.ios .gx-aufs-ios{display:grid}
+    .gx-web{display:block;text-align:center;margin-top:6px;padding:12px;font-size:15.5px;color:#C9D8FF;text-decoration:underline;text-underline-offset:4px}
+    .gx-web[hidden]{display:none}
     dialog.gx-blatt{border:0;padding:0;color:#EAF0FA;background:#111A33;width:min(100%,520px);max-width:none;max-height:92dvh;overflow:auto;margin:auto auto 0;border-radius:28px 28px 0 0;box-shadow:0 -30px 90px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.12)}
     dialog.gx-blatt::backdrop{background:rgba(3,6,16,.66);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px)}
     .gx-in{padding:14px 22px calc(24px + env(safe-area-inset-bottom))}
@@ -155,15 +158,23 @@
         <a class="gx-auf" style="--i:4" href="https://play.google.com/store/apps/details?id=com.routelog.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="tourdex" data-name="TourDex" data-nutzen="Fahrtenbuch per GPS mit PDF."><img src="/assets/hub/tourdex.webp" alt="" width="52" height="52" decoding="async" /><span><b>Fahrtenbuch führen</b><small>TourDex</small></span></a>
         <a class="gx-auf" style="--i:5" href="https://play.google.com/store/apps/details?id=com.installateurdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="installateurdex" data-name="AngebotDex" data-nutzen="Angebot einsprechen, mit deinen Preisen und deinem Logo."><img src="/assets/hub/installateurdex.webp" alt="" width="52" height="52" decoding="async" /><span><b>Angebote schreiben</b><small>AngebotDex</small></span></a>
         </div>
+        <div class="gx-aufs gx-aufs-ios">
+        <a class="gx-auf" style="--i:0" href="https://play.google.com/store/apps/details?id=com.winterdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="winterdex" data-name="WinterDex" data-nutzen="Räumen und Streuen mit GPS, Foto und Wetter belegen."><img src="/assets/hub/winterdex.webp" alt="" width="52" height="52" decoding="async" /><span><b>Räumen und streuen</b><small>WinterDex</small></span></a>
+        <a class="gx-auf" style="--i:1" href="https://play.google.com/store/apps/details?id=com.spieldex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="spieldex" data-name="SpielDex" data-nutzen="Spielplatzkontrolle mit PDF-Kontrollbuch."><img src="/assets/hub/spieldex.webp" alt="" width="52" height="52" decoding="async" /><span><b>Spielplätze kontrollieren</b><small>SpielDex</small></span></a>
+        <a class="gx-auf" style="--i:2" href="https://play.google.com/store/apps/details?id=de.pruefdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="pruefdex" data-name="PrüfDex" data-nutzen="Elektrogeräte prüfen, mit QR-Code und Protokoll."><img src="/assets/hub/pruefdex.webp" alt="" width="52" height="52" decoding="async" /><span><b>Elektrogeräte prüfen</b><small>PrüfDex</small></span></a>
+        <a class="gx-auf" style="--i:3" href="https://play.google.com/store/apps/details?id=com.kfzdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="kfzdex" data-name="KfzDex" data-nutzen="UVV-Prüfung und Führerscheinkontrolle mit Fristen."><img src="/assets/hub/kfzdex.webp" alt="" width="52" height="52" decoding="async" /><span><b>Fuhrpark im Griff</b><small>KfzDex</small></span></a>
+        <a class="gx-auf" style="--i:4" href="https://play.google.com/store/apps/details?id=com.safedex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="schutzdex" data-name="SchutzDex" data-nutzen="Unterweisungen und Gefährdungsbeurteilung."><img src="/assets/hub/schutzdex.webp" alt="" width="52" height="52" decoding="async" /><span><b>Unterweisungen machen</b><small>SchutzDex</small></span></a>
+        <a class="gx-auf" style="--i:5" href="https://play.google.com/store/apps/details?id=com.leiterdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="leiterdex" data-name="LeiterDex" data-nutzen="Leitern und Tritte prüfen."><img src="/assets/hub/leiterdex.webp" alt="" width="52" height="52" decoding="async" /><span><b>Leitern prüfen</b><small>LeiterDex</small></span></a>
+        </div>
         <a class="gx-mehr" href="#alle">Etwas anderes? Alle 19 Apps ansehen</a>
-        <p class="gx-ios"><b>Du bist mit einem iPhone oder iPad hier.</b> Das Geschenk gibt es nur in den Android-Apps. Tippe auf eine App, schick den Link auf ein Android-Handy und melde dich dort mit deiner eigenen E-Mail-Adresse an.</p>
+        <p class="gx-ios"><b>Du bist mit einem iPhone oder iPad hier.</b> Die meisten unserer Apps laufen hier im Browser, auch das Geschenk kannst du dort einlösen. Tippe einfach auf eine App.</p>
       </div>
     </section>
 
     <ul class="gx-fakten">
       <li><span><b>Kein Abo, keine Zahlungsdaten.</b> Die Woche endet von selbst.</span></li>
       <li><span><b>Überall dieselbe E-Mail-Adresse.</b> Am schnellsten geht die Anmeldung mit Google.</span></li>
-      <li><span><b>Alles an einem Ort.</b> In jeder dieser Apps außer SchutzDex kannst du das Geschenk für alle 19 einlösen. Jede Woche beginnt, sobald du auf „Einlösen“ tippst. Löse eine App also erst ein, wenn du Zeit für sie hast.</span></li>
+      <li><span><b>Alles an einem Ort.</b> In jeder Android-App außer SchutzDex kannst du das Geschenk für alle 19 Apps einlösen, im Browser für 16. Jede Woche beginnt, sobald du auf „Einlösen“ tippst. Löse eine App also erst ein, wenn du Zeit für sie hast.</span></li>
     </ul>
 
     <div id="alle" style="scroll-margin-top:70px">
@@ -201,7 +212,7 @@
     </div>
 
     <div class="gx-klein">
-      <p><b style="color:#EAF0FA">Bedingungen:</b> Einlösbar bis 04.01.2027, 23:59 Uhr, in den Android-Apps, einmal je Konto und App, in Deutschland, Österreich und der Schweiz. Im Team löst die Inhaberin oder der Inhaber ein. Wo du Pro schon hast, ändert sich nichts. SchutzDex hat den Punkt „Dein Weihnachtsgeschenk“ noch nicht selbst, löse es dafür in einer der anderen Apps ein. Nicht dabei sind Mietzeuge, Laufzettel, Wechselzeit und die Sammel-App Dexware.</p>
+      <p><b style="color:#EAF0FA">Bedingungen:</b> Einlösbar bis 04.01.2027, 23:59 Uhr, in den Android-Apps und bei 16 Apps auch im Browser, einmal je Konto und App, in Deutschland, Österreich und der Schweiz. Im Team löst die Inhaberin oder der Inhaber ein. Wo du Pro schon hast, ändert sich nichts. SchutzDex hat den Punkt „Dein Weihnachtsgeschenk“ noch nicht in der App, löse es dafür im Browser ein. Nicht dabei sind Mietzeuge, Laufzettel, Wechselzeit und die Sammel-App Dexware.</p>
       <p>Fragen? Schreib uns: <a href="mailto:support@dexware.app">support@dexware.app</a></p>
     </div>
 
@@ -210,11 +221,12 @@
       <button class="gx-zu" type="button" aria-label="Schließen">×</button>
       <div class="gx-kopfz"><img alt="" width="72" height="72" /><div><h2 id="gx-name"></h2><p id="gx-nutzen"></p></div></div>
       <ol class="gx-tut">
-        <li style="--i:0" id="gx-1"><span><b>App laden</b><span id="gx-1t">Kostenlos bei Google Play.</span></span></li>
-        <li style="--i:1"><span><b>Anmelden</b>Am schnellsten mit Google, sonst mit einer E-Mail-Adresse, die du kurz bestätigst. Fragt die App nach deinem Betrieb, leg ihn gleich an.</span></li>
+        <li style="--i:0" id="gx-1"><span><b id="gx-1b">App laden</b><span id="gx-1t">Kostenlos bei Google Play.</span></span></li>
+        <li style="--i:1"><span><b>Anmelden</b><span id="gx-2t"></span></span></li>
         <li style="--i:2"><span><b>Geschenk einlösen</b><span id="gx-3t"></span></span></li>
       </ol>
       <a class="gx-los" target="_blank" rel="noopener"></a>
+      <a class="gx-web" hidden></a>
       <p class="gx-unter">Kein Abo, keine Zahlungsdaten</p>
     </div></dialog>
     </div>
@@ -247,24 +259,48 @@
     }
     if(w.classList.contains('vorbei')||!blatt||!blatt.showModal)return;
     var los=blatt.querySelector('.gx-los'),eins=$('gx-1');
+    // Im Browser: 1 = auch mit neuem Konto, 2 = nur mit einem Konto, das es schon gibt. BaumDex: Code von der Geschenk-Seite im eigenen Portal eingeben
+    var WEB={winterdex:1,spieldex:1,pruefdex:1,leiterdex:1,feuerdex:1,toredex:1,gurtdex:1,geruestdex:1,regaldex:1,hebedex:1,kfzdex:1,schutzdex:1,objektdex:2,craftdex:2,tourdex:2};
+    var web=blatt.querySelector('.gx-web'),android=/Android/.test(navigator.userAgent),teilen=false;
     function auf(a){
-      var d=a.dataset;$('gx-name').textContent=d.name;$('gx-nutzen').textContent=d.nutzen;blatt.querySelector('.gx-kopfz img').src='/assets/hub/'+d.app+'.webp';
-      eins.classList.remove('da');$('gx-1t').textContent='Kostenlos bei Google Play.';
-      $('gx-3t').textContent=d.app==='schutzdex'?'Das geht noch nicht in SchutzDex selbst. Lade dafür eine der anderen 18 Apps, melde dich dort mit derselben E-Mail-Adresse an, öffne „Dein Weihnachtsgeschenk“ und tippe bei SchutzDex auf „Einlösen“.'
-        :'Geht das Geschenk nicht von selbst auf, tippe '+(d.app==='winterdex'?'auf „Einstellungen“':d.app==='craftdex'?'oben rechts auf das Zahnrad':'auf „Mehr“')+' und dann auf „Dein Weihnachtsgeschenk“. Dort bei '+d.name+' auf „Einlösen“ tippen.';
-      los.href=ios?'https://dexware.app/geschenk.html#'+d.app:a.href;los.textContent=ios?'Link an ein Android-Handy schicken':d.name+' laden';blatt.showModal();blatt.scrollTop=0;
+      var d=a.dataset,k=WEB[d.app],adr='https://dashboard.dexware.app/app/'+d.app+'/weihnachten'+(k===1?'?konto=neu':'');
+      $('gx-name').textContent=d.name;$('gx-nutzen').textContent=d.nutzen;blatt.querySelector('.gx-kopfz img').src='/assets/hub/'+d.app+'.webp';
+      eins.classList.remove('da');web.hidden=true;teilen=ios&&!k&&d.app!=='baumdex';
+      $('gx-1b').textContent='App laden';$('gx-1t').textContent='Kostenlos bei Google Play.';
+      $('gx-2t').textContent='Am schnellsten mit Google, sonst mit einer E-Mail-Adresse, die du kurz bestätigst. Fragt die App nach deinem Betrieb, leg ihn gleich an.';
+      $('gx-3t').textContent='Geht das Geschenk nicht von selbst auf, tippe '+(d.app==='winterdex'?'auf „Einstellungen“':d.app==='craftdex'?'oben rechts auf das Zahnrad':'auf „Mehr“')+' und dann auf „Dein Weihnachtsgeschenk“. Dort bei '+d.name+' auf „Einlösen“ tippen.';
+      los.href=a.href;los.textContent=d.name+' laden';
+      if(ios&&k){
+        $('gx-1b').textContent='Im Browser öffnen';$('gx-1t').textContent='Du musst nichts laden.';
+        $('gx-2t').textContent=k===1?'Leg ein Konto an, am schnellsten mit Google. Hast du schon eines, melde dich damit an.':'Dafür brauchst du ein Konto, das es schon gibt. Ein neues Konto geht bei '+d.name+' nur in der Android-App.';
+        $('gx-3t').textContent='Danach öffnet sich „Dein Weihnachtsgeschenk“. Tippe bei '+d.name+' auf „Einlösen“. Tipp: Über „Teilen“ und „Zum Home-Bildschirm“ hast du es wie eine App.';
+        los.href=adr;los.textContent=d.name+' im Browser öffnen';
+      }else if(ios&&d.app==='baumdex'){
+        $('gx-1b').textContent='Geschenk-Seite öffnen';$('gx-1t').textContent='Du musst nichts laden. Deinen Code bekommst du über WinterDex.';
+        $('gx-2t').textContent='Leg dort ein Konto an, am schnellsten mit Google. Hast du schon eines, melde dich damit an.';
+        $('gx-3t').textContent='Kopiere deinen Code und tippe bei BaumDex auf „Code eingeben“. Melde dich mit derselben E-Mail-Adresse an und öffne im Menü „Abo“. Dort steht „Code einlösen“.';
+        los.href='https://dashboard.dexware.app/app/winterdex/weihnachten?konto=neu';los.textContent='Geschenk-Seite öffnen';
+      }else if(teilen){
+        $('gx-1b').textContent='Link auf ein Android-Handy schicken';$('gx-1t').textContent='Für '+d.name+' geht das Geschenk auf dem iPhone noch nicht.';
+        los.href='https://dexware.app/geschenk.html#'+d.app;los.textContent='Link schicken';
+      }else if(d.app==='schutzdex'){
+        $('gx-3t').textContent='Das geht noch nicht in der App selbst. Tippe hier unten auf „Geschenk im Browser einlösen“ und melde dich mit derselben E-Mail-Adresse an.';
+        web.href=adr.replace('?konto=neu','');web.textContent='Geschenk im Browser einlösen';web.hidden=false;
+      }else if(k===1&&!android){web.href=adr;web.textContent='Lieber am Computer? Im Browser öffnen';web.hidden=false}
+      blatt.showModal();blatt.scrollTop=0;
     }
     document.querySelectorAll('a[data-app]').forEach(function(a){a.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();auf(a)})});
     los.addEventListener('click',function(e){
-      // iPhone und iPad: Link teilen statt Google Play öffnen
-      if(ios){e.preventDefault();var u=los.href,fertig=function(){los.textContent='Link kopiert'};
+      // iPhone ohne Browser-Fassung: Link teilen statt Google Play öffnen
+      if(teilen){e.preventDefault();var u=los.href;
         if(navigator.share)navigator.share({title:'1 Woche Pro geschenkt',url:u}).catch(function(){});
-        else if(navigator.clipboard)navigator.clipboard.writeText(u).then(fertig,function(){});
+        else if(navigator.clipboard)navigator.clipboard.writeText(u).then(function(){los.textContent='Link kopiert'},function(){});
         return}
+      if(ios)return;
       setTimeout(function(){eins.classList.add('da');$('gx-1t').textContent='Bei Google Play geöffnet. Mach nach dem Laden mit Schritt 2 weiter.';los.textContent='Nochmal bei Google Play öffnen'},600);
     });
     // Am Handy öffnet derselbe Tab gleich die Play-Store-App, diese Seite bleibt offen
-    if(/Android/.test(navigator.userAgent))los.removeAttribute('target');
+    if(android||ios)los.removeAttribute('target');
     blatt.querySelector('.gx-zu').addEventListener('click',function(){blatt.close()});
     blatt.addEventListener('click',function(e){if(e.target===blatt)blatt.close()});
     // Direkter Link zu einer App: geschenk.html#winterdex
