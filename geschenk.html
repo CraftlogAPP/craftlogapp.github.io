@@ -18,9 +18,9 @@
   <meta property="og:title" content="1 Woche Pro geschenkt: 19 Apps von Dexware testen" />
   <meta property="og:description" content="Bis 4. Januar 2027: jede der 19 Dexware-Apps eine Woche lang als Pro testen. Eine E-Mail-Adresse für alle, kein Abo, keine Zahlungsdaten." />
   <meta property="og:url" content="https://dexware.app/geschenk.html" />
-  <meta property="og:image" content="https://dexware.app/assets/og-image.png" />
+  <meta property="og:image" content="https://dexware.app/assets/og-geschenk.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://dexware.app/assets/og-image.png" />
+  <meta name="twitter:image" content="https://dexware.app/assets/og-geschenk.jpg" />
   <style>
     :root{
       --bg:#0A1020; --surface:#121A2E; --surface2:#0E1626; --border:#26324B;
@@ -46,40 +46,91 @@
     .back{margin-left:auto;color:#9DABC6;font-size:14.5px}
     .back:hover{color:#EAF0FA}
 
-    .hero{padding:44px 0 20px;max-width:780px}
-    .eyebrow{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;
-      color:#BFD3FF;background:rgba(37,99,235,.14);border:1px solid rgba(48,80,145,0.32);
-      padding:7px 14px;border-radius:999px;margin-bottom:22px}
-    h1{font-size:clamp(32px,5vw,48px);font-weight:850;letter-spacing:-1.4px;line-height:1.1}
-    .lead{font-size:18px;color:#9DABC6;margin-top:18px}
-
-    h2{font-size:14px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase;color:#5B8DF7;margin:42px 0 14px}
-    .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(310px,1fr))}
-    .card{display:flex;gap:14px;align-items:flex-start;background:#121A2E;border:1px solid #26324B;
-      border-radius:16px;padding:18px;transition:border-color .15s ease, transform .15s ease}
-    .card:hover{border-color:#305091;transform:translateY(-2px)}
-    .card img{width:44px;height:44px;border-radius:12px;flex:none}
-    .card h3{font-size:16.5px;font-weight:750;line-height:1.35;margin-bottom:4px}
-    .card p{font-size:14px;color:#9DABC6}
-    .card .app{display:inline-block;margin-top:8px;font-size:12px;font-weight:700;color:#BFD3FF;
-      background:rgba(37,99,235,.14);border-radius:999px;padding:3px 10px}
-
-    .note{margin:46px 0 0;padding:18px 20px;background:#0E1626;border:1px solid #26324B;
-      border-radius:14px;color:#9DABC6;font-size:14px}
-
     footer{border-top:1px solid #26324B;margin-top:50px;padding:32px 0 56px}
     .foot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
     .foot .muted{color:#9DABC6;font-size:13.5px}
     .foot a{color:#9DABC6;font-size:13.5px;margin-left:18px}
     .foot a:hover{color:#EAF0FA}
   
-    .schritte{list-style:none;counter-reset:s;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:30px}
-    .schritte li{counter-increment:s;background:#121A2E;border:1px solid #26324B;border-radius:16px;padding:18px;color:#C9D3E8;font-size:15px}
-    .schritte li::before{content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#2563EB;color:#fff;font-weight:800;margin-bottom:10px}
-    .schritte b{display:block;color:#EAF0FA;font-size:16.5px;margin-bottom:4px}
-    .note p+p{margin-top:10px}
+    .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
     .vorbei #laeuft,html:not(.vorbei) #ende{display:none}
-  </style>
+    .gx-kopf{position:relative;display:grid;justify-items:center;text-align:center;padding-top:0;margin-top:-10px}
+    .gx-titel{position:relative;z-index:2}
+    .gx-kopf h1{font-size:clamp(36px,10.6vw,66px)!important;line-height:1.02!important;letter-spacing:-.045em!important;font-weight:760!important}
+    .gx-kopf h1 em{font-style:normal;background:linear-gradient(180deg,#FFE9B8,#FFC663 55%,#F2A33A);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .gx-lead{font-size:17px;line-height:1.5;color:#C3CDE2;margin-top:10px}
+    .gx-lead span{white-space:nowrap}
+    .gx-film{position:relative;width:min(100vw,600px);aspect-ratio:1;margin:-13vw calc(50% - min(50vw,300px)) 0;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 24%,#000 82%,transparent 98%),linear-gradient(90deg,transparent 0,#000 13%,#000 87%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,transparent 0,#000 24%,#000 82%,transparent 98%),linear-gradient(90deg,transparent 0,#000 13%,#000 87%,transparent 100%);mask-composite:intersect}
+    .gx-film :is(video,img){position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .gx-film button{position:absolute;right:50%;bottom:7%;transform:translateX(50%);opacity:0;pointer-events:none}
+    .gx-start{position:relative;z-index:2;margin-top:-5vw;width:100%;max-width:640px}
+    .gx-start h2{font-size:23px!important;text-align:center;margin:0 0 14px}
+    .gx-aufs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .gx-auf{display:flex;flex-direction:column;gap:10px;align-items:flex-start;text-align:left;padding:14px;border-radius:20px;color:#EAF0FA;text-decoration:none;background:linear-gradient(180deg,rgba(38,58,112,.72),rgba(17,27,56,.86));border:1px solid rgba(140,170,255,.20);box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 14px 34px -20px #000;transition:transform .18s cubic-bezier(.2,.9,.3,1.3),border-color .18s;-webkit-tap-highlight-color:transparent}
+    .gx-auf:active{transform:scale(.965)}
+    .gx-auf img{border-radius:14px}
+    .gx-auf b{display:block;font-size:16.5px;line-height:1.2;font-weight:680;letter-spacing:-.01em}
+    .gx-auf small{display:block;font-size:13.5px;color:#A9B7D6;margin-top:3px}
+    .gx-mehr{display:block;text-align:center;margin:18px auto 0;font-size:15.5px;color:#C9D8FF;text-decoration:underline;text-underline-offset:4px;padding:10px}
+    .gx-fakten{list-style:none;display:grid;gap:10px;margin:34px auto 0;padding:0;max-width:640px}
+    .gx-fakten li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;line-height:1.45;color:#C3CDE2}
+    .gx-fakten li::before,.gx-tut li.da::before{content:'';flex:none;width:22px;height:22px;margin-top:1px;border-radius:50%;background:#FFC663 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23101a36' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6.5 12.5 3.6 3.6 7.4-8'/%3E%3C/svg%3E") center/18px no-repeat}
+    .gx-fakten b{color:#EAF0FA;font-weight:650}
+    .gx-gruppe{font-size:19px!important;margin:44px 0 6px}
+    .gx-liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));column-gap:26px}
+    .gx-app{display:flex;gap:14px;align-items:center;padding:13px 2px;color:#EAF0FA;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.08);-webkit-tap-highlight-color:transparent}
+    .gx-app:active{opacity:.7}
+    .gx-app img{border-radius:12px;flex:none}
+    .gx-app span{flex:1;min-width:0}
+    .gx-app b{display:block;font-size:16.5px;font-weight:660}
+    .gx-app small{display:block;font-size:14px;line-height:1.4;color:#A9B2C8}
+    .gx-app i{flex:none;width:9px;height:9px;border-right:2px solid #7F90B8;border-top:2px solid #7F90B8;transform:rotate(45deg);margin-right:4px}
+    .gx-klein{margin:44px 0 0;font-size:14px;line-height:1.6;color:#A9B2C8;max-width:70ch}
+    .gx-klein p+p{margin-top:10px}
+    .gx-klein a{color:#BFD3FF;text-decoration:underline}
+    .gx-ios{display:none;max-width:640px;margin:18px auto 0;padding:14px 16px;border-radius:16px;background:rgba(255,198,99,.12);border:1px solid rgba(255,198,99,.35);color:#FFE3AE;font-size:15px;line-height:1.5}
+    .ios .gx-ios{display:block}
+    dialog.gx-blatt{border:0;padding:0;color:#EAF0FA;background:#111A33;width:min(100%,520px);max-width:none;max-height:92dvh;overflow:auto;margin:auto auto 0;border-radius:28px 28px 0 0;box-shadow:0 -30px 90px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.12)}
+    dialog.gx-blatt::backdrop{background:rgba(3,6,16,.66);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px)}
+    .gx-in{padding:14px 22px calc(24px + env(safe-area-inset-bottom))}
+    .gx-griff{width:42px;height:5px;border-radius:9px;background:rgba(255,255,255,.22);margin:0 auto 14px}
+    .gx-zu{position:absolute;right:12px;top:12px;width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:#C3CDE2;font-size:26px;line-height:1;cursor:pointer}
+    .gx-kopfz{display:flex;gap:16px;align-items:center;padding-right:44px}
+    .gx-kopfz img{width:72px;height:72px;border-radius:19px;box-shadow:0 10px 30px -8px rgba(80,130,255,.7)}
+    .gx-kopfz h2{font-size:25px!important;margin:0!important;line-height:1.15}
+    .gx-kopfz p{font-size:15px;line-height:1.4;color:#B4C0DC;margin-top:4px}
+    .gx-tut{list-style:none;counter-reset:n;margin:22px 0 20px;padding:0;display:grid;gap:16px;position:relative}
+    .gx-tut li{counter-increment:n;display:flex;gap:14px;font-size:15.5px;line-height:1.45;color:#C3CDE2;position:relative}
+    .gx-tut li::before{content:counter(n);flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:720;font-size:15px;color:#101A36;background:#FFC663}
+    .gx-tut li.da::before{content:'';width:30px;height:30px;margin-top:0;background-size:22px;background-color:#5BE0A0}
+    .gx-tut li+li::after{content:'';position:absolute;left:14px;top:-14px;width:2px;height:12px;background:rgba(255,198,99,.45)}
+    .gx-tut b{display:block;color:#fff;font-size:16.5px;font-weight:670}
+    .gx-los{display:flex;align-items:center;justify-content:center;gap:12px;min-height:60px;border-radius:18px;font-size:18px;font-weight:720;letter-spacing:-.01em;text-decoration:none;color:#141B30;background:linear-gradient(180deg,#FFE2A3,#FFC04F 60%,#F2A33A);box-shadow:inset 0 1px 0 rgba(255,255,255,.75),0 16px 40px -14px rgba(255,180,60,.75);position:relative;overflow:hidden}
+    .gx-los:active{transform:scale(.98)}
+    .gx-los::after{content:'';position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.65) 50%,transparent 60%);transform:translateX(-120%)}
+    .gx-unter{text-align:center;font-size:13.5px;color:#9EABC8;margin-top:12px}
+    @media (min-width:900px){
+      .gx-kopf{grid-template-columns:minmax(0,1fr) minmax(0,540px);grid-template-areas:'a f' 'b f';column-gap:36px;text-align:left;justify-items:start;padding-top:30px}
+      .gx-titel{grid-area:a;align-self:end}.gx-film{grid-area:f;width:540px;margin:0}.gx-kopf{margin-top:0}.gx-start{grid-area:b;margin-top:26px}.gx-start h2{text-align:left}
+      .gx-aufs{grid-template-columns:repeat(3,1fr)}.gx-mehr{margin-left:0;text-align:left;padding-left:0}.gx-fakten{max-width:none;grid-template-columns:repeat(3,1fr);gap:24px}
+      .gx-auf:hover{border-color:rgba(255,198,99,.7);transform:translateY(-3px)}
+      dialog.gx-blatt{margin:auto;border-radius:28px}.gx-griff{display:none}
+    }
+    @media (prefers-reduced-motion:no-preference){
+      .gx-titel{animation:gxhoch .7s cubic-bezier(.2,.8,.2,1) both}
+      .gx-auf{animation:gxhoch .6s cubic-bezier(.2,.9,.3,1.15) both;animation-delay:calc(.15s + var(--i)*.05s)}
+      dialog.gx-blatt[open]{animation:gxblatt .38s cubic-bezier(.2,.9,.25,1)}
+      dialog.gx-blatt[open]::backdrop{animation:gxda .3s}
+      dialog.gx-blatt[open] .gx-kopfz img{animation:gxpop .6s .12s cubic-bezier(.2,1.5,.4,1) both}
+      dialog.gx-blatt[open] .gx-tut li{animation:gxhoch .45s both;animation-delay:calc(.16s + var(--i)*.09s)}
+      dialog.gx-blatt[open] .gx-los::after{animation:gxglanz 1.1s .7s ease-out both}
+      @keyframes gxhoch{from{opacity:0;transform:translateY(18px)}}
+      @keyframes gxblatt{from{transform:translateY(100%)}}
+      @keyframes gxda{from{opacity:0}}
+      @keyframes gxpop{from{opacity:0;transform:scale(.5) rotate(-14deg)}}
+      @keyframes gxglanz{to{transform:translateX(120%)}}
+    }
+    </style>
   <script>if(Date.now()>Date.parse('2027-01-04T22:59:59Z'))document.documentElement.classList.add('vorbei')</script>
   <!-- dxu:start --><link rel="preload" href="/assets/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin /><link rel="stylesheet" href="/assets/seiten.css?v=2112a" /><script src="/assets/seiten.js?v=2112a" defer></script><!-- dxu:ende -->
 </head>
@@ -88,69 +139,138 @@
 
   <div class="wrap" role="main">
     <div id="laeuft">
-    <section class="hero">
-      <span class="eyebrow">Nur bis 4. Januar 2027</span>
-      <h1>Teste 19 Apps, jede eine Woche als Pro</h1>
-      <p class="lead">Unser Geschenk zum Jahreswechsel. Du brauchst nur eine E-Mail-Adresse, kein Abo und keine Zahlungsdaten. Jede Woche endet von selbst.</p>
+    <section class="gx-kopf">
+      <div class="gx-titel">
+        <h1>1 Woche Pro <em>geschenkt</em></h1>
+        <p class="gx-lead">In jeder dieser 19 Apps. <span>Einlösbar bis 4. Januar.</span></p>
+      </div>
+      <div class="gx-film" aria-hidden="true"><img src="/assets/geschenk-film.webp" alt="" width="720" height="720" fetchpriority="high" /><video muted playsinline preload="none" tabindex="-1" width="720" height="720"></video></div>
+      <div class="gx-start">
+        <h2 id="aufgabe">Was steht bei dir an?</h2>
+        <div class="gx-aufs">
+        <a class="gx-auf" style="--i:0" href="https://play.google.com/store/apps/details?id=com.winterdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="winterdex" data-name="WinterDex" data-nutzen="Räumen und Streuen mit GPS, Foto und Wetter belegen."><img src="/assets/hub/winterdex.webp" alt="" width="52" height="52" decoding="async" /><span><b>Räumen und streuen</b><small>WinterDex</small></span></a>
+        <a class="gx-auf" style="--i:1" href="https://play.google.com/store/apps/details?id=com.objektdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="objektdex" data-name="ObjektDex" data-nutzen="Kontrollgänge, Reinigung, Mülltonnen und Mängel mit Nachweis."><img src="/assets/hub/objektdex.webp" alt="" width="52" height="52" decoding="async" /><span><b>Häuser betreuen</b><small>ObjektDex</small></span></a>
+        <a class="gx-auf" style="--i:2" href="https://play.google.com/store/apps/details?id=de.pruefdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="pruefdex" data-name="PrüfDex" data-nutzen="Elektrogeräte prüfen, mit QR-Code und Protokoll."><img src="/assets/hub/pruefdex.webp" alt="" width="52" height="52" decoding="async" /><span><b>Elektrogeräte prüfen</b><small>PrüfDex</small></span></a>
+        <a class="gx-auf" style="--i:3" href="https://play.google.com/store/apps/details?id=com.kfzdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="kfzdex" data-name="KfzDex" data-nutzen="UVV-Prüfung und Führerscheinkontrolle mit Fristen."><img src="/assets/hub/kfzdex.webp" alt="" width="52" height="52" decoding="async" /><span><b>Fuhrpark im Griff</b><small>KfzDex</small></span></a>
+        <a class="gx-auf" style="--i:4" href="https://play.google.com/store/apps/details?id=com.routelog.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="tourdex" data-name="TourDex" data-nutzen="Fahrtenbuch per GPS mit PDF."><img src="/assets/hub/tourdex.webp" alt="" width="52" height="52" decoding="async" /><span><b>Fahrtenbuch führen</b><small>TourDex</small></span></a>
+        <a class="gx-auf" style="--i:5" href="https://play.google.com/store/apps/details?id=com.installateurdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="installateurdex" data-name="AngebotDex" data-nutzen="Angebot einsprechen, mit deinen Preisen und deinem Logo."><img src="/assets/hub/installateurdex.webp" alt="" width="52" height="52" decoding="async" /><span><b>Angebote schreiben</b><small>AngebotDex</small></span></a>
+        </div>
+        <a class="gx-mehr" href="#alle">Etwas anderes? Alle 19 Apps ansehen</a>
+        <p class="gx-ios"><b>Du bist mit einem iPhone oder iPad hier.</b> Das Geschenk gibt es nur in den Android-Apps. Tippe auf eine App, schick den Link auf ein Android-Handy und melde dich dort mit deiner eigenen E-Mail-Adresse an.</p>
+      </div>
     </section>
 
-    <ol class="schritte">
-      <li><b>App laden</b>Such dir unten eine App aus und lade sie bei Google Play.</li>
-      <li><b>Konto anlegen</b>Nimm in jeder App dieselbe E-Mail-Adresse und bestätige sie.</li>
-      <li><b>Geschenk einlösen</b>Öffne unter „Mehr“ oder „Einstellungen“ den Punkt „Dein Weihnachtsgeschenk“ und tippe auf „Einlösen“.</li>
-    </ol>
+    <ul class="gx-fakten">
+      <li><span><b>Kein Abo, keine Zahlungsdaten.</b> Die Woche endet von selbst.</span></li>
+      <li><span><b>Überall dieselbe E-Mail-Adresse.</b> Am schnellsten geht die Anmeldung mit Google.</span></li>
+      <li><span><b>Alles an einem Ort.</b> In jeder dieser Apps außer SchutzDex kannst du das Geschenk für alle 19 einlösen. Jede Woche beginnt, sobald du auf „Einlösen“ tippst. Löse eine App also erst ein, wenn du Zeit für sie hast.</span></li>
+    </ul>
 
-    <div class="note">
-      <p><b style="color:#EAF0FA">Alle Apps an einem Ort:</b> Die ganze Liste steht in jeder dieser Apps außer SchutzDex. Du kannst also in einer App alle 19 freischalten und meldest dich danach in der jeweiligen App mit derselben E-Mail-Adresse an. SchutzDex hat den Punkt noch nicht selbst, schalte es in einer der anderen Apps frei.</p>
-      <p><b style="color:#EAF0FA">Gut zu wissen:</b> Die 7 Tage beginnen, sobald du auf „Einlösen“ tippst. Löse eine App also erst ein, wenn du Zeit für sie hast, spätestens am 4. Januar.</p>
+    <div id="alle" style="scroll-margin-top:70px">
+      <h2 class="gx-gruppe">Winter, Häuser und Grünflächen</h2>
+      <div class="gx-liste">
+        <a class="gx-app" href="https://play.google.com/store/apps/details?id=com.winterdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="winterdex" data-name="WinterDex" data-nutzen="Räumen und Streuen mit GPS, Foto und Wetter belegen."><img src="/assets/hub/winterdex.webp" alt="" width="46" height="46" loading="lazy" decoding="async" /><span><b>WinterDex</b><small>Räumen und Streuen mit GPS, Foto und Wetter belegen.</small></span><i aria-hidden="true"></i></a>
+        <a class="gx-app" href="https://play.google.com/store/apps/details?id=com.objektdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="objektdex" data-name="ObjektDex" data-nutzen="Kontrollgänge, Reinigung, Mülltonnen und Mängel mit Nachweis."><img src="/assets/hub/objektdex.webp" alt="" width="46" height="46" loading="lazy" decoding="async" /><span><b>ObjektDex</b><small>Kontrollgänge, Reinigung, Mülltonnen und Mängel mit Nachweis.</small></span><i aria-hidden="true"></i></a>
+        <a class="gx-app" href="https://play.google.com/store/apps/details?id=com.baumdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="baumdex" data-name="BaumDex" data-nutzen="Baumkataster und Baumkontrollen."><img src="/assets/hub/baumdex.webp" alt="" width="46" height="46" loading="lazy" decoding="async" /><span><b>BaumDex</b><small>Baumkataster und Baumkontrollen.</small></span><i aria-hidden="true"></i></a>
+        <a class="gx-app" href="https://play.google.com/store/apps/details?id=com.spieldex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="spieldex" data-name="SpielDex" data-nutzen="Spielplatzkontrolle mit PDF-Kontrollbuch."><img src="/assets/hub/spieldex.webp" alt="" width="46" height="46" loading="lazy" decoding="async" /><span><b>SpielDex</b><small>Spielplatzkontrolle mit PDF-Kontrollbuch.</small></span><i aria-hidden="true"></i></a>
+      </div>
+      <h2 class="gx-gruppe">Prüfen mit Frist</h2>
+      <div class="gx-liste">
+        <a class="gx-app" href="https://play.google.com/store/apps/details?id=de.pruefdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="pruefdex" data-name="PrüfDex" data-nutzen="Elektrogeräte prüfen, mit QR-Code und Protokoll."><img src="/assets/hub/pruefdex.webp" alt="" width="46" height="46" loading="lazy" decoding="async" /><span><b>PrüfDex</b><small>Elektrogeräte prüfen, mit QR-Code und Protokoll.</small></span><i aria-hidden="true"></i></a>
+        <a class="gx-app" href="https://play.google.com/store/apps/details?id=com.leiterdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="leiterdex" data-name="LeiterDex" data-nutzen="Leitern und Tritte prüfen."><img src="/assets/hub/leiterdex.webp" alt="" width="46" height="46" loading="lazy" decoding="async" /><span><b>LeiterDex</b><small>Leitern und Tritte prüfen.</small></span><i aria-hidden="true"></i></a>
+        <a class="gx-app" href="https://play.google.com/store/apps/details?id=com.feuerdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="feuerdex" data-name="FeuerDex" data-nutzen="Feuerlöscher im Blick behalten."><img src="/assets/hub/feuerdex.webp" alt="" width="46" height="46" loading="lazy" decoding="async" /><span><b>FeuerDex</b><small>Feuerlöscher im Blick behalten.</small></span><i aria-hidden="true"></i></a>
+        <a class="gx-app" href="https://play.google.com/store/apps/details?id=com.toredex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="toredex" data-name="ToreDex" data-nutzen="Tore und Türen prüfen."><img src="/assets/hub/toredex.webp" alt="" width="46" height="46" loading="lazy" decoding="async" /><span><b>ToreDex</b><small>Tore und Türen prüfen.</small></span><i aria-hidden="true"></i></a>
+        <a class="gx-app" href="https://play.google.com/store/apps/details?id=com.gurtdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="gurtdex" data-name="GurtDex" data-nutzen="Schutzausrüstung gegen Absturz prüfen."><img src="/assets/hub/gurtdex.webp" alt="" width="46" height="46" loading="lazy" decoding="async" /><span><b>GurtDex</b><small>Schutzausrüstung gegen Absturz prüfen.</small></span><i aria-hidden="true"></i></a>
+        <a class="gx-app" href="https://play.google.com/store/apps/details?id=com.geruestdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="geruestdex" data-name="GerüstDex" data-nutzen="Gerüste prüfen und freigeben."><img src="/assets/hub/geruestdex.webp" alt="" width="46" height="46" loading="lazy" decoding="async" /><span><b>GerüstDex</b><small>Gerüste prüfen und freigeben.</small></span><i aria-hidden="true"></i></a>
+        <a class="gx-app" href="https://play.google.com/store/apps/details?id=com.regaldex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="regaldex" data-name="RegalDex" data-nutzen="Lagerregale kontrollieren."><img src="/assets/hub/regaldex.webp" alt="" width="46" height="46" loading="lazy" decoding="async" /><span><b>RegalDex</b><small>Lagerregale kontrollieren.</small></span><i aria-hidden="true"></i></a>
+        <a class="gx-app" href="https://play.google.com/store/apps/details?id=com.hebedex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="hebedex" data-name="HebeDex" data-nutzen="Ketten, Hebebänder und Zurrgurte prüfen."><img src="/assets/hub/hebedex.webp" alt="" width="46" height="46" loading="lazy" decoding="async" /><span><b>HebeDex</b><small>Ketten, Hebebänder und Zurrgurte prüfen.</small></span><i aria-hidden="true"></i></a>
+        <a class="gx-app" href="https://play.google.com/store/apps/details?id=com.safedex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="schutzdex" data-name="SchutzDex" data-nutzen="Unterweisungen und Gefährdungsbeurteilung."><img src="/assets/hub/schutzdex.webp" alt="" width="46" height="46" loading="lazy" decoding="async" /><span><b>SchutzDex</b><small>Unterweisungen und Gefährdungsbeurteilung.</small></span><i aria-hidden="true"></i></a>
+      </div>
+      <h2 class="gx-gruppe">Fuhrpark und Fahrten</h2>
+      <div class="gx-liste">
+        <a class="gx-app" href="https://play.google.com/store/apps/details?id=com.kfzdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="kfzdex" data-name="KfzDex" data-nutzen="UVV-Prüfung und Führerscheinkontrolle mit Fristen."><img src="/assets/hub/kfzdex.webp" alt="" width="46" height="46" loading="lazy" decoding="async" /><span><b>KfzDex</b><small>UVV-Prüfung und Führerscheinkontrolle mit Fristen.</small></span><i aria-hidden="true"></i></a>
+        <a class="gx-app" href="https://play.google.com/store/apps/details?id=com.routelog.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="tourdex" data-name="TourDex" data-nutzen="Fahrtenbuch per GPS mit PDF."><img src="/assets/hub/tourdex.webp" alt="" width="46" height="46" loading="lazy" decoding="async" /><span><b>TourDex</b><small>Fahrtenbuch per GPS mit PDF.</small></span><i aria-hidden="true"></i></a>
+      </div>
+      <h2 class="gx-gruppe">Angebote, Projekte und Haus</h2>
+      <div class="gx-liste">
+        <a class="gx-app" href="https://play.google.com/store/apps/details?id=com.installateurdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="installateurdex" data-name="AngebotDex" data-nutzen="Angebot einsprechen, mit deinen Preisen und deinem Logo."><img src="/assets/hub/installateurdex.webp" alt="" width="46" height="46" loading="lazy" decoding="async" /><span><b>AngebotDex</b><small>Angebot einsprechen, mit deinen Preisen und deinem Logo.</small></span><i aria-hidden="true"></i></a>
+        <a class="gx-app" href="https://play.google.com/store/apps/details?id=com.craftlog.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="craftdex" data-name="CraftDex" data-nutzen="Projekt-Tagebuch: Schritte, Fotos, Stunden, Kosten."><img src="/assets/hub/craftdex.webp" alt="" width="46" height="46" loading="lazy" decoding="async" /><span><b>CraftDex</b><small>Projekt-Tagebuch: Schritte, Fotos, Stunden, Kosten.</small></span><i aria-hidden="true"></i></a>
+        <a class="gx-app" href="https://play.google.com/store/apps/details?id=com.archio.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="dokudex" data-name="DokuDex" data-nutzen="Dokumente scannen, verstehen und an Fristen erinnern lassen."><img src="/assets/hub/dokudex.webp" alt="" width="46" height="46" loading="lazy" decoding="async" /><span><b>DokuDex</b><small>Dokumente scannen, verstehen und an Fristen erinnern lassen.</small></span><i aria-hidden="true"></i></a>
+        <a class="gx-app" href="https://play.google.com/store/apps/details?id=com.hausdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener" data-app="hausdex" data-name="HausDex" data-nutzen="Das Scheckheft fürs Haus."><img src="/assets/hub/hausdex.webp" alt="" width="46" height="46" loading="lazy" decoding="async" /><span><b>HausDex</b><small>Das Scheckheft fürs Haus.</small></span><i aria-hidden="true"></i></a>
+      </div>
     </div>
 
-    <h2>Winter, Häuser und Grünflächen</h2>
-    <div class="grid">
-      <a class="card" href="https://play.google.com/store/apps/details?id=com.winterdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener"><img src="/assets/hub/winterdex.webp" alt="" width="44" height="44" loading="lazy" decoding="async" /><div><h3>WinterDex</h3><p>Räumen und Streuen mit GPS, Foto und Wetter belegen.</p><span class="app">Bei Google Play laden</span></div></a>
-      <a class="card" href="https://play.google.com/store/apps/details?id=com.objektdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener"><img src="/assets/hub/objektdex.webp" alt="" width="44" height="44" loading="lazy" decoding="async" /><div><h3>ObjektDex</h3><p>Kontrollgänge, Reinigung, Mülltonnen und Mängel mit Nachweis.</p><span class="app">Bei Google Play laden</span></div></a>
-      <a class="card" href="https://play.google.com/store/apps/details?id=com.baumdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener"><img src="/assets/hub/baumdex.webp" alt="" width="44" height="44" loading="lazy" decoding="async" /><div><h3>BaumDex</h3><p>Baumkataster und Baumkontrollen.</p><span class="app">Bei Google Play laden</span></div></a>
-      <a class="card" href="https://play.google.com/store/apps/details?id=com.spieldex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener"><img src="/assets/hub/spieldex.webp" alt="" width="44" height="44" loading="lazy" decoding="async" /><div><h3>SpielDex</h3><p>Spielplatzkontrolle mit PDF-Kontrollbuch.</p><span class="app">Bei Google Play laden</span></div></a>
+    <div class="gx-klein">
+      <p><b style="color:#EAF0FA">Bedingungen:</b> Einlösbar bis 04.01.2027, 23:59 Uhr, in den Android-Apps, einmal je Konto und App, in Deutschland, Österreich und der Schweiz. Im Team löst die Inhaberin oder der Inhaber ein. Wo du Pro schon hast, ändert sich nichts. SchutzDex hat den Punkt „Dein Weihnachtsgeschenk“ noch nicht selbst, löse es dafür in einer der anderen Apps ein. Nicht dabei sind Mietzeuge, Laufzettel, Wechselzeit und die Sammel-App Dexware.</p>
+      <p>Fragen? Schreib uns: <a href="mailto:support@dexware.app">support@dexware.app</a></p>
     </div>
 
-    <h2>Prüfen mit Frist</h2>
-    <div class="grid">
-      <a class="card" href="https://play.google.com/store/apps/details?id=de.pruefdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener"><img src="/assets/hub/pruefdex.webp" alt="" width="44" height="44" loading="lazy" decoding="async" /><div><h3>PrüfDex</h3><p>Elektrogeräte prüfen, mit QR-Code und Protokoll.</p><span class="app">Bei Google Play laden</span></div></a>
-      <a class="card" href="https://play.google.com/store/apps/details?id=com.leiterdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener"><img src="/assets/hub/leiterdex.webp" alt="" width="44" height="44" loading="lazy" decoding="async" /><div><h3>LeiterDex</h3><p>Leitern und Tritte prüfen.</p><span class="app">Bei Google Play laden</span></div></a>
-      <a class="card" href="https://play.google.com/store/apps/details?id=com.feuerdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener"><img src="/assets/hub/feuerdex.webp" alt="" width="44" height="44" loading="lazy" decoding="async" /><div><h3>FeuerDex</h3><p>Feuerlöscher im Blick behalten.</p><span class="app">Bei Google Play laden</span></div></a>
-      <a class="card" href="https://play.google.com/store/apps/details?id=com.toredex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener"><img src="/assets/hub/toredex.webp" alt="" width="44" height="44" loading="lazy" decoding="async" /><div><h3>ToreDex</h3><p>Tore und Türen prüfen.</p><span class="app">Bei Google Play laden</span></div></a>
-      <a class="card" href="https://play.google.com/store/apps/details?id=com.gurtdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener"><img src="/assets/hub/gurtdex.webp" alt="" width="44" height="44" loading="lazy" decoding="async" /><div><h3>GurtDex</h3><p>Schutzausrüstung gegen Absturz prüfen.</p><span class="app">Bei Google Play laden</span></div></a>
-      <a class="card" href="https://play.google.com/store/apps/details?id=com.geruestdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener"><img src="/assets/hub/geruestdex.webp" alt="" width="44" height="44" loading="lazy" decoding="async" /><div><h3>GerüstDex</h3><p>Gerüste prüfen und freigeben.</p><span class="app">Bei Google Play laden</span></div></a>
-      <a class="card" href="https://play.google.com/store/apps/details?id=com.regaldex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener"><img src="/assets/hub/regaldex.webp" alt="" width="44" height="44" loading="lazy" decoding="async" /><div><h3>RegalDex</h3><p>Lagerregale kontrollieren.</p><span class="app">Bei Google Play laden</span></div></a>
-      <a class="card" href="https://play.google.com/store/apps/details?id=com.hebedex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener"><img src="/assets/hub/hebedex.webp" alt="" width="44" height="44" loading="lazy" decoding="async" /><div><h3>HebeDex</h3><p>Ketten, Hebebänder und Zurrgurte prüfen.</p><span class="app">Bei Google Play laden</span></div></a>
-      <a class="card" href="https://play.google.com/store/apps/details?id=com.safedex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener"><img src="/assets/hub/schutzdex.webp" alt="" width="44" height="44" loading="lazy" decoding="async" /><div><h3>SchutzDex</h3><p>Unterweisungen und Gefährdungsbeurteilung.</p><span class="app">Bei Google Play laden</span></div></a>
+    <dialog class="gx-blatt" aria-labelledby="gx-name"><div class="gx-in">
+      <div class="gx-griff" aria-hidden="true"></div>
+      <button class="gx-zu" type="button" aria-label="Schließen">×</button>
+      <div class="gx-kopfz"><img alt="" width="72" height="72" /><div><h2 id="gx-name"></h2><p id="gx-nutzen"></p></div></div>
+      <ol class="gx-tut">
+        <li style="--i:0" id="gx-1"><span><b>App laden</b><span id="gx-1t">Kostenlos bei Google Play.</span></span></li>
+        <li style="--i:1"><span><b>Anmelden</b>Am schnellsten mit Google, sonst mit einer E-Mail-Adresse, die du kurz bestätigst. Fragt die App nach deinem Betrieb, leg ihn gleich an.</span></li>
+        <li style="--i:2"><span><b>Geschenk einlösen</b><span id="gx-3t"></span></span></li>
+      </ol>
+      <a class="gx-los" target="_blank" rel="noopener"></a>
+      <p class="gx-unter">Kein Abo, keine Zahlungsdaten</p>
+    </div></dialog>
     </div>
 
-    <h2>Fuhrpark und Fahrten</h2>
-    <div class="grid">
-      <a class="card" href="https://play.google.com/store/apps/details?id=com.kfzdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener"><img src="/assets/hub/kfzdex.webp" alt="" width="44" height="44" loading="lazy" decoding="async" /><div><h3>KfzDex</h3><p>UVV-Prüfung und Führerscheinkontrolle mit Fristen.</p><span class="app">Bei Google Play laden</span></div></a>
-      <a class="card" href="https://play.google.com/store/apps/details?id=com.routelog.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener"><img src="/assets/hub/tourdex.webp" alt="" width="44" height="44" loading="lazy" decoding="async" /><div><h3>TourDex</h3><p>Fahrtenbuch per GPS mit PDF.</p><span class="app">Bei Google Play laden</span></div></a>
-    </div>
-
-    <h2>Angebote, Projekte und Haus</h2>
-    <div class="grid">
-      <a class="card" href="https://play.google.com/store/apps/details?id=com.installateurdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener"><img src="/assets/hub/installateurdex.webp" alt="" width="44" height="44" loading="lazy" decoding="async" /><div><h3>AngebotDex</h3><p>Angebot einsprechen, mit deinen Preisen und deinem Logo.</p><span class="app">Bei Google Play laden</span></div></a>
-      <a class="card" href="https://play.google.com/store/apps/details?id=com.craftlog.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener"><img src="/assets/hub/craftdex.webp" alt="" width="44" height="44" loading="lazy" decoding="async" /><div><h3>CraftDex</h3><p>Projekt-Tagebuch: Schritte, Fotos, Stunden, Kosten.</p><span class="app">Bei Google Play laden</span></div></a>
-      <a class="card" href="https://play.google.com/store/apps/details?id=com.archio.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener"><img src="/assets/hub/dokudex.webp" alt="" width="44" height="44" loading="lazy" decoding="async" /><div><h3>DokuDex</h3><p>Dokumente scannen, verstehen und an Fristen erinnern lassen.</p><span class="app">Bei Google Play laden</span></div></a>
-      <a class="card" href="https://play.google.com/store/apps/details?id=com.hausdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dgeschenk" target="_blank" rel="noopener"><img src="/assets/hub/hausdex.webp" alt="" width="44" height="44" loading="lazy" decoding="async" /><div><h3>HausDex</h3><p>Das Scheckheft fürs Haus.</p><span class="app">Bei Google Play laden</span></div></a>
-    </div>
-
-    <div class="note">
-      <p><b style="color:#EAF0FA">Bedingungen:</b> Einlösbar bis 04.01.2027, 23:59 Uhr, in den Android-Apps, einmal je Konto und App, in Deutschland, Österreich und der Schweiz. Im Team löst die Inhaberin oder der Inhaber ein. Wo du Pro schon hast, ändert sich nichts. Nicht dabei sind Mietzeuge, Laufzettel, Wechselzeit und die Sammel-App Dexware.</p>
-      <p>Fragen? Schreib uns: <a href="mailto:support@dexware.app" style="color:#BFD3FF;text-decoration:underline">support@dexware.app</a></p>
-    </div>
-    </div>
-
-    <section class="hero" id="ende">
+    <section class="hero" id="ende" style="padding:44px 0 20px;max-width:780px">
       <h1>Die Geschenkwoche ist vorbei</h1>
-      <p class="lead">Danke, dass du dabei warst! Wochen, die du schon eingelöst hast, laufen bis zu ihrem Ende weiter. Alle Apps findest du auf der <a href="/#apps" style="color:#BFD3FF;text-decoration:underline">Startseite</a>.</p>
+      <p style="font-size:18px;color:#9DABC6;margin-top:18px">Danke, dass du dabei warst! Wochen, die du schon eingelöst hast, laufen bis zu ihrem Ende weiter. Alle Apps findest du auf der <a href="/#apps" style="color:#BFD3FF;text-decoration:underline">Startseite</a>.</p>
     </section>
   </div>
+  <script>
+  (function(){
+    'use strict';
+    var w=document.documentElement,blatt=document.querySelector('.gx-blatt'),$=function(i){return document.getElementById(i)};
+    var ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);
+    if(ios)w.classList.add('ios');
+    // Über die Werbung gekommen? Dann steht das auch in der Statistik von Google Play. Es wird nichts gespeichert.
+    if(/[?&]utm_source=google(&|$)/.test(location.search))document.querySelectorAll('a[data-app]').forEach(function(a){a.href=a.href.replace('utm_source%3Ddexware-hub%26utm_medium%3Dweb','utm_source%3Dgoogle%26utm_medium%3Dcpc')});
+    // Film: einmal aufgehen, danach schweben die Apps weiter. Nicht bei „weniger Bewegung“ oder Datensparen.
+    var f=document.querySelector('.gx-film video'),spar=navigator.connection&&navigator.connection.saveData;
+    function bild(){document.querySelector('.gx-film img').src='/assets/geschenk-bild.webp'}
+    if(spar||matchMedia('(prefers-reduced-motion: reduce)').matches)bild();
+    else if(f&&!w.classList.contains('vorbei')){
+      var warten=setTimeout(bild,6000);
+      f.muted=true;f.style.opacity=0;
+      f.innerHTML='<source src="/assets/geschenk-film.mp4" type="video/mp4"><source src="/assets/geschenk-film.webm" type="video/webm">';f.load();
+      f.addEventListener('playing',function(){clearTimeout(warten);f.style.opacity=1},{once:true});
+      f.addEventListener('ended',function(){f.currentTime=2.6;var q=f.play();if(q&&q.catch)q.catch(function(){})});
+      var p=f.play();if(p&&p.catch)p.catch(bild);
+      if('IntersectionObserver'in window)new IntersectionObserver(function(e){if(e[0].isIntersecting){var q=f.play();if(q&&q.catch)q.catch(function(){})}else f.pause()}).observe(f);
+    }
+    if(w.classList.contains('vorbei')||!blatt||!blatt.showModal)return;
+    var los=blatt.querySelector('.gx-los'),eins=$('gx-1');
+    function auf(a){
+      var d=a.dataset;$('gx-name').textContent=d.name;$('gx-nutzen').textContent=d.nutzen;blatt.querySelector('.gx-kopfz img').src='/assets/hub/'+d.app+'.webp';
+      eins.classList.remove('da');$('gx-1t').textContent='Kostenlos bei Google Play.';
+      $('gx-3t').textContent=d.app==='schutzdex'?'Das geht noch nicht in SchutzDex selbst. Lade dafür eine der anderen 18 Apps, melde dich dort mit derselben E-Mail-Adresse an, öffne „Dein Weihnachtsgeschenk“ und tippe bei SchutzDex auf „Einlösen“.'
+        :'Geht das Geschenk nicht von selbst auf, tippe '+(d.app==='winterdex'?'auf „Einstellungen“':d.app==='craftdex'?'oben rechts auf das Zahnrad':'auf „Mehr“')+' und dann auf „Dein Weihnachtsgeschenk“. Dort bei '+d.name+' auf „Einlösen“ tippen.';
+      los.href=ios?'https://dexware.app/geschenk.html#'+d.app:a.href;los.textContent=ios?'Link an ein Android-Handy schicken':d.name+' laden';blatt.showModal();blatt.scrollTop=0;
+    }
+    document.querySelectorAll('a[data-app]').forEach(function(a){a.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();auf(a)})});
+    los.addEventListener('click',function(e){
+      // iPhone und iPad: Link teilen statt Google Play öffnen
+      if(ios){e.preventDefault();var u=los.href,fertig=function(){los.textContent='Link kopiert'};
+        if(navigator.share)navigator.share({title:'1 Woche Pro geschenkt',url:u}).catch(function(){});
+        else if(navigator.clipboard)navigator.clipboard.writeText(u).then(fertig,function(){});
+        return}
+      setTimeout(function(){eins.classList.add('da');$('gx-1t').textContent='Bei Google Play geöffnet. Mach nach dem Laden mit Schritt 2 weiter.';los.textContent='Nochmal bei Google Play öffnen'},600);
+    });
+    // Am Handy öffnet derselbe Tab gleich die Play-Store-App, diese Seite bleibt offen
+    if(/Android/.test(navigator.userAgent))los.removeAttribute('target');
+    blatt.querySelector('.gx-zu').addEventListener('click',function(){blatt.close()});
+    blatt.addEventListener('click',function(e){if(e.target===blatt)blatt.close()});
+    // Direkter Link zu einer App: geschenk.html#winterdex
+    var h=location.hash.slice(1),z=/^[a-z]+$/.test(h)&&document.querySelector('a[data-app="'+h+'"]');if(z)auf(z);
+  })();
+  </script>
 
   <footer>
     <div class="wrap foot">
