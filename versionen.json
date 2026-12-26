@@ -1,10 +1,10 @@
 {
  "com.winterdex.app": {
   "android": {
-   "code": 84,
-   "name": "1.1.10",
-   "ab": "2026-12-23",
-   "text": "Das Weihnachtsgeschenk kommt jetzt direkt nach dem Update. Bis 4. Januar: eine Woche Pro gratis."
+   "code": 85,
+   "name": "1.1.11",
+   "ab": "2026-12-26",
+   "text": "Neu mit Pro: Dein Auftraggeber bekommt den Nachweis abends automatisch per Mail."
   }
  },
  "com.leiterdex.app": {
