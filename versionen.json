@@ -215,7 +215,26 @@
    "name": "1.1.24",
    "ab": "2026-12-25",
    "text": "Jetzt in 14 Sprachen. Fahrzeuge mit Mängeln bleiben rot, bis eine neuere Prüfung bestanden ist."
-  }
+  },
+  "laenderIso": [
+   "BE",
+   "BG",
+   "CZ",
+   "DK",
+   "FI",
+   "FR",
+   "GB",
+   "HU",
+   "IE",
+   "IT",
+   "LI",
+   "LU",
+   "NL",
+   "NO",
+   "PL",
+   "RO",
+   "SE"
+  ]
  },
  "com.safedex.app": {
   "android": {
@@ -300,7 +319,26 @@
    "ab": "2026-12-25",
    "wichtig": true,
    "text": "Bitte Fristen nachsehen: Ein getipptes Datum konnte beim Speichern verloren gehen. Das ist behoben."
-  }
+  },
+  "laenderIso": [
+   "BE",
+   "BG",
+   "CZ",
+   "DK",
+   "FI",
+   "FR",
+   "GB",
+   "HU",
+   "IE",
+   "IT",
+   "LI",
+   "LU",
+   "NL",
+   "NO",
+   "PL",
+   "RO",
+   "SE"
+  ]
  },
  "com.objektdex.app": {
   "android": {
@@ -326,7 +364,26 @@
    "name": "1.0.21",
    "ab": "2026-12-24",
    "text": "Jetzt in 14 Sprachen. Jeder Elternteil stellt die Sprache unter „Mehr“ → „Einstellungen“ → „Sprache“ für sich ein."
-  }
+  },
+  "laenderIso": [
+   "BE",
+   "BG",
+   "CZ",
+   "DK",
+   "FI",
+   "FR",
+   "GB",
+   "HU",
+   "IE",
+   "IT",
+   "LI",
+   "LU",
+   "NL",
+   "NO",
+   "PL",
+   "RO",
+   "SE"
+  ]
  },
  "com.baumdex.app": {
   "android": {
