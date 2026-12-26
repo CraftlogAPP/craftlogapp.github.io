@@ -169,15 +169,19 @@
   },
   "laenderIso": [
    "BE",
+   "BG",
+   "CZ",
    "DK",
    "FI",
    "GB",
+   "HU",
    "IE",
    "IT",
    "LI",
    "LU",
    "NL",
    "NO",
+   "PL",
    "RO",
    "SE"
   ]
@@ -310,7 +314,26 @@
    "ab": "2026-12-25",
    "wichtig": true,
    "text": "Behoben: Ein getipptes Datum konnte verloren gehen. Danach bitte Einzug, Auszug, Kaution und Mängel ansehen."
-  }
+  },
+  "laenderIso": [
+   "BE",
+   "BG",
+   "CZ",
+   "DK",
+   "FI",
+   "FR",
+   "GB",
+   "HU",
+   "IE",
+   "IT",
+   "LI",
+   "LU",
+   "NL",
+   "NO",
+   "PL",
+   "RO",
+   "SE"
+  ]
  },
  "com.hausdex.app": {
   "android": {
