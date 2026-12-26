@@ -147,7 +147,7 @@
         <h1>1 Woche Pro <em>geschenkt</em></h1>
         <p class="gx-lead">In jeder dieser 19 Apps. <span>Einlösbar bis 4. Januar.</span></p>
       </div>
-      <div class="gx-film" aria-hidden="true"><img src="/assets/geschenk-film.webp" alt="" width="720" height="720" fetchpriority="high" /><video muted playsinline preload="none" tabindex="-1" width="720" height="720"></video></div>
+      <div class="gx-film" aria-hidden="true"><img src="/assets/geschenk-paket.webp" alt="" width="1080" height="1080" fetchpriority="high" /><video muted playsinline preload="none" tabindex="-1" width="1080" height="1080"></video></div>
       <div class="gx-start">
         <h2 id="aufgabe">Was steht bei dir an?</h2>
         <div class="gx-aufs">
@@ -246,12 +246,12 @@
     if(/[?&]utm_source=google(&|$)/.test(location.search))document.querySelectorAll('a[data-app]').forEach(function(a){a.href=a.href.replace('utm_source%3Ddexware-hub%26utm_medium%3Dweb','utm_source%3Dgoogle%26utm_medium%3Dcpc')});
     // Film: einmal aufgehen, danach schweben die Apps weiter. Nicht bei „weniger Bewegung“ oder Datensparen.
     var f=document.querySelector('.gx-film video'),spar=navigator.connection&&navigator.connection.saveData;
-    function bild(){document.querySelector('.gx-film img').src='/assets/geschenk-bild.webp'}
+    function bild(){document.querySelector('.gx-film img').src='/assets/geschenk-paket-offen.webp'}
     if(spar||matchMedia('(prefers-reduced-motion: reduce)').matches)bild();
     else if(f&&!w.classList.contains('vorbei')){
       var warten=setTimeout(bild,6000);
       f.muted=true;f.style.opacity=0;
-      f.innerHTML='<source src="/assets/geschenk-film.mp4" type="video/mp4"><source src="/assets/geschenk-film.webm" type="video/webm">';f.load();
+      f.src='/assets/geschenk-paket.mp4';f.load();
       f.addEventListener('playing',function(){clearTimeout(warten);f.style.opacity=1},{once:true});
       f.addEventListener('ended',function(){f.currentTime=2.6;var q=f.play();if(q&&q.catch)q.catch(function(){})});
       var p=f.play();if(p&&p.catch)p.catch(bild);
