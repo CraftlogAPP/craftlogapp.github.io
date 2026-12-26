@@ -337,11 +337,11 @@
  },
  "com.hausdex.app": {
   "android": {
-   "code": 25,
-   "name": "1.0.24",
-   "ab": "2026-12-25",
+   "code": 26,
+   "name": "1.0.25",
+   "ab": "2026-12-27",
    "wichtig": true,
-   "text": "Bitte Fristen nachsehen: Ein getipptes Datum konnte beim Speichern verloren gehen. Das ist behoben."
+   "text": "Bitte Fristen nachsehen (getipptes Datum konnte verloren gehen), im Steuer-Helfer (Deutschland) auch „bar bezahlt“."
   },
   "laenderIso": [
    "BE",
