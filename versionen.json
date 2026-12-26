@@ -159,10 +159,11 @@
  },
  "com.laufzettel.app": {
   "android": {
-   "code": 21,
-   "name": "1.0.20",
-   "ab": "2026-12-24",
-   "text": "Neu: Jetzt in 14 Sprachen. Die Sprache wählst du unter „Mehr“ → „Einstellungen“ → „Sprache“."
+   "code": 22,
+   "name": "1.0.21",
+   "ab": "2026-12-26",
+   "wichtig": true,
+   "text": "Behoben: Nachtschichten am Monatsende zählten teils zu kurz. Arbeitszeitbuch bitte nach dem Update neu erstellen."
   }
  },
  "com.wechselzeit.app": {
