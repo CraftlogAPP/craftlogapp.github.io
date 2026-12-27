@@ -1,6 +1,6 @@
 # Dexware
 
-> Dexware ist das App-Zentrum für alles, was belegt sein muss — vom Winterdienst über Spielplätze, Bäume und Fuhrpark bis zu den Prüfpflichten im Betrieb. 21 Apps bei Google Play, für Deutschland, Österreich und die Schweiz, viele auch für weitere Länder in Europa, Web-Dashboard inklusive. Die 9 Prüf-Apps gibt es einzeln oder zusammen im Prüf-Paket für 24,99 € im Monat oder 199,99 € im Jahr; WinterDex und alle übrigen Apps haben einen eigenen Tarif.
+> Dexware ist das App-Zentrum für alles, was belegt sein muss — vom Winterdienst über Spielplätze, Bäume und Fuhrpark bis zu den Prüfpflichten im Betrieb. 22 Apps bei Google Play, für Deutschland, Österreich und die Schweiz, viele auch für weitere Länder in Europa, Web-Dashboard inklusive. Die 9 Prüf-Apps gibt es einzeln oder zusammen im Prüf-Paket für 24,99 € im Monat oder 199,99 € im Jahr; WinterDex und alle übrigen Apps haben einen eigenen Tarif.
 
 Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Angaben auf https://dexware.app/ und auf den Seiten der einzelnen Apps. Anbieter: Dexware, Kontakt: support@dexware.app.
 
@@ -49,10 +49,11 @@ Räumen, streuen, Objekte betreuen — jeder Einsatz belegt.
 
 ### Gemeinde & Bauhof
 
-Spielplätze, Bäume und Fahrzeuge kontrollieren — mit Nachweis.
+Spielplätze, Bäume, Bäder und Fahrzeuge kontrollieren — mit Nachweis.
 
 - [SpielDex](https://spieldex.dexware.app/): Spielplatzkontrolle angelehnt an DIN EN 1176 mit PDF-Kontrollbuch. Bei Google Play, am iPhone im Browser. Pro 9,99 € im Monat oder 79,99 € im Jahr.
 - [BaumDex](https://baumdex.dexware.app/): Baumkataster und Verkehrssicherung — Kontrollen nachvollziehbar belegt. Bei Google Play.
+- [BadeDex](https://badedex.dexware.app/): Betriebstagebuch Bad: Betriebstagebuch für Bad, Whirlpool und Sauna — Messwerte mit Grenzwert-Check, Vorkommnisse mit Maßnahme, PDF. Bei Google Play. Pro 14,99 € im Monat oder 79,99 € im Jahr.
 - [KfzDex](https://kfzdex.dexware.app/): Fuhrpark & UVV: UVV-Prüfung und Führerscheinkontrolle mit Fristen-Ampel. Bei Google Play, am iPhone im Browser. Pro 9,99 € im Monat oder 79,99 € im Jahr.
 - [Dexware für Gemeinden](https://dexware.app/kommunal/)
 
@@ -111,6 +112,7 @@ Die iPhone-Apps sind noch in Arbeit. Bis dahin laufen diese Apps am iPhone und i
 - [ObjektDex](https://objektdex.dexware.app/llms.txt)
 - [SpielDex](https://spieldex.dexware.app/llms.txt)
 - [BaumDex](https://baumdex.dexware.app/llms.txt)
+- [BadeDex](https://badedex.dexware.app/llms.txt)
 - [KfzDex](https://kfzdex.dexware.app/llms.txt)
 - [HausDex](https://hausdex.dexware.app/llms.txt)
 - [TourDex](https://tourdex.dexware.app/llms.txt)

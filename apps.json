@@ -148,6 +148,17 @@
    "en": "Tree register & tree inspections"
   },
   {
+   "id": "badedex",
+   "name": "BadeDex",
+   "pkg": "com.badedex.app",
+   "icon": "https://dexware.app/assets/badedex-icon.png",
+   "color": "#22D3EE",
+   "url": "https://badedex.dexware.app",
+   "play": true,
+   "de": "Bad, Whirlpool & Sauna: Betriebstagebuch",
+   "en": "Pool, hot tub & sauna operations log"
+  },
+  {
    "id": "kfzdex",
    "name": "KfzDex",
    "pkg": "com.kfzdex.app",
