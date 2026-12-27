@@ -64,11 +64,11 @@
  },
  "com.geruestdex.app": {
   "android": {
-   "code": 38,
-   "name": "1.3.26",
+   "code": 39,
+   "name": "1.3.27",
    "ab": "2026-12-27",
    "wichtig": true,
-   "text": "Behoben: Oben konnte „Alles geprüft“ stehen, obwohl eine Prüfung fehlte. Bitte einmal nachsehen, was fällig ist."
+   "text": "Behoben: Nach einer Nacht im Hintergrund konnte die Übersicht noch den Stand von gestern zeigen. Bitte nachsehen."
   },
   "laenderIso": [
    "BE",
