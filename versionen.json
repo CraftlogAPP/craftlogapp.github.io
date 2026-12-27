@@ -1,11 +1,11 @@
 {
  "com.winterdex.app": {
   "android": {
-   "code": 89,
-   "name": "1.1.14",
+   "code": 91,
+   "name": "1.1.16",
    "ab": "2026-12-27",
    "wichtig": true,
-   "text": "Neu: „Weiter fahren“ bei Straßen-Touren. Behoben: „Pflicht seit …“ rechnete an Feiertagen mit der falschen Zeit."
+   "text": "Behoben: Nicht angenommene Einsätze zählen nicht mehr als erledigt. Neu: Einführung, „Weiter fahren“ bei Touren."
   }
  },
  "com.leiterdex.app": {
