@@ -150,14 +150,22 @@
    "text": "Behoben: Oben konnte „Alles geprüft“ stehen, obwohl eine Prüfung fehlte. Bitte einmal nachsehen, was fällig ist."
   },
   "laenderIso": [
+   "BE",
    "BG",
    "CZ",
    "DK",
+   "FI",
    "FR",
    "GB",
+   "HU",
+   "IE",
+   "IT",
+   "LI",
    "LU",
+   "NL",
    "NO",
    "PL",
+   "RO",
    "SE"
   ]
  },
