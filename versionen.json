@@ -285,11 +285,11 @@
  },
  "com.hebedex.app": {
   "android": {
-   "code": 34,
-   "name": "1.0.26",
-   "ab": "2026-12-26",
+   "code": 35,
+   "name": "1.0.27",
+   "ab": "2026-12-27",
    "wichtig": true,
-   "text": "Behoben: Berichte ohne Netz konnten Mängel auslassen. Wichtige bitte mit Netz neu erstellen. Neu: 14 Sprachen."
+   "text": "Behoben: Im Prüftag fehlten Teile mit überfälliger Rissprüfung. Bitte einmal nachsehen, was fällig ist."
   },
   "laenderIso": [
    "BE",
