@@ -1,10 +1,11 @@
 {
  "com.winterdex.app": {
   "android": {
-   "code": 88,
-   "name": "1.1.13",
-   "ab": "2026-12-26",
-   "text": "Karte und „Fahrten“ zeigen eine Straßen-Tour erst als erledigt, wenn alle Straßen gefahren sind."
+   "code": 89,
+   "name": "1.1.14",
+   "ab": "2026-12-27",
+   "wichtig": true,
+   "text": "Neu: „Weiter fahren“ bei Straßen-Touren. Behoben: „Pflicht seit …“ rechnete an Feiertagen mit der falschen Zeit."
   }
  },
  "com.leiterdex.app": {
