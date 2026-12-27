@@ -452,5 +452,13 @@
    "ab": "2026-12-25",
    "text": "Verkehrssicherung zeigt „Akute Gefahr“ ganz oben, die Übersicht auch nie geprüfte Bäume. Neu: 14 Sprachen."
   }
+ },
+ "com.badedex.app": {
+  "android": {
+   "code": 12,
+   "name": "1.0.11",
+   "ab": "2026-12-27",
+   "text": "Neu: Einführung mit Beispielen zum Antippen, 14 Sprachen. Behoben: Abgehakte Aufgaben bleiben beim Fortsetzen."
+  }
  }
 }
