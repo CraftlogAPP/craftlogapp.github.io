@@ -366,11 +366,11 @@
  },
  "com.objektdex.app": {
   "android": {
-   "code": 36,
-   "name": "1.1.15",
-   "ab": "2026-12-25",
+   "code": 37,
+   "name": "1.1.16",
+   "ab": "2026-12-27",
    "wichtig": true,
-   "text": "„Mangel melden“ hakt keine Leistungen mehr ab (bis 1.1.12 möglich). Reine Mängel zählen nicht mehr als Einsatz."
+   "text": "Behoben: Soll/Ist konnte Grün zeigen, obwohl Termine offen waren. Bitte nach dem Update noch einmal ansehen."
   }
  },
  "com.laufzettel.app": {
