@@ -175,11 +175,11 @@
  },
  "com.spieldex.app": {
   "android": {
-   "code": 39,
-   "name": "1.3.27",
+   "code": 40,
+   "name": "1.3.28",
    "ab": "2026-12-27",
    "wichtig": true,
-   "text": "Bitte nachsehen, was fällig ist: „Alles geprüft“ konnte falsch sein. Wichtige Berichte mit Netz neu erstellen."
+   "text": "Behoben: Nach einer Nacht im Hintergrund konnte die Übersicht noch den Stand von gestern zeigen. Bitte nachsehen."
   },
   "laenderIso": [
    "BE",
