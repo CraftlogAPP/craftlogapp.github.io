@@ -419,10 +419,11 @@
  },
  "com.wechselzeit.app": {
   "android": {
-   "code": 22,
-   "name": "1.0.21",
-   "ab": "2026-12-24",
-   "text": "Jetzt in 14 Sprachen. Jeder Elternteil stellt die Sprache unter „Mehr“ → „Einstellungen“ → „Sprache“ für sich ein."
+   "code": 26,
+   "name": "1.0.25",
+   "ab": "2026-12-27",
+   "wichtig": true,
+   "text": "Behoben: Der PDF-Auszug enthält jetzt nur, was wirklich angekommen ist. Wichtige Auszüge bitte neu erstellen."
   },
   "laenderIso": [
    "BE",
