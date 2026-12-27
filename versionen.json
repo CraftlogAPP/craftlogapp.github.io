@@ -281,10 +281,10 @@
  },
  "com.routelog.app": {
   "android": {
-   "code": 70,
-   "name": "1.1.24",
-   "ab": "2026-12-25",
-   "text": "Nimmt der Server eine Änderung nicht an, werden alle übrigen trotzdem gesichert. Konto löschen fragt zweimal nach."
+   "code": 71,
+   "name": "1.1.25",
+   "ab": "2026-12-27",
+   "text": "Neu: Einführung mit Beispielfahrten. Sicherer: Bricht die Verbindung beim Abgleich ab, bleibt alles, wie es ist."
   }
  },
  "com.hebedex.app": {
