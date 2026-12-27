@@ -391,11 +391,11 @@
  },
  "com.laufzettel.app": {
   "android": {
-   "code": 22,
-   "name": "1.0.21",
-   "ab": "2026-12-26",
+   "code": 25,
+   "name": "1.0.24",
+   "ab": "2026-12-27",
    "wichtig": true,
-   "text": "Behoben: Nachtschichten am Monatsende zählten teils zu kurz. Arbeitszeitbuch bitte nach dem Update neu erstellen."
+   "text": "Dem Chef schenken wir 1 Woche Team 5. Behoben: Fehler im Arbeitszeitbuch. Wichtige Bücher bitte neu erstellen."
   },
   "laenderIso": [
    "BE",
