@@ -129,7 +129,7 @@
    "id": "spieldex",
    "name": "SpielDex",
    "pkg": "com.spieldex.app",
-   "icon": "https://dexware.app/assets/spieldex-icon.png",
+   "icon": "https://dexware.app/assets/spieldex-icon.png?v=261228",
    "color": "#EA5A47",
    "url": "https://spieldex.dexware.app",
    "play": false,
@@ -374,7 +374,7 @@
      "id": "spieldex",
      "name": "SpielDex",
      "pkg": "com.spieldex.app",
-     "icon": "https://dexware.app/assets/spieldex-icon.png",
+     "icon": "https://dexware.app/assets/spieldex-icon.png?v=261228",
      "color": "#EA5A47",
      "soon": false
     },
