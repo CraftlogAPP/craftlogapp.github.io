@@ -50,7 +50,7 @@
    "id": "leiterdex",
    "name": "LeiterDex",
    "pkg": "com.leiterdex.app",
-   "icon": "https://dexware.app/assets/leiterdex-icon.png",
+   "icon": "https://dexware.app/assets/leiterdex-icon.png?v=261228",
    "color": "#2563EB",
    "url": "https://leiterdex.dexware.app",
    "play": false,
@@ -316,7 +316,7 @@
      "id": "leiterdex",
      "name": "LeiterDex",
      "pkg": "com.leiterdex.app",
-     "icon": "https://dexware.app/assets/leiterdex-icon.png",
+     "icon": "https://dexware.app/assets/leiterdex-icon.png?v=261228",
      "color": "#2563EB",
      "soon": false
     },
