@@ -118,7 +118,7 @@
    "id": "objektdex",
    "name": "ObjektDex",
    "pkg": "com.objektdex.app",
-   "icon": "https://dexware.app/assets/objektdex-icon.png",
+   "icon": "https://dexware.app/assets/objektdex-icon.png?v=261228",
    "color": "#34D8A6",
    "url": "https://objektdex.dexware.app",
    "play": false,
@@ -424,7 +424,7 @@
      "id": "objektdex",
      "name": "ObjektDex",
      "pkg": "com.objektdex.app",
-     "icon": "https://dexware.app/assets/objektdex-icon.png",
+     "icon": "https://dexware.app/assets/objektdex-icon.png?v=261228",
      "color": "#34D8A6",
      "soon": false
     }
