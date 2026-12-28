@@ -28,7 +28,7 @@
    "id": "geruestdex",
    "name": "GerüstDex",
    "pkg": "com.geruestdex.app",
-   "icon": "https://dexware.app/assets/geruestdex-icon.png",
+   "icon": "https://dexware.app/assets/geruestdex-icon.png?v=261228",
    "color": "#14B8A6",
    "url": "https://geruestdex.dexware.app",
    "play": false,
@@ -300,7 +300,7 @@
      "id": "geruestdex",
      "name": "GerüstDex",
      "pkg": "com.geruestdex.app",
-     "icon": "https://dexware.app/assets/geruestdex-icon.png",
+     "icon": "https://dexware.app/assets/geruestdex-icon.png?v=261228",
      "color": "#14B8A6",
      "soon": false
     },
