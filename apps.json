@@ -107,7 +107,7 @@
    "id": "winterdex",
    "name": "WinterDex",
    "pkg": "com.winterdex.app",
-   "icon": "https://dexware.app/assets/winterdex-icon.png",
+   "icon": "https://dexware.app/assets/winterdex-icon.png?v=261228",
    "color": "#0EA5E9",
    "url": "https://winterdex.dexware.app",
    "play": false,
@@ -416,7 +416,7 @@
      "id": "winterdex",
      "name": "WinterDex",
      "pkg": "com.winterdex.app",
-     "icon": "https://dexware.app/assets/winterdex-icon.png",
+     "icon": "https://dexware.app/assets/winterdex-icon.png?v=261228",
      "color": "#0EA5E9",
      "soon": false
     },
