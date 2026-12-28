@@ -6,7 +6,7 @@
    "id": "gurtdex",
    "name": "GurtDex",
    "pkg": "com.gurtdex.app",
-   "icon": "https://dexware.app/assets/gurtdex-icon.png",
+   "icon": "https://dexware.app/assets/gurtdex-icon.png?v=261228",
    "color": "#DB2777",
    "url": "https://gurtdex.dexware.app",
    "play": false,
@@ -284,7 +284,7 @@
      "id": "gurtdex",
      "name": "GurtDex",
      "pkg": "com.gurtdex.app",
-     "icon": "https://dexware.app/assets/gurtdex-icon.png",
+     "icon": "https://dexware.app/assets/gurtdex-icon.png?v=261228",
      "color": "#DB2777",
      "soon": false
     },
