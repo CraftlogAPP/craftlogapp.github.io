@@ -1,9 +1,9 @@
 {
  "com.winterdex.app": {
   "android": {
-   "code": 91,
-   "name": "1.1.16",
-   "ab": "2026-12-27",
+   "code": 93,
+   "name": "1.1.18",
+   "ab": "2026-12-28",
    "wichtig": true,
    "text": "Behoben: Nicht angenommene Einsätze zählen nicht mehr als erledigt. Neu: Einführung, „Weiter fahren“ bei Touren."
   }
