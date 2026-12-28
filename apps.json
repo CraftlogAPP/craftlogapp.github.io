@@ -239,7 +239,7 @@
    "id": "laufzettel",
    "name": "Laufzettel",
    "pkg": "com.laufzettel.app",
-   "icon": "https://dexware.app/assets/laufzettel-icon-512.png",
+   "icon": "https://dexware.app/assets/laufzettel-icon-512.png?v=261228",
    "color": "#F5B544",
    "url": "https://laufzettel.dexware.app",
    "play": true,
