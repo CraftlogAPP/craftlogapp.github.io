@@ -382,11 +382,10 @@
  },
  "com.objektdex.app": {
   "android": {
-   "code": 37,
-   "name": "1.1.16",
-   "ab": "2026-12-27",
-   "wichtig": true,
-   "text": "Behoben: Soll/Ist konnte Grün zeigen, obwohl Termine offen waren. Bitte nach dem Update noch einmal ansehen."
+   "code": 38,
+   "name": "1.1.17",
+   "ab": "2026-12-28",
+   "text": "Neu: Feiertage im Abfuhrkalender für 17 weitere Länder, Balken je Tag in der Einsatz-Liste."
   }
  },
  "com.laufzettel.app": {
