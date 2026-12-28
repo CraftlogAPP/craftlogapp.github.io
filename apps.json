@@ -39,7 +39,7 @@
    "id": "feuerdex",
    "name": "FeuerDex",
    "pkg": "com.feuerdex.app",
-   "icon": "https://dexware.app/assets/feuerdex-icon.png",
+   "icon": "https://dexware.app/assets/feuerdex-icon.png?v=261228",
    "color": "#DC2626",
    "url": "https://feuerdex.dexware.app",
    "play": false,
@@ -308,7 +308,7 @@
      "id": "feuerdex",
      "name": "FeuerDex",
      "pkg": "com.feuerdex.app",
-     "icon": "https://dexware.app/assets/feuerdex-icon.png",
+     "icon": "https://dexware.app/assets/feuerdex-icon.png?v=261228",
      "color": "#DC2626",
      "soon": false
     },
