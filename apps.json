@@ -148,6 +148,17 @@
    "en": "Tree register & tree inspections"
   },
   {
+   "id": "wegedex",
+   "name": "WegeDex",
+   "pkg": "com.wegedex.app",
+   "icon": "https://dexware.app/assets/wegedex-icon.png",
+   "color": "#FBBF24",
+   "url": "https://wegedex.dexware.app",
+   "play": true,
+   "de": "Straßen, Wege & Brücken kontrollieren",
+   "en": "Road, path & bridge inspections"
+  },
+  {
    "id": "badedex",
    "name": "BadeDex",
    "pkg": "com.badedex.app",
