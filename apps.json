@@ -239,7 +239,7 @@
    "id": "mietzeuge",
    "name": "Mietzeuge",
    "pkg": "com.mietzeuge.app",
-   "icon": "https://dexware.app/assets/mietzeuge-icon-512.png",
+   "icon": "https://dexware.app/assets/mietzeuge-icon-512.png?v=261229",
    "color": "#2DD4BF",
    "url": "https://mietzeuge.dexware.app",
    "play": true,
