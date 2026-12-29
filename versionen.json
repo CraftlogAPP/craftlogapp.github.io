@@ -245,10 +245,10 @@
  },
  "com.kfzdex.app": {
   "android": {
-   "code": 45,
-   "name": "1.1.24",
-   "ab": "2026-12-25",
-   "text": "Jetzt in 14 Sprachen. Fahrzeuge mit Mängeln bleiben rot, bis eine neuere Prüfung bestanden ist."
+   "code": 48,
+   "name": "1.1.27",
+   "ab": "2026-12-30",
+   "text": "Angefangene UVV-Prüfungen bleiben auf dem Handy, wenn die App zugeht. Fristen stimmen am neuen Tag auch ohne Netz."
   },
   "laenderIso": [
    "BE",

@@ -173,7 +173,7 @@
    "id": "kfzdex",
    "name": "KfzDex",
    "pkg": "com.kfzdex.app",
-   "icon": "https://dexware.app/assets/kfzdex-icon.png",
+   "icon": "https://dexware.app/assets/kfzdex-icon.png?v=261230",
    "color": "#F97316",
    "url": "https://kfzdex.dexware.app",
    "play": false,
