@@ -159,7 +159,13 @@
    "name": "1.3.29",
    "ab": "2026-12-29",
    "wichtig": true,
-   "text": "Behoben: Nach einer Nacht im Hintergrund konnte die Übersicht noch den Stand von gestern zeigen. Bitte nachsehen."
+   "text": "Behoben: Nach einer Nacht im Hintergrund konnte die Übersicht noch den Stand von gestern zeigen. Bitte nachsehen.",
+   "neu": {
+    "code": 43,
+    "name": "1.3.30",
+    "ab": "2026-12-29",
+    "text": "Neu: Bild nach dem Speichern und ein kurzer, leiser Ton nach einer Inspektion ohne offene Schäden."
+   }
   },
   "laenderIso": [
    "BE",
