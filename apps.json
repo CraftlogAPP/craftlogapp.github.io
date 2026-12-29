@@ -151,7 +151,7 @@
    "id": "badedex",
    "name": "BadeDex",
    "pkg": "com.badedex.app",
-   "icon": "https://dexware.app/assets/badedex-icon.png",
+   "icon": "https://dexware.app/assets/badedex-icon.png?v=261229",
    "color": "#22D3EE",
    "url": "https://badedex.dexware.app",
    "play": true,
