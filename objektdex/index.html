@@ -145,6 +145,21 @@
     .hero .phones .phone:last-child { margin-top: 44px; }
     @media (max-width: 1080px) and (min-width: 901px) { .hero .phones .phone { --pw: 176px; } }
     @media (max-width: 480px) { .hero .phones { gap: 10px; } .hero .phones .phone { --pw: 43vw; padding: 6px; } }
+/* Film im Kopf: Querformat am PC, eigenes Hochformat am Handy. Das Standbild steht zuerst da. */
+.film{pointer-events:none}.film-bild{position:relative;overflow:hidden}.film-bild img,.film-bild video{position:absolute;inset:1px;width:calc(100% - 2px);height:calc(100% - 2px);object-fit:cover}.film-bild video{opacity:0;transition:opacity .4s}.film.laeuft video{opacity:1}.film-bild::after{content:'';position:absolute;inset:0}
+.film-knopf{position:absolute;z-index:2;display:grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid rgba(255,255,255,.3);border-radius:50%;background:rgba(6,12,20,.66);color:#fff;cursor:pointer;pointer-events:auto;transition:background .2s,border-color .2s}.film-knopf:hover{background:rgba(6,12,20,.9);border-color:rgba(255,255,255,.6)}.film-knopf:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.film-knopf svg{width:20px;height:20px;fill:currentColor}.film-knopf .spiel,.film-knopf.steht .halt{display:none}.film-knopf.steht .spiel{display:block}
+.hero.mit-film{position:relative;overflow:hidden;background:var(--bg)}.hero.mit-film::before,.hero.mit-film::after{display:none}.hero.mit-film>.wrap{position:relative;z-index:1}
+@media (max-width:900px){.film-breit{display:none}.hero.mit-film>.wrap{grid-template-columns:minmax(0,1fr)}.hero.mit-film>.wrap>div:first-child{display:flex;flex-direction:column;width:100%}
+.film-hoch{position:relative;width:min(100vw,560px);margin:8px 0 0 50%;transform:translateX(-50%)}.film-hoch .film-bild{aspect-ratio:4/5}.film-hoch .film-bild::after{background:linear-gradient(var(--bg) .5%,transparent 8%,transparent 89%,var(--bg) 99.5%)}.film-hoch .film-knopf{right:16px;top:9%}
+.hero.mit-film .kicker{align-self:flex-start}.hero.mit-film.st-row-h .kicker{align-self:center}.hero.mit-film .cta{margin-top:22px}.hero.mit-film .sub{order:1;margin-top:18px}.hero.mit-film .film-hoch~*{order:2}.hero.mit-film .film-hoch~.film-text{order:0;margin:8px 0 0;font-size:14px;line-height:1.5;color:var(--muted)}}
+@media (min-width:561px) and (max-width:900px){.film-hoch .film-bild::after{background:linear-gradient(var(--bg) .5%,transparent 8%,transparent 89%,var(--bg) 99.5%),linear-gradient(90deg,var(--bg) .5%,transparent 14%,transparent 86%,var(--bg) 99.5%)}.film-hoch .film-knopf{right:12%}}
+@media (min-width:901px){.film-hoch{display:none}.film-text{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.hero.mit-film{display:flex;align-items:center;min-height:min(860px,calc(100svh - 64px));padding:0}.film-breit{position:absolute;z-index:0;inset:0}.film-breit .film-bild{position:absolute;top:0;height:min(100%,max(560px,calc(100svh - 64px)));aspect-ratio:16/9;max-width:100%;left:calc(50% + clamp(0px,(100vw - 1200px)*.12,60px));transform:translateX(-50%)}.film-breit img,.film-breit video{object-position:20% 50%}
+.film-breit .film-bild::after{background:linear-gradient(transparent 84%,var(--bg) 99.5%),linear-gradient(90deg,var(--bg) .5%,color-mix(in oklab,var(--bg) 96%,transparent) 5%,color-mix(in oklab,var(--bg) 89%,transparent) 9%,color-mix(in oklab,var(--bg) 81%,transparent) 12.5%,color-mix(in oklab,var(--bg) 68%,transparent) 17.5%,color-mix(in oklab,var(--bg) 57%,transparent) 22.5%,color-mix(in oklab,var(--bg) 57%,transparent) 27.5%,color-mix(in oklab,var(--bg) 57%,transparent) 32.5%,color-mix(in oklab,var(--bg) 56%,transparent) 37.5%,color-mix(in oklab,var(--bg) 56%,transparent) 42.5%,color-mix(in oklab,var(--bg) 56%,transparent) 47%,transparent 57%,transparent 88%,var(--bg) 99.5%)}.film-breit .film-knopf{right:max(22px,calc(50% - 538px));top:22px}
+.hero.mit-film>.wrap{display:block;width:100%;text-align:left;padding-top:48px;padding-bottom:48px;pointer-events:none}.hero.mit-film>.wrap>div:first-child{max-width:min(520px,46%);margin:0;pointer-events:auto}.hero.mit-film h1{font-size:clamp(32px,3.9vw,54px)}.hero.mit-film .sub{margin-left:0;margin-right:0}.hero.mit-film :is(.sub,.hint,.ios-tab small,.kpreis span){color:color-mix(in oklab,var(--ink) 85%,var(--bg))}.hero.mit-film .cta,.hero.mit-film .ticks{justify-content:flex-start}.hero.mit-film .ios-tab{margin-left:0}}
+@media (prefers-reduced-motion:reduce){.film video,.film-knopf{display:none}}
+@media print{.film video,.film-knopf{display:none}}
+.hero.mit-film{--ink:var(--text)}
   </style>
 </head>
 <body>
@@ -159,7 +174,8 @@
   </header>
 
   <main>
-    <div class="hero">
+    <div class="hero mit-film">
+      <div class="film film-breit" data-film="/objektdex/assets/film/breit.mp4" data-halt="Film anhalten" data-spiel="Film abspielen"><div class="film-bild"><picture><source media="(max-width:900px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img src="/objektdex/assets/film/breit.webp" width="1600" height="900" alt="ObjektDex auf dem Handy: Tagesübersicht am Morgen mit zwei offenen Objekten (Beispiel mit erfundenen Namen)" decoding="async" fetchpriority="high"></picture></div></div>
       <div class="wrap">
         <div>
           <span class="kicker"><img src="/assets/hub/objektdex.webp" alt="" width="22" height="22" />Hausbetreuung · Reinigung · Grünpflege · Android</span>
@@ -169,20 +185,18 @@
             <a class="btn" href="https://play.google.com/store/apps/details?id=com.objektdex.app&amp;referrer=utm_source%3Ddexware-hub%26utm_medium%3Dweb%26utm_campaign%3Dproduktseite" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor;stroke:none"><path d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"/></svg>Kostenlos bei Google Play</a>
             <a class="btn ghost" href="https://objektdex.dexware.app/leistungsnachweis-online.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /><path d="M14 2v4a2 2 0 0 0 2 2h4" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></svg>Leistungsnachweis online</a>
           </div>
+          <div class="film film-hoch" data-film="/objektdex/assets/film/hoch.mp4" data-halt="Film anhalten" data-spiel="Film abspielen"><div class="film-bild"><picture><source media="(min-width:901px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img src="/objektdex/assets/film/hoch.webp" width="864" height="1080" alt="ObjektDex auf dem Handy: Tagesübersicht am Morgen mit zwei offenen Objekten (Beispiel mit erfundenen Namen)" decoding="async" fetchpriority="high"></picture></div></div>
+          <p class="film-text">Im Film: am Morgen zwei offene Objekte, dann die Checkliste mit einem Mangel samt Foto. Mittags sind beide Objekte erledigt, der Mangel bleibt als offen stehen. Beispiel mit erfundenen Daten.</p>
           <!-- Geschenkwoche: verschwindet nach dem 04.01.2027 von selbst -->
           <style>.gs{position:relative;overflow:hidden;display:flex;align-items:center;gap:14px;width:100%;max-width:470px;box-sizing:border-box;margin:18px 0 0;padding:10px 14px 10px 10px;border-radius:20px;text-align:left;text-decoration:none!important;color:#EAF0FA!important;background:linear-gradient(135deg,#1A2348,#0E1530);border:1px solid rgba(255,198,99,.42);box-shadow:0 18px 40px -26px rgba(255,180,70,.55);transition:border-color .2s,transform .2s}.gs[hidden],html[data-lang="en"] .gs{display:none}.gs:hover{border-color:rgba(255,198,99,.8);transform:translateY(-1px)}.gs:focus-visible{outline:3px solid #FFC663;outline-offset:3px}.gs img{flex:none;width:74px;height:74px;border-radius:14px}.gs span{flex:1;min-width:0}.gs b,.gs small{display:block}.gs b{font-size:17.5px;line-height:1.25;font-weight:700;color:#fff}.gs b em{font-style:normal;color:#FFC663}.gs small{margin-top:4px;font-size:14px;line-height:1.4;color:#C3CDE2}.gs i{flex:none;width:34px;height:34px;border-radius:50%;background:linear-gradient(180deg,#FFDf9A,#F6B14A);display:grid;place-items:center}.gs i::after{content:"";width:8px;height:8px;margin-left:-3px;border:solid #1B1304;border-width:2.5px 2.5px 0 0;transform:rotate(45deg)}.gs::after{content:"";position:absolute;top:-20%;bottom:-20%;left:0;width:46px;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.20) 30%,rgba(255,255,255,.20) 70%,rgba(255,255,255,0));transform:translateX(-90px) skewX(-22deg);animation:gsg 6s ease-in-out 1.2s infinite;pointer-events:none}@keyframes gsg{0%{transform:translateX(-90px) skewX(-22deg)}24%,100%{transform:translateX(560px) skewX(-22deg)}}@media (max-width:480px){.gs br{display:none}}@media (prefers-reduced-motion:reduce){.gs::after{display:none}.gs{transition:none}}</style>
           <a class="gs" id="gs" href="https://dexware.app/geschenk.html#objektdex" hidden><img src="/assets/geschenk.webp" alt="" width="232" height="232" decoding="async" /><span><b>1 Woche ObjektDex Pro <em>geschenkt</em></b><small>Einlösbar bis 4.&nbsp;Januar. <br />Kein Abo, keine Zahlungsdaten.</small></span><i aria-hidden="true"></i></a>
           <script>if(Date.now()<Date.parse('2027-01-04T22:59:59Z'))(function(g){g.hidden=false;if(getComputedStyle(g.parentNode).textAlign==='center')g.style.marginInline='auto'})(document.getElementById('gs'))</script>
-          <a class="more-link" href="https://objektdex.dexware.app/">Alle Details, Bildschirmfotos und Preise auf objektdex.dexware.app →</a>
+          <a class="more-link" href="https://objektdex.dexware.app/">Alle Details, Bildschirmfotos und Preise auf objektdex.dexware.app →</a>
           <ul class="ticks">
             <li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Gratis für 2 Objekte</li>
             <li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Leistungen mit Turnus, täglich bis jährlich</li>
             <li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Jahresabo 7&nbsp;Tage gratis testen</li>
           </ul>
-        </div>
-        <div class="phones">
-          <div class="phone"><div class="screen" style="--bar:#071f1b"><img src="/assets/hub/schau/objektdex-heute-480.webp" width="480" height="899" alt="ObjektDex: Tagesansicht „Heute“ mit offenen und überfälligen Objekten" decoding="async" /></div></div>
-          <div class="phone"><div class="screen" style="--bar:#071f1b"><img src="/assets/hub/schau/objektdex-objekt-480.webp" width="480" height="899" alt="ObjektDex: Objekt mit Leistungen, geplant und erledigt im Dezember" decoding="async" /></div></div>
         </div>
       </div>
     </div>
@@ -332,5 +346,31 @@
       <nav aria-label="Weitere Seiten"><a href="/">Alle Apps</a><a href="https://objektdex.dexware.app/">ObjektDex-Website</a><a href="/winterdex/">WinterDex</a><a href="/ratgeber.html">Ratgeber</a><a href="/impressum.html">Impressum</a><a href="/agb.html">AGB</a><a href="/datenschutz.html">Datenschutz</a><a href="https://objektdex.dexware.app/datenschutz.html">Datenschutz ObjektDex</a><a href="mailto:support@dexware.app">Kontakt</a></nav>
     </div>
   </footer>
+  <script>
+    // Film im Kopf: Das Standbild steht sofort da, der Film lädt erst nach der Seite und nur, solange er im Bild ist.
+    // AV1 zuerst (schärfer bei gleicher Größe), sonst H.264. Bei „Bewegung reduzieren“, Datensparen oder langsamem Netz bleibt es beim Standbild. Startet der Film nicht von selbst, steht der Knopf zum Abspielen da.
+    (function () {
+      var ruhig = matchMedia('(prefers-reduced-motion: reduce)'), breit = matchMedia('(min-width:901px)'), netz = navigator.connection || {}, halt = false;
+      if (netz.saveData || /2g|3g/.test(netz.effectiveType || '') || matchMedia('(prefers-reduced-data: reduce)').matches) return;
+      function bau(f) {
+        var v = document.createElement('video'), q = f.getAttribute('data-film'), k = document.createElement('button'), sicht = !('IntersectionObserver' in window);
+        v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'auto'; v.tabIndex = -1;
+        ['muted', 'playsinline', 'disablepictureinpicture', 'disableremoteplayback'].forEach(function (a) { v.setAttribute(a, ''); }); v.setAttribute('aria-hidden', 'true');
+        k.type = 'button'; k.innerHTML = '<svg class="halt" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg><svg class="spiel" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+        function zeig() { k.className = 'film-knopf' + (v.paused ? ' steht' : ''); k.setAttribute('aria-label', f.getAttribute(v.paused ? 'data-spiel' : 'data-halt')); if (!k.parentNode) f.appendChild(k); }
+        function los() { if (halt || !sicht || ruhig.matches) return; if (!v.src) v.src = v.canPlayType('video/mp4; codecs="av01.0.08M.08"') ? q.replace('.mp4', '-av1.mp4') : q; var p = v.play(); if (p) p.catch(function (e) { if (e.name === 'NotAllowedError') zeig(); }); }
+        v.addEventListener('playing', function () { f.classList.add('laeuft'); zeig(); }); v.addEventListener('pause', zeig);
+        v.addEventListener('error', function () { if (/-av1/.test(v.src)) { v.src = q; return los(); } f.classList.remove('laeuft'); v.remove(); k.remove(); });
+        k.addEventListener('click', function () { if (v.paused) { halt = false; los(); } else { halt = true; v.pause(); } });
+        f.querySelector('.film-bild').appendChild(v); f.film = los;
+        if (sicht) los(); else new IntersectionObserver(function (es) { sicht = es[es.length - 1].isIntersecting; if (sicht) los(); else if (!v.paused) v.pause(); }, { threshold: .1 }).observe(f);
+        ruhig.addEventListener('change', function () { if (ruhig.matches) { v.pause(); f.classList.remove('laeuft'); } else los(); });
+      }
+      function start() { var f = document.querySelector(breit.matches ? '.film-breit,.film-karte' : '.film-hoch,.film-karte'); if (f && !ruhig.matches) { if (f.film) f.film(); else bau(f); } }
+      function dann() { (window.requestIdleCallback || function (f) { setTimeout(f, 200); })(start); }
+      if (document.readyState === 'complete') dann(); else addEventListener('load', dann);
+      breit.addEventListener('change', start); ruhig.addEventListener('change', start);
+    })();
+  </script>
 </body>
 </html>
