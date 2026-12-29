@@ -7,10 +7,10 @@
    "wichtig": true,
    "text": "Behoben: Nicht angenommene Einsätze zählen nicht mehr als erledigt. Neu: Einführung, „Weiter fahren“ bei Touren.",
    "neu": {
-    "code": 95,
-    "name": "1.1.20",
-    "ab": "2026-12-28",
-    "text": "Neu: Ukrainisch als Sprache. „Heute Nacht“ zeigt im Bild, was für den Boden vorhergesagt ist."
+    "code": 96,
+    "name": "1.1.21",
+    "ab": "2026-12-29",
+    "text": "Neu: Blieb ein Einsatz lange über Nacht offen, fragt die App nach dem Tag. Beim Sichern gibt es einen leisen Ton."
    }
   }
  },
