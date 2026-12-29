@@ -94,7 +94,7 @@
    "id": "hebedex",
    "name": "HebeDex",
    "pkg": "com.hebedex.app",
-   "icon": "https://dexware.app/assets/hebedex-icon.png",
+   "icon": "https://dexware.app/assets/hebedex-icon.png?v=261229",
    "color": "#84CC16",
    "url": "https://hebedex.dexware.app",
    "play": false,
@@ -340,7 +340,7 @@
      "id": "hebedex",
      "name": "HebeDex",
      "pkg": "com.hebedex.app",
-     "icon": "https://dexware.app/assets/hebedex-icon.png",
+     "icon": "https://dexware.app/assets/hebedex-icon.png?v=261229",
      "color": "#84CC16",
      "soon": false
     }

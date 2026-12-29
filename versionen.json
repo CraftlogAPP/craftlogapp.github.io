@@ -297,11 +297,11 @@
  },
  "com.hebedex.app": {
   "android": {
-   "code": 35,
-   "name": "1.0.27",
-   "ab": "2026-12-27",
+   "code": 37,
+   "name": "1.0.29",
+   "ab": "2026-12-29",
    "wichtig": true,
-   "text": "Behoben: Im Prüftag fehlten Teile mit überfälliger Rissprüfung. Bitte einmal nachsehen, was fällig ist."
+   "text": "Behoben: Nach einer Nacht im Hintergrund konnte die Übersicht noch den Stand von gestern zeigen. Bitte nachsehen."
   },
   "laenderIso": [
    "BE",
