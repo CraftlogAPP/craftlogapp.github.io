@@ -61,7 +61,7 @@
    "id": "regaldex",
    "name": "RegalDex",
    "pkg": "com.regaldex.app",
-   "icon": "https://dexware.app/assets/regaldex-icon.png",
+   "icon": "https://dexware.app/assets/regaldex-icon.png?v=261229",
    "color": "#F59E0B",
    "url": "https://regaldex.dexware.app",
    "play": false,
@@ -324,7 +324,7 @@
      "id": "regaldex",
      "name": "RegalDex",
      "pkg": "com.regaldex.app",
-     "icon": "https://dexware.app/assets/regaldex-icon.png",
+     "icon": "https://dexware.app/assets/regaldex-icon.png?v=261229",
      "color": "#F59E0B",
      "soon": false
     },
