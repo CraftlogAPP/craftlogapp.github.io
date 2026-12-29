@@ -72,7 +72,7 @@
    "id": "pruefdex",
    "name": "PrüfDex",
    "pkg": "de.pruefdex.app",
-   "icon": "https://dexware.app/assets/pruefdex-icon.png",
+   "icon": "https://dexware.app/assets/pruefdex-icon.png?v=261229",
    "color": "#2F6BF2",
    "url": "https://pruefdex.dexware.app",
    "play": false,
@@ -276,7 +276,7 @@
      "id": "pruefdex",
      "name": "PrüfDex",
      "pkg": "de.pruefdex.app",
-     "icon": "https://dexware.app/assets/pruefdex-icon.png",
+     "icon": "https://dexware.app/assets/pruefdex-icon.png?v=261229",
      "color": "#2F6BF2",
      "soon": false
     },

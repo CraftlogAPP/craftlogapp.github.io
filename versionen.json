@@ -211,10 +211,11 @@
  },
  "de.pruefdex.app": {
   "android": {
-   "code": 60,
-   "name": "1.3.27",
-   "ab": "2026-12-24",
-   "text": "Behoben: „Bestanden“ schlägt die App nur noch vor, wenn ein Messwert gegen einen Grenzwert geprüft wurde. Dazu gibt es die App jetzt in 14 Sprachen."
+   "code": 63,
+   "name": "1.3.30",
+   "ab": "2026-12-29",
+   "wichtig": true,
+   "text": "Behoben: Nach einer Nacht im Hintergrund konnte die Übersicht noch den Stand von gestern zeigen. Bitte nachsehen."
   },
   "laenderIso": [
    "BE",
