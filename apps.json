@@ -206,7 +206,7 @@
    "id": "hausdex",
    "name": "HausDex",
    "pkg": "com.hausdex.app",
-   "icon": "https://dexware.app/assets/hausdex-icon-512.png",
+   "icon": "https://dexware.app/assets/hausdex-icon-512.png?v=261229",
    "color": "#818CF8",
    "url": "https://hausdex.dexware.app",
    "play": true,
