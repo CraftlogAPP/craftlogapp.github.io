@@ -390,10 +390,10 @@
  },
  "com.objektdex.app": {
   "android": {
-   "code": 38,
-   "name": "1.1.17",
-   "ab": "2026-12-28",
-   "text": "Neu: Feiertage im Abfuhrkalender für 17 weitere Länder, Balken je Tag in der Einsatz-Liste."
+   "code": 39,
+   "name": "1.1.18",
+   "ab": "2026-12-29",
+   "text": "Neu: Ukrainisch als Sprache, neue Bilder. Karfreitag zählt in den Niederlanden als Arbeitstag."
   }
  },
  "com.laufzettel.app": {
