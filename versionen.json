@@ -499,6 +499,20 @@
    "name": "1.0.9",
    "ab": "2026-12-29",
    "text": "Neu: Steht im Formular noch etwas vom Vortag, fragt die App nach dem Tag. Dazu Ukrainisch und ein leiser Ton."
-  }
+  },
+  "laenderIso": [
+   "BE",
+   "CZ",
+   "DK",
+   "FR",
+   "HU",
+   "IT",
+   "LI",
+   "LU",
+   "NL",
+   "NO",
+   "PL",
+   "SE"
+  ]
  }
 }
