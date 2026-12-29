@@ -417,10 +417,10 @@
    "wichtig": true,
    "text": "Dem Chef schenken wir 1 Woche Team 5. Behoben: Fehler im Arbeitszeitbuch. Wichtige Bücher bitte neu erstellen.",
    "neu": {
-    "code": 27,
-    "name": "1.0.26",
-    "ab": "2026-12-29",
-    "text": "Behoben: Im Arbeitszeitbuch stand an leeren Samstagen „frei“, auch wenn ihr samstags arbeitet."
+    "code": 29,
+    "name": "1.0.28",
+    "ab": "2026-12-30",
+    "text": "Behoben: Nach dem Umstellen von Schrift oder Anzeigegröße konnte die App abstürzen. Neu: Ukrainisch, leiser Ton."
    }
   },
   "laenderIso": [
