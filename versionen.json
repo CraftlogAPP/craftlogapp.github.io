@@ -411,10 +411,10 @@
    "wichtig": true,
    "text": "Bitte Fristen nachsehen (getipptes Datum konnte verloren gehen), im Steuer-Helfer (Deutschland) auch „bar bezahlt“.",
    "neu": {
-    "code": 28,
-    "name": "1.0.27",
-    "ab": "2026-12-29",
-    "text": "Behoben: Blieb die App über Nacht offen, rechneten Fristen und Kosten ohne Netz noch mit dem Tag von gestern."
+    "code": 29,
+    "name": "1.0.28",
+    "ab": "2026-12-30",
+    "text": "Behoben: Auf Handys mit Android 7, 8 oder 9 öffnete sich die Kamera nicht. Neu: Ukrainisch und ein leiser Ton."
    }
   },
   "laenderIso": [
