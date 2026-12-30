@@ -174,7 +174,7 @@
     <ul class="gx-fakten">
       <li><span><b>Kein Abo, keine Zahlungsdaten.</b> Die Woche endet von selbst.</span></li>
       <li><span><b>Überall dieselbe E-Mail-Adresse.</b> Am schnellsten geht die Anmeldung mit Google.</span></li>
-      <li><span><b>Fast alles an einem Ort.</b> Das Geschenk für 19 Apps kannst du in jeder davon einlösen (außer in SchutzDex), im Browser für 16. Laufzettel und Wechselzeit haben ihr Geschenk in der eigenen App. Jede Woche beginnt, sobald du auf „Einlösen“ tippst. Löse eine App also erst ein, wenn du Zeit für sie hast.</span></li>
+      <li><span><b>Fast alles an einem Ort.</b> Das Geschenk für 19 Apps kannst du in jeder davon einlösen, im Browser für 16. Laufzettel und Wechselzeit haben ihr Geschenk in der eigenen App. Jede Woche beginnt, sobald du auf „Einlösen“ tippst. Löse eine App also erst ein, wenn du Zeit für sie hast.</span></li>
     </ul>
 
     <div id="alle" style="scroll-margin-top:70px">
@@ -217,7 +217,7 @@
     </div>
 
     <div class="gx-klein">
-      <p><b style="color:#EAF0FA">Bedingungen:</b> Einlösbar bis 04.01.2027, 23:59 Uhr, in den Android-Apps und bei 16 Apps auch im Browser, einmal je Konto und App, in Deutschland, Österreich und der Schweiz. Im Team löst die Inhaberin oder der Inhaber ein. Wo du Pro schon hast, ändert sich nichts. SchutzDex hat den Punkt „Dein Weihnachtsgeschenk“ noch nicht in der App, löse es dafür im Browser ein. Bei Laufzettel gibt es 1 Woche Team 5, einlösen kann sie der Chef. Bei Wechselzeit gibt es 1 Woche Familie Pro für beide Eltern. Einlösen geht dort nur in der eigenen Android-App, unter „Mehr“ → „Dein Geschenk“. Nicht dabei sind Mietzeuge und die Sammel-App Dexware.</p>
+      <p><b style="color:#EAF0FA">Bedingungen:</b> Einlösbar bis 04.01.2027, 23:59 Uhr, in den Android-Apps und bei 16 Apps auch im Browser, einmal je Konto und App, in Deutschland, Österreich und der Schweiz. Im Team löst die Inhaberin oder der Inhaber ein. Wo du Pro schon hast, ändert sich nichts. Bei Laufzettel gibt es 1 Woche Team 5, einlösen kann sie der Chef. Bei Wechselzeit gibt es 1 Woche Familie Pro für beide Eltern. Einlösen geht dort nur in der eigenen Android-App, unter „Mehr“ → „Dein Geschenk“. Nicht dabei sind Mietzeuge und die Sammel-App Dexware.</p>
       <p>Fragen? Schreib uns: <a href="mailto:support@dexware.app">support@dexware.app</a></p>
     </div>
 
@@ -279,6 +279,7 @@
         if(d.app==='wechselzeit')$('gx-2t').textContent='Am schnellsten mit Google, sonst mit einer E-Mail-Adresse, die du kurz bestätigst. Fragt die App nach eurer Familie, leg sie gleich an.';
         $('gx-3t').textContent='Tippe auf „Mehr“, dann auf „Dein Geschenk“ und auf „Jetzt einlösen“. Fehlt der Punkt, hol dir zuerst die neueste Fassung bei Google Play.';
       }
+      if(d.app==='schutzdex')$('gx-3t').textContent+=' Fehlt der Punkt, hol dir zuerst die neueste Fassung bei Google Play.';
       if(ios&&k){
         $('gx-1b').textContent='Im Browser öffnen';$('gx-1t').textContent='Du musst nichts laden.';
         $('gx-2t').textContent=k===1?'Leg ein Konto an, am schnellsten mit Google. Hast du schon eines, melde dich damit an.':'Dafür brauchst du ein Konto, das es schon gibt. Ein neues Konto geht bei '+d.name+' nur in der Android-App.';
@@ -292,9 +293,6 @@
       }else if(teilen){
         $('gx-1b').textContent='Link auf ein Android-Handy schicken';$('gx-1t').textContent='Für '+d.name+' geht das Geschenk auf dem iPhone noch nicht.';
         los.href='https://dexware.app/geschenk.html#'+d.app;los.textContent='Link schicken';
-      }else if(d.app==='schutzdex'){
-        $('gx-3t').textContent='Das geht noch nicht in der App selbst. Tippe hier unten auf „Geschenk im Browser einlösen“ und melde dich mit derselben E-Mail-Adresse an.';
-        web.href=adr.replace('?konto=neu','');web.textContent='Geschenk im Browser einlösen';web.hidden=false;
       }else if(k===1&&!android){web.href=adr;web.textContent='Lieber am Computer? Im Browser öffnen';web.hidden=false}
       blatt.showModal();blatt.scrollTop=0;
     }
