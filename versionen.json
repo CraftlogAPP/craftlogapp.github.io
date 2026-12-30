@@ -20,7 +20,13 @@
    "name": "1.3.29",
    "ab": "2026-12-29",
    "wichtig": true,
-   "text": "Behoben: Übersicht konnte von gestern sein. Wichtige Berichte ohne Netz bitte neu erstellen, Mängel konnten fehlen."
+   "text": "Behoben: Übersicht konnte von gestern sein. Wichtige Berichte ohne Netz bitte neu erstellen, Mängel konnten fehlen.",
+   "neu": {
+    "code": 43,
+    "name": "1.3.30",
+    "ab": "2026-12-30",
+    "text": "Neu: Ukrainisch, ein Bild nach dem Speichern und ein leiser Ton nach einer Prüfung ohne offene Mängel."
+   }
   },
   "laenderIso": [
    "BE",
