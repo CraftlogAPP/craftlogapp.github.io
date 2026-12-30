@@ -403,10 +403,10 @@
  },
  "com.objektdex.app": {
   "android": {
-   "code": 39,
-   "name": "1.1.18",
-   "ab": "2026-12-29",
-   "text": "Neu: Ukrainisch als Sprache, neue Bilder. Karfreitag zählt in den Niederlanden als Arbeitstag."
+   "code": 41,
+   "name": "1.1.20",
+   "ab": "2026-12-30",
+   "text": "Neu: leiser Ton, wenn für heute alles erledigt ist. Endet ein Einsatz erst am nächsten Tag, steht der Tag dabei."
   }
  },
  "com.laufzettel.app": {
