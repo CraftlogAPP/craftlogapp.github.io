@@ -7,10 +7,10 @@
    "wichtig": true,
    "text": "Behoben: Nicht angenommene Einsätze zählen nicht mehr als erledigt. Neu: Einführung, „Weiter fahren“ bei Touren.",
    "neu": {
-    "code": 96,
-    "name": "1.1.21",
-    "ab": "2026-12-29",
-    "text": "Neu: Blieb ein Einsatz lange über Nacht offen, fragt die App nach dem Tag. Beim Sichern gibt es einen leisen Ton."
+    "code": 97,
+    "name": "1.1.22",
+    "ab": "2026-12-30",
+    "text": "Behoben: Die App startet auch, wenn die Handy-Uhr vorgeht. Einsatz über Nacht offen: keine falsche Dauer mehr."
    }
   }
  },
