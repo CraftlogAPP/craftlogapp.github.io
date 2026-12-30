@@ -445,10 +445,10 @@
  },
  "com.objektdex.app": {
   "android": {
-   "code": 42,
-   "name": "1.1.21",
+   "code": 43,
+   "name": "1.1.22",
    "ab": "2026-12-30",
-   "text": "Neu: Fehlende Standorte holt die App mit einem Tipp aus den Adressen. Behoben: Start bei falscher Handy-Uhr."
+   "text": "Neu: Mit „Arbeit beginnen“ misst du die Zeit je Einsatz. Einmalige Arbeiten trägst du mit Datum ein."
   }
  },
  "com.laufzettel.app": {
