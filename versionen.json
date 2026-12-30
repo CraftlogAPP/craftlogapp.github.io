@@ -423,17 +423,11 @@
  },
  "com.laufzettel.app": {
   "android": {
-   "code": 25,
-   "name": "1.0.24",
-   "ab": "2026-12-27",
+   "code": 30,
+   "name": "1.0.29",
+   "ab": "2026-12-30",
    "wichtig": true,
-   "text": "Dem Chef schenken wir 1 Woche Team 5. Behoben: Fehler im Arbeitszeitbuch. Wichtige Bücher bitte neu erstellen.",
-   "neu": {
-    "code": 29,
-    "name": "1.0.28",
-    "ab": "2026-12-30",
-    "text": "Behoben: Nach dem Umstellen von Schrift oder Anzeigegröße konnte die App abstürzen. Neu: Ukrainisch, leiser Ton."
-   }
+   "text": "Behoben: „Pause eintragen“ zog manchmal zu viel ab. Zeiten bitte prüfen, wichtige Arbeitszeitbücher neu erstellen."
   },
   "laenderIso": [
    "BE",
