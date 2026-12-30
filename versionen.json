@@ -383,10 +383,10 @@
    "wichtig": true,
    "text": "Behoben: Bei zwei Handys konnten Fotos verloren gehen. Neu: „Gleicher Blick“ für die Fotos beim Auszug.",
    "neu": {
-    "code": 29,
-    "name": "1.0.26",
+    "code": 30,
+    "name": "1.0.27",
     "ab": "2026-12-30",
-    "text": "Behoben: Auf Handys mit Android 7, 8 oder 9 öffnete sich die Kamera nicht. Neu: leiser Ton beim Prüfcode."
+    "text": "Neu: Nach dem Mängelbrief fragt die App, ob du ihn abgeschickt hast, und merkt sich die Frist aus dem Brief."
    }
   },
   "laenderIso": [
