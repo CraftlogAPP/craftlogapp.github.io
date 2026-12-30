@@ -338,7 +338,13 @@
    "name": "1.0.29",
    "ab": "2026-12-29",
    "wichtig": true,
-   "text": "Behoben: Nach einer Nacht im Hintergrund konnte die Übersicht noch den Stand von gestern zeigen. Bitte nachsehen."
+   "text": "Behoben: Nach einer Nacht im Hintergrund konnte die Übersicht noch den Stand von gestern zeigen. Bitte nachsehen.",
+   "neu": {
+    "code": 38,
+    "name": "1.0.30",
+    "ab": "2026-12-30",
+    "text": "Neu: Eine angefangene Prüfung bleibt auf dem Handy. Dazu ein leiser Ton nach einer Prüfung ohne offene Mängel."
+   }
   },
   "laenderIso": [
    "BE",
