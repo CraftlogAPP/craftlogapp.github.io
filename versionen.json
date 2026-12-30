@@ -272,10 +272,10 @@
  },
  "com.safedex.app": {
   "android": {
-   "code": 51,
-   "name": "1.0.25",
-   "ab": "2026-12-22",
-   "text": "Klemmt eine Ansicht, lädt „Erneut versuchen“ sie neu; Nachweis-PDF übersichtlicher."
+   "code": 54,
+   "name": "1.0.28",
+   "ab": "2026-12-30",
+   "text": "Neu: Einführung zum Antippen, App in 14 Sprachen. „Nicht bestanden“ gilt jetzt als offen. Behoben: ein Absturz."
   }
  },
  "com.craftlog.app": {
