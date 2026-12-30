@@ -345,7 +345,13 @@
    "name": "1.0.25",
    "ab": "2026-12-29",
    "wichtig": true,
-   "text": "Behoben: Bei zwei Handys konnten Fotos verloren gehen. Neu: „Gleicher Blick“ für die Fotos beim Auszug."
+   "text": "Behoben: Bei zwei Handys konnten Fotos verloren gehen. Neu: „Gleicher Blick“ für die Fotos beim Auszug.",
+   "neu": {
+    "code": 29,
+    "name": "1.0.26",
+    "ab": "2026-12-30",
+    "text": "Behoben: Auf Handys mit Android 7, 8 oder 9 öffnete sich die Kamera nicht. Neu: leiser Ton beim Prüfcode."
+   }
   },
   "laenderIso": [
    "BE",
