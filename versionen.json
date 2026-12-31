@@ -275,10 +275,10 @@
  },
  "com.kfzdex.app": {
   "android": {
-   "code": 48,
-   "name": "1.1.27",
-   "ab": "2026-12-30",
-   "text": "Angefangene UVV-Prüfungen bleiben auf dem Handy, wenn die App zugeht. Fristen stimmen am neuen Tag auch ohne Netz."
+   "code": 49,
+   "name": "1.1.28",
+   "ab": "2026-12-31",
+   "text": "Neu: Hat ein Fahrzeug etwas gar nicht, zum Beispiel ein Anhänger keine Lenkung, tipp dort auf „Entfällt“."
   },
   "laenderIso": [
    "BE",
