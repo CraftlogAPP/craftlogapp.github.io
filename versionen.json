@@ -7,10 +7,10 @@
    "wichtig": true,
    "text": "Behoben: Nicht angenommene Einsätze zählen nicht mehr als erledigt. Neu: Einführung, „Weiter fahren“ bei Touren.",
    "neu": {
-    "code": 97,
-    "name": "1.1.22",
-    "ab": "2026-12-30",
-    "text": "Behoben: Die App startet auch, wenn die Handy-Uhr vorgeht. Einsatz über Nacht offen: keine falsche Dauer mehr."
+    "code": 100,
+    "name": "1.1.25",
+    "ab": "2026-12-31",
+    "text": "Neu: Objekte und Einsätze zeigen sofort, was zuletzt geladen war. Behoben: Abgehakte Straßen blieben manchmal grau."
    }
   }
  },
