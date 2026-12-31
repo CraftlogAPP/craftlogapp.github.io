@@ -445,10 +445,10 @@
  },
  "com.objektdex.app": {
   "android": {
-   "code": 43,
-   "name": "1.1.22",
-   "ab": "2026-12-30",
-   "text": "Neu: Mit „Arbeit beginnen“ misst du die Zeit je Einsatz. Einmalige Arbeiten trägst du mit Datum ein."
+   "code": 44,
+   "name": "1.1.23",
+   "ab": "2026-12-31",
+   "text": "Neu: Objekte und Einsätze zeigen sofort, was zuletzt geladen war. Behoben: Die gelaufene Linie blieb manchmal grau."
   }
  },
  "com.laufzettel.app": {
