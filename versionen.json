@@ -553,10 +553,10 @@
  },
  "com.hourlapse.app": {
   "android": {
-   "code": 9,
-   "name": "1.0.8",
-   "ab": "2026-12-30",
-   "text": "Neu: Ukrainisch, eine Einführung, ein leiser Ton und ein Bild mit Bewegung, wenn ein Video gespeichert ist."
+   "code": 10,
+   "name": "1.0.9",
+   "ab": "2026-12-31",
+   "text": "Behoben: „Weiter aufnehmen“ endete manchmal gleich wieder. Neu: Davor steht, wie viele Gratis-Minuten übrig sind."
   }
  }
 }
