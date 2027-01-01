@@ -445,10 +445,10 @@
  },
  "com.objektdex.app": {
   "android": {
-   "code": 44,
-   "name": "1.1.23",
-   "ab": "2026-12-31",
-   "text": "Neu: Objekte und Einsätze zeigen sofort, was zuletzt geladen war. Behoben: Die gelaufene Linie blieb manchmal grau."
+   "code": 46,
+   "name": "1.1.25",
+   "ab": "2027-01-01",
+   "text": "Neu: Beim Anlegen eines Objekts schlägt die App passende Adressen vor. Tippst du eine an, ist der Standort dabei."
   }
  },
  "com.laufzettel.app": {
