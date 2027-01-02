@@ -384,7 +384,13 @@
    "name": "1.0.43",
    "ab": "2027-01-02",
    "wichtig": true,
-   "text": "Behoben: Fehler bei Mängeln („außer Betrieb“) und im Wartungsvertrag (ansehen), im Arbeitszeitbuch (neu erstellen)."
+   "text": "Behoben: Fehler bei Mängeln („außer Betrieb“) und im Wartungsvertrag (ansehen), im Arbeitszeitbuch (neu erstellen).",
+   "neu": {
+    "code": 45,
+    "name": "1.0.44",
+    "ab": "2027-01-02",
+    "text": "Logo und Farbe der Angebote legt der Inhaber für alle fest. Neuer Schalter „Privatkunde“ im Angebot."
+   }
   }
  },
  "com.mietzeuge.app": {
