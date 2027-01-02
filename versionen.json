@@ -499,10 +499,10 @@
    "wichtig": true,
    "text": "Behoben: Der PDF-Auszug enthält jetzt nur, was wirklich angekommen ist. Wichtige Auszüge bitte neu erstellen.",
    "neu": {
-    "code": 28,
-    "name": "1.0.27",
-    "ab": "2026-12-29",
-    "text": "Behoben: Nach einer Nacht im Hintergrund zeigten manche Seiten noch den Stand von gestern. Jetzt gilt immer heute."
+    "code": 30,
+    "name": "1.0.29",
+    "ab": "2027-01-02",
+    "text": "Mehrere Kinder: Bei Tausch und Ausnahme wählst du jetzt oben das Kind. Auch die Anfrage nennt seinen Namen."
    }
   },
   "laenderIso": [
