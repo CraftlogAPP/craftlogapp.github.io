@@ -429,10 +429,10 @@
    "wichtig": true,
    "text": "Bitte Fristen nachsehen (getipptes Datum konnte verloren gehen), im Steuer-Helfer (Deutschland) auch „bar bezahlt“.",
    "neu": {
-    "code": 32,
-    "name": "1.0.31",
+    "code": 33,
+    "name": "1.0.32",
     "ab": "2027-01-02",
-    "text": "Neu: Falsch abgehakt? „Rückgängig“ holt den alten Termin zurück. Behoben: Start, wenn die Handy-Uhr vorgeht."
+    "text": "Neu registriert? Deine Mail-Adresse bleibt stehen, auch wenn du die App zwischendurch schließt."
    }
   },
   "laenderIso": [
