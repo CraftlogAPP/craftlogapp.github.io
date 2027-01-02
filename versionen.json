@@ -465,10 +465,10 @@
    "wichtig": true,
    "text": "Behoben: „Pause eintragen“ zog manchmal zu viel ab. Zeiten bitte prüfen, wichtige Arbeitszeitbücher neu erstellen.",
    "neu": {
-    "code": 31,
-    "name": "1.0.30",
-    "ab": "2026-12-31",
-    "text": "Neu: Auch ohne Empfang öffnet die App rasch. Arbeitszeitbuch: Rand auf jeder Seite, Name über der Unterschrift."
+    "code": 32,
+    "name": "1.0.31",
+    "ab": "2027-01-02",
+    "text": "Lücke am Tag? Zeiten und Arbeitszeitbuch zeigen jetzt jede Zeit einzeln. Ein vergessenes Ende heißt „fehlt“."
    }
   },
   "laenderIso": [
