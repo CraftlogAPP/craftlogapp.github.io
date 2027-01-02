@@ -383,10 +383,10 @@
    "wichtig": true,
    "text": "Behoben: Bei zwei Handys konnten Fotos verloren gehen. Neu: „Gleicher Blick“ für die Fotos beim Auszug.",
    "neu": {
-    "code": 30,
-    "name": "1.0.27",
-    "ab": "2026-12-30",
-    "text": "Neu: Nach dem Mängelbrief fragt die App, ob du ihn abgeschickt hast, und merkt sich die Frist aus dem Brief."
+    "code": 32,
+    "name": "1.0.29",
+    "ab": "2027-01-02",
+    "text": "Neu: Die rote Zeile „nicht gesichert“ führt gleich zur Sicherung. Behoben: Text im Brief ging manchmal verloren."
    }
   },
   "laenderIso": [
