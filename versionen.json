@@ -310,10 +310,10 @@
  },
  "com.craftlog.app": {
   "android": {
-   "code": 54,
-   "name": "1.1.25",
-   "ab": "2026-12-25",
-   "text": "Konto löschen fragt zweimal nach, Projektkarten passen auf schmale Handys, neue AGB"
+   "code": 60,
+   "name": "1.1.31",
+   "ab": "2027-01-02",
+   "text": "Handy und PC: Mit Konto werden Änderungen von beiden Geräten zusammengeführt. Dazu eine neue Einführung."
   }
  },
  "com.archio.app": {
