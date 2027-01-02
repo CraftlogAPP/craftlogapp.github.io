@@ -368,11 +368,11 @@
  },
  "com.installateurdex.app": {
   "android": {
-   "code": 39,
-   "name": "1.0.38",
-   "ab": "2026-12-26",
+   "code": 44,
+   "name": "1.0.43",
+   "ab": "2027-01-02",
    "wichtig": true,
-   "text": "Behoben: Im Einsatz konnten Mängel fehlen, im Wartungsvertrag USt und Umfang falsch sein. Bitte beides ansehen."
+   "text": "Behoben: Fehler bei Mängeln („außer Betrieb“) und im Wartungsvertrag (ansehen), im Arbeitszeitbuch (neu erstellen)."
   }
  },
  "com.mietzeuge.app": {
