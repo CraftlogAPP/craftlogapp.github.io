@@ -559,10 +559,10 @@
  },
  "com.hourlapse.app": {
   "android": {
-   "code": 10,
-   "name": "1.0.9",
-   "ab": "2026-12-31",
-   "text": "Behoben: „Weiter aufnehmen“ endete manchmal gleich wieder. Neu: Davor steht, wie viele Gratis-Minuten übrig sind."
+   "code": 12,
+   "name": "1.0.11",
+   "ab": "2027-01-02",
+   "text": "Vor langen Aufnahmen sagt Hourlapse, was zu tun ist. Endet eine bei geschlossener App, führt ein Tipp zum Video."
   }
  }
 }
