@@ -251,7 +251,13 @@
    "name": "1.3.30",
    "ab": "2026-12-29",
    "wichtig": true,
-   "text": "Behoben: Nach einer Nacht im Hintergrund konnte die Übersicht noch den Stand von gestern zeigen. Bitte nachsehen."
+   "text": "Behoben: Nach einer Nacht im Hintergrund konnte die Übersicht noch den Stand von gestern zeigen. Bitte nachsehen.",
+   "neu": {
+    "code": 64,
+    "name": "1.3.31",
+    "ab": "2027-01-02",
+    "text": "Bitte einmal neu eintragen: Unterschrift und Qualifikation gehören jetzt fest zu deinem Namen."
+   }
   },
   "laenderIso": [
    "BE",
